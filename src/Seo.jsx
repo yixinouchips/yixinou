@@ -182,6 +182,7 @@ export function ProductJsonLd({ part }) {
     description: part.summary,
     image: `${siteUrl}${safeAssetUrl(part.img)}`,
     url: `${siteUrl}/product/${encodeURIComponent(part.mpn)}`,
+    ...(part.sourcing?.stockNote ? { subjectOf: { '@type': 'OfferCatalog', name: 'Request current stock and pricing', description: part.sourcing.stockNote } } : {}),
     additionalProperty: part.specs.map(([name, value]) => ({
       '@type': 'PropertyValue',
       name,
@@ -216,7 +217,7 @@ export function CertificateImageListJsonLd() {
 
 export default function Seo() {
   const { pathname } = useLocation();
-  const { company, site } = useConfig();
+  const { company, site, productParts } = useConfig();
   const siteUrl = site.url || 'https://yixinouchips.com';
 
   const org = {
@@ -274,7 +275,8 @@ export default function Seo() {
 
   const breadcrumbItems = [{ '@type': 'ListItem', position: 1, name: 'Home', item: siteUrl }];
   // the breadcrumb matches on the path without its locale prefix
-  const current = ROUTES.find((r) => r.path === stripLocale(pathname));
+  const barePath = stripLocale(pathname);
+  const current = ROUTES.find((r) => r.path === barePath);
   if (current && current.path !== '/') {
     breadcrumbItems.push({
       '@type': 'ListItem',
@@ -282,6 +284,23 @@ export default function Seo() {
       name: current.label,
       item: `${siteUrl}${current.path}`,
     });
+  } else if (barePath.startsWith('/product/')) {
+    const mpn = decodeURIComponent(barePath.slice('/product/'.length));
+    const part = productParts?.[mpn];
+    if (part) {
+      breadcrumbItems.push({
+        '@type': 'ListItem',
+        position: 2,
+        name: 'All products',
+        item: `${siteUrl}/all-products`,
+      });
+      breadcrumbItems.push({
+        '@type': 'ListItem',
+        position: 3,
+        name: part.mpn,
+        item: `${siteUrl}/product/${encodeURIComponent(part.mpn)}`,
+      });
+    }
   }
   const breadcrumb = {
     '@context': 'https://schema.org',
@@ -289,11 +308,13 @@ export default function Seo() {
     itemListElement: breadcrumbItems,
   };
 
+  const productMatch = barePath.startsWith('/product/') ? productParts?.[decodeURIComponent(barePath.slice('/product/'.length))] : null;
+
   return (
     <>
       <JsonLd data={org} />
       <JsonLd data={website} />
-      {current && <JsonLd data={breadcrumb} />}
+      {(current || productMatch) && <JsonLd data={breadcrumb} />}
     </>
   );
 }

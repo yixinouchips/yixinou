@@ -4768,12 +4768,41 @@ h1, h2, h3, h4, h5, h6 {
   color: var(--color-primary);
 }
 .pd-summary {
-  max-width: 760px;
-  margin-top: 22px;
-  font-size: 16px;
-  line-height: 1.8;
-  color: var(--color-body);
+   max-width: 760px;
+   margin-top: 22px;
+   font-size: 16px;
+   line-height: 1.8;
+   color: var(--color-body);
+ }
+.pd-sourcing {
+   max-width: 760px;
+   margin-top: 24px;
+   padding: 20px 22px;
+   background: rgba(0, 42, 108, 0.035);
+   border-left: 3px solid var(--color-secondary);
+   border-radius: 8px;
 }
+.pd-sourcing-title {
+   font-family: var(--font-head);
+   font-size: 20px;
+   line-height: 1.35;
+   color: var(--color-dark);
+}
+.pd-sourcing p {
+   margin-top: 8px;
+   font-size: 14px;
+   line-height: 1.7;
+   color: var(--color-body);
+}
+.pd-sourcing .pd-cta {
+   display: inline-flex;
+   margin-top: 14px;
+}
+.pd-sourcing-meta {
+   font-size: 12px !important;
+   color: #667085 !important;
+}
+
 
 .pd-figure {
   margin: 0;

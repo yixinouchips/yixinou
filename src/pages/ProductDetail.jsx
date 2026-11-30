@@ -78,6 +78,7 @@ export default function ProductDetail() {
   }
 
   const specTop = part.specs.slice(0, 4);
+  const sourcing = part.sourcing || {};
 
   return (
     <>
@@ -132,6 +133,20 @@ export default function ProductDetail() {
               </div>
 
               <p className="pd-summary">{part.summary}</p>
+
+              <div className="pd-sourcing" data-component="product-sourcing">
+                <h2 className="pd-sourcing-title">Current stock and RFQ</h2>
+                <p>{sourcing.stockNote || 'Contact YIXINOU for current stock, price, MOQ, lead time, and lot-specific availability.'}</p>
+                <Link className="pd-cta" to="/Contact">
+                  {sourcing.quoteCta || `Request a quote for ${part.mpn}`}
+                  <span className="pd-cta-arrow" aria-hidden="true">
+                    <ChevronRight size={18} strokeWidth={3} />
+                  </span>
+                </Link>
+                <p className="pd-sourcing-meta">
+                  Documentation confidence: {sourcing.dataConfidence || 'Not specified'} · Source: {sourcing.dataSource || 'Not specified'}
+                </p>
+              </div>
 
               <Section index={1} title={t('pd.about')} open>
                 <p>{part.about}</p>
