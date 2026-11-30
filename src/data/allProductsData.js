@@ -20461,3 +20461,27 @@ export const PRODUCT_PARTS = {
 };
 
 export default PRODUCT_PARTS;
+  },
+  "ADP51B62M02": {
+    "mpn": "ADP51B62M02",
+    "brand": "Not specified by supplier listing",
+    "title": "IIC vented gauge pressure sensor in DIP-8 through-hole package",
+    "category": "Sensor / Pressure Sensors",
+    "categoryHref": "/all-products",
+    "summary": "ADP51B62M02 is listed as an IIC pressure sensor with a vented gauge configuration, through-hole mounting and a DIP-8 package. The supplier listing shows a 2023 production batch, Japan origin, a one-year warranty and an MOQ of 1 piece. Precision and span are not specified in the listing and should be confirmed against the quoted lot before design-in.",
+    "img": "/assets/images/adp51b62m02-dip-8.jpg",
+    "alt": "ADP51B62M02 IIC vented gauge pressure sensor in a DIP-8 through-hole package",
+    "imageNote": "Product image sourced from the supplier listing. Request a clear lot photo showing the package marking before purchase.",
+    "specs": [["Product name", "IIC Pressure Sensor"], ["Pressure configuration", "Vented gauge pressure sensor"], ["Interface", "IIC"], ["Mounting type", "Through hole"], ["Package / case", "DIP-8"], ["Production batch shown", "2023"], ["Country of origin shown", "Japan"], ["Warranty shown", "1 year"], ["MOQ shown", "1 PCS"], ["Precision", "Not specified in supplier listing"], ["Span", "Not specified in supplier listing"]],
+    "about": "The supplier listing identifies ADP51B62M02 as an IIC pressure sensor with a vented gauge configuration in a DIP-8 through-hole package. The listing shows Japan as the country of origin, a 2023 production batch, a one-year warranty and an MOQ of one piece. Because the listing does not provide precision, span, pressure range, supply limits or a manufacturer name, those values must be confirmed from the applicable datasheet and the actual quoted lot before the part is designed in.",
+    "standards": ["Supplier listing states Original 100%; lot-specific authenticity and traceability require confirmation", "Pressure range, precision and span require datasheet or lot-level confirmation"],
+    "features": ["IIC digital pressure-sensor interface", "Vented gauge pressure configuration", "DIP-8 through-hole package", "Supplier listing shows a 2023 production batch", "Supplier listing shows Japan origin", "One-year warranty shown on the listing", "MOQ of 1 PCS shown on the listing"],
+    "applications": ["Embedded pressure-monitoring assemblies", "Industrial instrumentation and control boards", "Equipment requiring a through-hole digital pressure sensor", "Prototype and replacement-part sourcing, subject to electrical verification"],
+    "faq": [{"q": "What should be confirmed before ordering ADP51B62M02?", "a": "Confirm the manufacturer, datasheet revision, pressure range, precision, span, supply requirements, IIC address or protocol details, package marking, date code and the traceability documents for the specific lot. These details are not fully specified in the supplier listing."}, {"q": "What does the supplier listing show for ADP51B62M02?", "a": "The listing shows an IIC pressure sensor, through-hole mounting, DIP-8 packaging, a 2023 production batch, Japan origin, a one-year warranty, Original 100% status and an MOQ of 1 PCS."}, {"q": "Can YIXINOU confirm current stock and price for ADP51B62M02?", "a": "Current stock, price, MOQ, packaging, lead time and lot-specific evidence are not treated as fixed facts on this page. Send the required quantity, target delivery date and traceability requirements for a current quotation."}],
+    "sourcing": {"stockNote": "YIXINOU does not publish a fixed stock position, price or delivery commitment for this part on this page. Send the required quantity, target delivery date, destination and traceability requirements for a current lot-specific quotation.", "quoteCta": "Request current stock and pricing for ADP51B62M02", "dataConfidence": "High for the fields visibly shown in the supplier listing; low for unspecified electrical parameters", "dataSource": "Alibaba supplier listing: https://www.alibaba.com/product-detail/Original-New-ADP51B62M02-IIC-Vented-Gauge_1601784584531.html", "imageEvidence": "The local product image is copied from the supplier listing image URL. Request a clear lot photograph showing the ADP51B62M02 marking before purchase."},
+    "keywords": "ADP51B62M02, IIC pressure sensor, vented gauge pressure sensor, DIP-8 pressure sensor, through-hole pressure sensor, ADP51B62M02 datasheet, ADP51B62M02 price, ADP51B62M02 stock, ADP51B62M02 MOQ, ADP51B62M02 lead time, pressure sensor supplier, electronic components supplier, YIXINOU",
+    "imageType": "Supplier listing product image",
+    "imageSource": "https://s.alicdn.com/@sc04/kf/H4585e04aa9674755973502ac2384832aB.png_960x960q80.jpg",
+    "imageEvidence": "Image copied from the Alibaba supplier listing referenced in the product source. The image is presented as listing material, not as independent lot verification.",
+    "informationConfidence": "High for the fields visibly shown in the supplier listing; incomplete for electrical specifications",
+    "informationSource": "Alibaba supplier listing: https://www.alibaba.com/product-detail/Original-New-ADP51B62M02-IIC-Vented-Gauge_1601784584531.html"

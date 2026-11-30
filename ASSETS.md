@@ -53,6 +53,12 @@ Each row below is a processed 260×260 JPG copied from the matching model folder
 | ADE7880 | user-provided model folder | /assets/images/ADE7880.jpg | verified: 260×260 local file |
 | MAX17601ASA+T | user-provided model folder | /assets/images/MAX17601ASA+T.jpg | verified: 260×260 local file |
 
+## Newly added product image
+
+| MPN | Source | Runtime path | Status |
+|---|---|---|---|
+| ADP51B62M02 | User-provided Alibaba product listing | /assets/images/adp51b62m02-dip-8.jpg | downloaded local listing image; lot marking requires confirmation |
+
 Notes:
 - Images are presented as product/package presentation images. Actual lot marking and date code may vary by shipment.
 - The source image type, source evidence and any Logo placeholder status remain visible in the source metadata; pages do not describe a Logo placeholder as a confirmed product photograph.
