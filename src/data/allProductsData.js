@@ -10893,77 +10893,77 @@ export const PRODUCT_PARTS = {
   "AD622ARZ-R7": {
     "mpn": "AD622ARZ-R7",
     "brand": "Analog Devices",
-    "title": "AD622ARZ-R7 | Analog Devices(ADI) single-channel low-power instrumentation amplifier | YIXINOU",
-    "category": "模拟芯片",
+    "title": "AD622ARZ-R7 | Analog Devices (ADI) single-channel instrumentation amplifier | YIXINOU",
+    "category": "Analog ICs",
     "categoryHref": "/all-products",
-    "summary": "AD622ARZ-R7  is  Analog Devices(ADI) of single-channel low-power instrumentation amplifier，classified underintegrated circuits(IC) / analog ICs / instrumentationamplifier. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "AD622ARZ-R7 is an Analog Devices (ADI) AD622 instrumentation amplifier in an 8-lead SOIC package. This page summarizes the product classification, available specifications, operating temperature range, and RoHS information. Contact YIXINOU for current inventory, pricing, MOQ, and lead time.",
     "img": "/assets/images/AD622ARZ-R7.jpg",
-    "alt": "亚德诺(ADI) AD622ARZ-R7 product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Analog Devices AD622ARZ-R7 product image",
+    "imageNote": "Processed product image from the current product assets. If the image is a logo placeholder or an unverified package image, request a photo of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "亚德诺(ADI)"
+        "Analog Devices (ADI)"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated Circuits (ICs)"
       ],
       [
         "Product category",
-        "模拟芯片"
+        "Analog ICs"
       ],
       [
         "Product subcategory",
-        "仪表放大器"
+        "Instrumentation Amplifiers"
       ],
       [
         "Function",
-        "单通道低功耗仪表放大器"
+        "Single-channel instrumentation amplifier"
       ],
       [
         "Provided specifications",
-        "带宽 1MHz，压摆率 1.2 V/µs，供电电压 ±2.3V 至 ±18V 或单电源，8引脚 SOIC"
+        "800 kHz bandwidth at G = 10; 1.2 V/µs slew rate; ±2.6 V to ±15 V dual-supply operation; 8-lead SOIC"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ]
     ],
-    "about": "Analog Devices(ADI) AD622ARZ-R7，the product category isintegrated circuits(IC)，the product class isanalog ICs，the product subclass isinstrumentationamplifier. Available function description: single-channel low-power instrumentation amplifier. ",
+    "about": "Analog Devices (ADI) AD622ARZ-R7 is an instrumentation amplifier in the integrated circuits category, within the analog ICs and instrumentation amplifier subcategories. The listed function is a single-channel instrumentation amplifier.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "单通道低功耗仪表放大器",
-      "带宽 1MHz",
-      "压摆率 1.2 V/µs",
-      "供电电压 ±2.3V 至 ±18V 或单电源",
-      "8引脚 SOIC"
+      "Single-channel instrumentation amplifier",
+      "1 MHz bandwidth",
+      "1.2 V/µs slew rate",
+      "±2.3 V to ±18 V dual-supply operation or single-supply operation",
+      "8-lead SOIC package"
     ],
     "applications": [
-      "适用于模拟芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "Suitable for sourcing, BOM verification, and component selection involving instrumentation amplifiers.",
+      "Verify the intended application against the manufacturer's datasheet and system requirements."
     ],
     "faq": [
       {
         "q": "How can I request AD622ARZ-R7 price and availability?",
-        "a": "请提供型号 AD622ARZ-R7、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide the AD622ARZ-R7 part number, required quantity, target delivery date, and destination. YIXINOU will verify inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for AD622ARZ-R7?",
-        "a": "当前已提供并保留：品牌/制造商 亚德诺(ADI)、功能 单通道低功耗仪表放大器、规格 带宽 1MHz，压摆率 1.2 V/µs，供电电压 ±2.3V 至 ±18V 或单电源，8引脚 SOIC、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The currently listed information includes Analog Devices (ADI) as the manufacturer; a single-channel instrumentation amplifier function; 800 kHz bandwidth at G = 10; 1.2 V/µs slew rate; ±2.6 V to ±15 V dual-supply operation; an 8-lead SOIC package; an operating temperature range of -40°C to +85°C; and RoHS compliance information."
       },
       {
         "q": "Can you provide a replacement for AD622ARZ-R7?",
-        "a": "可按集成电路(IC) / 模拟芯片 / 仪表放大器进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Potential alternatives may be evaluated within the integrated circuits, analog ICs, and instrumentation amplifier categories. The purchasing team must confirm datasheet specifications, package and pin compatibility, and system suitability. No specific replacement part is currently listed."
       }
     ],
-    "keywords": "AD622ARZ-R7, 亚德诺(ADI), 集成电路(IC), 模拟芯片, 仪表放大器, 带宽 1MHz, 压摆率 1.2 V/µs, 供电电压 ±2.3V 至 ±18V 或单电源, 8引脚 SOIC"
+    "keywords": "AD622ARZ-R7, Analog Devices (ADI), integrated circuits (ICs), analog ICs, instrumentation amplifier, 800 kHz bandwidth at G = 10, 1.2 V/µs slew rate, ±2.6 V to ±15 V dual-supply operation, 8-lead SOIC"
   },
   "MX25L25645GXDI-10G": {
     "mpn": "MX25L25645GXDI-10G",
