@@ -10446,76 +10446,115 @@ export const PRODUCT_PARTS = {
   "R9A08G045S15GBG#BC0": {
     "mpn": "R9A08G045S15GBG#BC0",
     "brand": "Renesas",
-    "title": "R9A08G045S15GBG#BC0 | Renesas(Renesas) RZ/G3S general-purpose microprocessor | YIXINOU",
-    "category": "处理器与控制器",
+    "title": "R9A08G045S15GBG#BC0 | Renesas RZ/G3S MPU",
+    "category": "Processors & Controllers",
     "categoryHref": "/all-products",
-    "summary": "R9A08G045S15GBG#BC0  is  Renesas(Renesas) of RZ/G3S general-purpose microprocessor，classified underintegrated circuits(IC) / processors and controllers / microprocessor (MPU). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "R9A08G045S15GBG#BC0 is a Renesas RZ/G3S 64-bit microprocessor with a 1.1GHz Cortex-A55, 250MHz Cortex-M33, 1MB ECC SRAM and 361-LFBGA packaging. Request a lot-specific quote.",
     "img": "/assets/images/R9A08G045S15GBG%23BC0.jpg",
-    "alt": "瑞萨(Renesas) R9A08G045S15GBG#BC0 product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Renesas R9A08G045S15GBG#BC0 RZ/G3S microprocessor in 361-LFBGA package",
+    "imageNote": "Processed product image from the current YIXINOU material set. Confirm package marking, date code and the quoted lot against supplier documentation before production use.",
     "specs": [
       [
-        "Brand / Manufacturer",
-        "瑞萨(Renesas)"
+        "Brand / manufacturer",
+        "Renesas"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "RZ/G3S general-purpose microprocessor"
       ],
       [
         "Product category",
-        "处理器与控制器"
+        "Processors & Controllers / Microprocessors (MPU)"
       ],
       [
-        "Product subcategory",
-        "微处理器 (MPU)"
+        "Main CPU",
+        "Arm Cortex-A55 × 1, up to 1.1GHz; Cortex-M33 × 1, up to 250MHz"
       ],
       [
-        "Function",
-        "RZ/G3S 通用微处理器"
+        "On-chip memory",
+        "1MB ECC SRAM"
       ],
       [
-        "Provided specifications",
-        "单核 Cortex-A55 (1.1GHz) + 双核 Cortex-M33 (250MHz)，1MB内置RAM，361引脚 LFBGA (13x13 mm)"
+        "External memory interface",
+        "16-bit DDR4-1600 or LPDDR4-1600"
+      ],
+      [
+        "Package",
+        "361-lead LFBGA, 13 × 13 × 1.4mm, 0.5mm pitch"
+      ],
+      [
+        "Supply voltage",
+        "3.0V to 3.6V"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "Ta = -40°C to +85°C"
       ],
       [
-        "Certification / standard",
-        "RoHS"
+        "Connectivity and peripherals",
+        "Gigabit Ethernet × 2, USB 2.0 × 2, CAN-FD × 2, I2C × 4, SPI × 5, SDHI × 3, 12-bit ADC × 8"
+      ],
+      [
+        "Security functions",
+        "Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone"
+      ],
+      [
+        "Environmental / package status",
+        "RoHS, Pb-free; MSL 3"
       ]
     ],
-    "about": "Renesas(Renesas) R9A08G045S15GBG#BC0，the product category isintegrated circuits(IC)，the product class isprocessors and controllers，the product subclass ismicroprocessor (MPU). Available function description: RZ/G3S general-purpose microprocessor. ",
+    "about": "R9A08G045S15GBG#BC0 is a Renesas RZ/G3S general-purpose microprocessor for embedded and IoT edge designs. According to Renesas' official part information, this exact orderable part uses a 64-bit Arm Cortex-A55 main CPU with one Cortex-M33 sub-CPU, provides 1MB of ECC-protected on-chip SRAM, and is supplied in a 361-lead LFBGA package measuring 13 × 13 × 1.4mm with 0.5mm pitch. The part supports a 16-bit DDR4-1600 or LPDDR4-1600 memory interface, operates from 3.0V to 3.6V, and is specified for Ta = -40°C to +85°C. The RZ/G3S platform includes interfaces such as dual Gigabit Ethernet, dual USB 2.0, dual CAN-FD, SD, SPI, I2C and an eight-channel 12-bit ADC. Security features listed by Renesas include Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone. Verify the latest datasheet revision, package marking, date code, lot traceability, assembly details and design requirements against the exact quoted batch before production use.",
     "standards": [
-      "RoHS"
+      "RoHS",
+      "Pb-free",
+      "MSL 3"
     ],
     "features": [
-      "RZ/G3S 通用微处理器",
-      "单核 Cortex-A55 (1.1GHz) + 双核 Cortex-M33 (250MHz)",
-      "1MB内置RAM",
-      "361引脚 LFBGA (13x13 mm)"
+      "Renesas RZ/G3S 64-bit general-purpose MPU",
+      "Arm Cortex-A55 single core up to 1.1GHz",
+      "Arm Cortex-M33 sub-CPU up to 250MHz",
+      "1MB on-chip ECC SRAM",
+      "16-bit DDR4-1600 / LPDDR4-1600 memory interface",
+      "Dual Gigabit Ethernet, dual USB 2.0 and dual CAN-FD interfaces",
+      "Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone",
+      "361-lead LFBGA, 13 × 13mm body, 0.5mm pitch"
     ],
     "applications": [
-      "适用于处理器与控制器相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "IoT edge gateways and connected embedded systems",
+      "Industrial single-board computers and gateway controllers",
+      "Embedded Linux products requiring Cortex-A55 application processing and Cortex-M33 real-time control",
+      "Networked equipment using Gigabit Ethernet, USB 2.0, CAN-FD or SD interfaces"
     ],
+    "sourcing": {
+      "stockNote": "YIXINOU does not publish a fixed stock position, price or delivery commitment for this part on this page. Send the required quantity, target delivery date, destination, packaging preference and traceability requirements for a current lot-specific quotation.",
+      "quoteCta": "Request current stock and pricing for R9A08G045S15GBG#BC0",
+      "dataConfidence": "High for the listed manufacturer specifications; verify the latest revision before design-in",
+      "dataSource": "Renesas official part page: https://www.renesas.com/en/products/rz-g3s/part-details/r9a08g045s15gbg-bc0 ; RZ/G3S Group Datasheet: https://www.renesas.com/en/document/dst/rzg3s-group-datasheet",
+      "imageEvidence": "The page uses the current processed YIXINOU product image. Request a clear lot photo showing the package marking when physical identity must be confirmed."
+    },
     "faq": [
       {
-        "q": "How can I request R9A08G045S15GBG#BC0 price and availability?",
-        "a": "请提供型号 R9A08G045S15GBG#BC0、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "q": "What is R9A08G045S15GBG#BC0?",
+        "a": "R9A08G045S15GBG#BC0 is a Renesas RZ/G3S general-purpose microprocessor. The exact part is specified with one Arm Cortex-A55 main CPU up to 1.1GHz, one Cortex-M33 sub-CPU up to 250MHz, 1MB ECC SRAM and a 361-lead LFBGA package."
       },
       {
-        "q": "What information is confirmed for R9A08G045S15GBG#BC0?",
-        "a": "当前已提供并保留：品牌/制造商 瑞萨(Renesas)、功能 RZ/G3S 通用微处理器、规格 单核 Cortex-A55 (1.1GHz) + 双核 Cortex-M33 (250MHz)，1MB内置RAM，361引脚 LFBGA (13x13 mm)、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "q": "What package does R9A08G045S15GBG#BC0 use?",
+        "a": "Renesas lists this exact part as a 361-lead LFBGA in a 13 × 13 × 1.4mm body with 0.5mm pitch. Confirm the package drawing and land pattern from the current Renesas documentation before PCB release."
       },
       {
-        "q": "Can you provide a replacement for R9A08G045S15GBG#BC0?",
-        "a": "可按集成电路(IC) / 处理器与控制器 / 微处理器 (MPU)进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "q": "What interfaces and security features are listed for this Renesas MPU?",
+        "a": "The listed attributes include DDR4-1600 or LPDDR4-1600 through a 16-bit interface, two Gigabit Ethernet channels, two USB 2.0 channels, two CAN-FD channels, four I2C channels, five SPI channels and eight 12-bit ADC channels. Security functions include Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone."
+      },
+      {
+        "q": "Can I request R9A08G045S15GBG#BC0 stock, price and lead time?",
+        "a": "Yes. Contact YIXINOU with the part number, quantity, target delivery date, destination and traceability requirements. Stock, price, MOQ, lead time, date code and packaging should be confirmed against the specific quoted lot rather than assumed from this product page."
+      },
+      {
+        "q": "Can you recommend a replacement for R9A08G045S15GBG#BC0?",
+        "a": "No drop-in replacement is asserted here. Any alternative must be checked against the CPU configuration, memory interface, package and pinout, supply range, peripherals, security requirements, temperature range, software support and qualification plan. Provide the BOM, schematic constraints and target application for a controlled comparison."
       }
     ],
-    "keywords": "R9A08G045S15GBG#BC0, 瑞萨(Renesas), 集成电路(IC), 处理器与控制器, 微处理器 (MPU), 单核 Cortex-A55 (1.1GHz) + 双核 Cortex-M33 (250MHz), 1MB内置RAM, 361引脚 LFBGA (13x13 mm)"
+    "keywords": "R9A08G045S15GBG#BC0, R9A08G045S15GBG BC0, Renesas RZ/G3S, RZ/G3S microprocessor, RZ/G3S MPU, Cortex-A55 1.1GHz, Cortex-M33 250MHz, 361-LFBGA 13x13mm, DDR4-1600, LPDDR4-1600, R9A08G045S15GBG#BC0 datasheet, R9A08G045S15GBG#BC0 package, R9A08G045S15GBG#BC0 price, R9A08G045S15GBG#BC0 stock, R9A08G045S15GBG#BC0 RFQ"
   },
   "STM32G0B1VCI6TR": {
     "mpn": "STM32G0B1VCI6TR",
@@ -20454,13 +20493,9 @@ export const PRODUCT_PARTS = {
     "keywords": "LTC3260EDE#TRPBF, LTC3260EDE#TRPBF datasheet, LTC3260EDE#TRPBF price, LTC3260EDE#TRPBF stock, Analog Devices (ADI/Linear) LTC3260EDE#TRPBF, 电荷泵与双LDO稳压器, 电源管理芯片, 输入4.5V至32V、集成100mA反相电荷泵+正负双路50mA低噪声LDO、DFN-14(4mm×3mm)封装、工作温度-40°C至+125°C, -40°C至+125°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/ltc3260ede.html",
-    "imageEvidence": "本轮对Analog Devices (ADI/Linear)型号LTC3260EDE#TRPBF执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "imageEvidence": "本轮对Analog Devices (ADI/Linear)型号LTC3260EDE#TRPBF执行检索，暂未取得能同时满足官方来源、该型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
     "informationConfidence": "高",
     "informationSource": "原Linear Technology专为运放及传感器提供低噪声正负双电源的电荷泵IC"
-  }
-};
-
-export default PRODUCT_PARTS;
   },
   "ADP51B62M02": {
     "mpn": "ADP51B62M02",
@@ -20485,3 +20520,7 @@ export default PRODUCT_PARTS;
     "imageEvidence": "Image copied from the Alibaba supplier listing referenced in the product source. The image is presented as listing material, not as independent lot verification.",
     "informationConfidence": "High for the fields visibly shown in the supplier listing; incomplete for electrical specifications",
     "informationSource": "Alibaba supplier listing: https://www.alibaba.com/product-detail/Original-New-ADP51B62M02-IIC-Vented-Gauge_1601784584531.html"
+  }
+};
+
+export default PRODUCT_PARTS;
