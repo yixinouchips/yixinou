@@ -5,6 +5,7 @@ import { safeAssetUrl } from './assetUrl';
 import { CERTIFICATE_METADATA, LOCALES, defaultLocale, localeOfPath, stripLocale, withLocale } from './content';
 
 import { CHIPS32 } from './data/chips32';
+import { TARGET25_PRODUCT_PARTS } from './data/target25ProductParts';
 import { useCanonical } from './hooks';
 
 /*
@@ -58,7 +59,7 @@ const hasTranslatedPart = (bare, code) => {
 
   if (bare.startsWith('/product/')) {
     const model = decodeURIComponent(bare.slice('/product/'.length));
-    if (CHIPS32[model]) return code === 'en';
+    if (CHIPS32[model] || TARGET25_PRODUCT_PARTS[model]) return code === 'en';
   }
   if (!bare.startsWith('/product/')) return false;
   const set = TRANSLATED_PARTS[code];

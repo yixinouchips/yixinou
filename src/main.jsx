@@ -10,6 +10,7 @@ import { usePageMeta, usePageTracking } from './hooks';
 import Seo from './Seo';
 
 import { CHIPS32 } from './data/chips32';
+import { TARGET25_PRODUCT_PARTS } from './data/target25ProductParts';
 import CookieConsent from './CookieConsent';
 import Header from './Header';
 import Banner from './Banner';
@@ -118,7 +119,7 @@ function TdkApplier() {
 
   const productKeywords = bare.startsWith('/product/') ? (() => {
     const mpn = decodeURIComponent(bare.slice('/product/'.length));
-    const part = cfg.productParts?.[mpn] || CHIPS32[mpn];
+    const part = cfg.productParts?.[mpn] || TARGET25_PRODUCT_PARTS[mpn] || CHIPS32[mpn];
     return part?.keywords || tdk.keywords;
   })() : tdk.keywords;
 

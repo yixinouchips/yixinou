@@ -1,6 +1,7 @@
 import ALL_PRODUCT_PARTS from '../data/allProductsData';
 
 import { CHIPS32 } from '../data/chips32';
+import { TARGET25_PRODUCT_PARTS } from '../data/target25ProductParts';
 import { ChevronRight, Search, X } from 'lucide-react';
 import { useEffect, useMemo, useRef } from 'react';
 import { Link, useLocation, useSearchParams } from '../router';
@@ -31,7 +32,7 @@ export default function AllProducts() {
   const { t } = useI18n();
   const { productParts: configParts, pageBanners: PB, site } = useConfig();
 
-  const productParts = { ...ALL_PRODUCT_PARTS, ...CHIPS32, ...(configParts || {}) };
+  const productParts = { ...ALL_PRODUCT_PARTS, ...TARGET25_PRODUCT_PARTS, ...CHIPS32, ...(configParts || {}) };
   const [params, setParams] = useSearchParams();
   const { pathname } = useLocation();
   useScrollTop();
