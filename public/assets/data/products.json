@@ -11226,77 +11226,80 @@
   "ACPL-C87BT-500E": {
     "mpn": "ACPL-C87BT-500E",
     "brand": "Broadcom",
-    "title": "ACPL-C87BT-500E | Broadcom(Broadcom) automotive-gradehigh-accuracy isolated DC voltage sensor | YIXINOU",
-    "category": "隔离器",
+    "title": "ACPL-C87BT-500E | Automotive-grade high-accuracy DC voltage isolation sensor | YIXINOU",
+    "category": "Isolators",
     "categoryHref": "/all-products",
-    "summary": "ACPL-C87BT-500E  is  Broadcom(Broadcom) of automotive-gradehigh-accuracy isolated DC voltage sensor，classified underintegrated circuits(IC) / isolated device  / high-accuracyisolatedamplifier / voltagesensor. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "The ACPL-C87BT-500E is a automotive-grade high-accuracy dc voltage isolation sensor from Broadcom. Confirmed specifications: Bandwidth 100 kHz; nonlinearity 0.05%; high common-mode rejection ratio (CMRR); 8-lead Stretched SOIC. Operating temperature: -40°C to +125°C. Certification / standard: AEC-Q100, RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ACPL-C87BT-500E.jpg",
-    "alt": "博通(Broadcom) ACPL-C87BT-500E product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Broadcom ACPL-C87BT-500E Automotive-grade high-accuracy DC voltage isolation sensor product image",
+    "imageNote": "Processed image from the current product materials; if it is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "博通(Broadcom)"
-      ],
-      [
-        "Product family",
-        "集成电路(IC)"
+        "Broadcom"
       ],
       [
         "Product category",
-        "隔离器"
+        "Isolators"
       ],
       [
         "Product subcategory",
-        "高精度隔离放大器 / 电压传感器"
+        "High-accuracy isolated amplifier / voltage sensor"
       ],
       [
         "Function",
-        "车规级高精度直流电压隔离传感器"
+        "Automotive-grade high-accuracy DC voltage isolation sensor"
       ],
       [
-        "Provided specifications",
-        "带宽 100kHz，非线性度 0.05%，高共模抑制比 (CMRR)，8引脚 Stretched SOIC"
+        "Confirmed specifications",
+        "Bandwidth 100 kHz; nonlinearity 0.05%; high common-mode rejection ratio (CMRR); 8-lead Stretched SOIC"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +125°C"
+        "-40°C to +125°C"
       ],
       [
         "Certification / standard",
         "AEC-Q100, RoHS"
+      ],
+      [
+        "Source basis",
+        "Supplied product materials for the ACPL-C87BT-500E"
       ]
     ],
-    "about": "Broadcom(Broadcom) ACPL-C87BT-500E，the product category isintegrated circuits(IC)，the product class isisolated device ，the product subclass ishigh-accuracyisolatedamplifier / voltagesensor. Available function description: automotive-gradehigh-accuracy isolated DC voltage sensor. ",
+    "about": "The ACPL-C87BT-500E is described in the supplied materials as a automotive-grade high-accuracy dc voltage isolation sensor from Broadcom. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. Supplied product materials for the ACPL-C87BT-500E.",
     "standards": [
       "AEC-Q100, RoHS"
     ],
     "features": [
-      "车规级高精度直流电压隔离传感器",
-      "带宽 100kHz",
-      "非线性度 0.05%",
-      "高共模抑制比 (CMRR)",
-      "8引脚 Stretched SOIC"
+      "Automotive-grade high-accuracy DC voltage isolation sensor",
+      "Bandwidth 100 kHz; nonlinearity 0.05%; high common-mode rejection ratio (CMRR); 8-lead Stretched SOIC",
+      "Operating temperature: -40°C to +125°C",
+      "Certification / standard: AEC-Q100, RoHS"
     ],
     "applications": [
-      "适用于隔离器相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to high-accuracy isolated amplifier / voltage sensor.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request ACPL-C87BT-500E price and availability?",
-        "a": "请提供型号 ACPL-C87BT-500E、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide the part number ACPL-C87BT-500E, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for ACPL-C87BT-500E?",
-        "a": "当前已提供并保留：品牌/制造商 博通(Broadcom)、功能 车规级高精度直流电压隔离传感器、规格 带宽 100kHz，非线性度 0.05%，高共模抑制比 (CMRR)，8引脚 Stretched SOIC、工作温度 -40°C 至 +125°C、认证/标准 AEC-Q100, RoHS。"
+        "a": "The supplied information retained for ACPL-C87BT-500E is: brand/manufacturer Broadcom; function Automotive-grade high-accuracy DC voltage isolation sensor; confirmed specifications Bandwidth 100 kHz; nonlinearity 0.05%; high common-mode rejection ratio (CMRR); 8-lead Stretched SOIC; operating temperature -40°C to +125°C; certification / standard AEC-Q100, RoHS; source basis Supplied product materials for the ACPL-C87BT-500E."
       },
       {
         "q": "Can you provide a replacement for ACPL-C87BT-500E?",
-        "a": "可按集成电路(IC) / 隔离器 / 高精度隔离放大器 / 电压传感器进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Isolators / High-accuracy isolated amplifier / voltage sensor, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
+      },
+      {
+        "q": "What image is shown for ACPL-C87BT-500E?",
+        "a": "Processed image from the current product materials; if it is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ACPL-C87BT-500E, 博通(Broadcom), 集成电路(IC), 隔离器, 高精度隔离放大器 / 电压传感器, 带宽 100kHz, 非线性度 0.05%, 高共模抑制比 (CMRR), 8引脚 Stretched SOIC"
+    "keywords": "ACPL-C87BT-500E, Broadcom, Isolators, High-accuracy isolated amplifier / voltage sensor, Automotive-grade high-accuracy DC voltage isolation sensor, Bandwidth 100 kHz; nonlinearity 0.05%; high common-mode rejection ratio (CMRR); 8-lead Stretched SOIC, -40°C to +125°C, AEC-Q100, RoHS"
   },
   "NX20P0407UKAZ": {
     "mpn": "NX20P0407UKAZ",
@@ -11450,227 +11453,236 @@
   "AM29F800BB-55EF": {
     "mpn": "AM29F800BB-55EF",
     "brand": "Spansion",
-    "title": "AM29F800BB-55EF | Spansion(Spansion/AMD) 5V Boot Sector flash memoryIC | YIXINOU",
-    "category": "存储芯片",
+    "title": "AM29F800BB-55EF | 5 V Boot Sector flash memory IC | YIXINOU",
+    "category": "Integrated circuits (IC) / Memory ICs",
     "categoryHref": "/all-products",
-    "summary": "AM29F800BB-55EF  is  Spansion(Spansion/AMD) of 5V Boot Sector flash memoryIC，classified underintegrated circuits(IC) / memory ICs / parallel NOR Flash. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "The AM29F800BB-55EF is a 5 v boot sector flash memory ic from Spansion (Spansion/AMD). Confirmed specifications: 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 55 ns access time; 5 V supply; 48-lead TSOP package. Operating temperature: -40°C to +85°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AM29F800BB-55EF.jpg",
-    "alt": "飞索半导体(Spansion/AMD) AM29F800BB-55EF product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Spansion (Spansion/AMD) AM29F800BB-55EF 5 V Boot Sector flash memory IC product image",
+    "imageNote": "Processed image from the current product materials; if it is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "飞索半导体(Spansion/AMD)"
-      ],
-      [
-        "Product family",
-        "集成电路(IC)"
+        "Spansion (Spansion/AMD)"
       ],
       [
         "Product category",
-        "存储芯片"
+        "Integrated circuits (IC) / Memory ICs"
       ],
       [
         "Product subcategory",
-        "并行 NOR Flash"
+        "Parallel NOR Flash"
       ],
       [
         "Function",
-        "5V Boot Sector 闪存芯片"
+        "5 V Boot Sector flash memory IC"
       ],
       [
-        "Provided specifications",
-        "容量 8Mbit (1M x 8-bit / 512K x 16-bit)，访问时间 55ns，5V供电，48引脚 TSOP"
+        "Confirmed specifications",
+        "8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 55 ns access time; 5 V supply; 48-lead TSOP package"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
+      ],
+      [
+        "Source basis",
+        "Supplied product materials for the AM29F800BB-55EF"
       ]
     ],
-    "about": "Spansion(Spansion/AMD) AM29F800BB-55EF，the product category isintegrated circuits(IC)，the product class ismemory ICs，the product subclass isparallel NOR Flash. Available function description: 5V Boot Sector flash memoryIC. ",
+    "about": "The AM29F800BB-55EF is described in the supplied materials as a 5 v boot sector flash memory ic from Spansion (Spansion/AMD). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. Supplied product materials for the AM29F800BB-55EF.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "5V Boot Sector 闪存芯片",
-      "容量 8Mbit (1M x 8-bit / 512K x 16-bit)",
-      "访问时间 55ns",
-      "5V供电",
-      "48引脚 TSOP"
+      "5 V Boot Sector flash memory IC",
+      "8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 55 ns access time; 5 V supply; 48-lead TSOP package",
+      "Operating temperature: -40°C to +85°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于存储芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to parallel nor flash.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request AM29F800BB-55EF price and availability?",
-        "a": "请提供型号 AM29F800BB-55EF、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide the part number AM29F800BB-55EF, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for AM29F800BB-55EF?",
-        "a": "当前已提供并保留：品牌/制造商 飞索半导体(Spansion/AMD)、功能 5V Boot Sector 闪存芯片、规格 容量 8Mbit (1M x 8-bit / 512K x 16-bit)，访问时间 55ns，5V供电，48引脚 TSOP、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained for AM29F800BB-55EF is: brand/manufacturer Spansion (Spansion/AMD); function 5 V Boot Sector flash memory IC; confirmed specifications 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 55 ns access time; 5 V supply; 48-lead TSOP package; operating temperature -40°C to +85°C; certification / standard RoHS; source basis Supplied product materials for the AM29F800BB-55EF."
       },
       {
         "q": "Can you provide a replacement for AM29F800BB-55EF?",
-        "a": "可按集成电路(IC) / 存储芯片 / 并行 NOR Flash进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Memory ICs / Parallel NOR Flash, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
+      },
+      {
+        "q": "What image is shown for AM29F800BB-55EF?",
+        "a": "Processed image from the current product materials; if it is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AM29F800BB-55EF, 飞索半导体(Spansion/AMD), 集成电路(IC), 存储芯片, 并行 NOR Flash, 容量 8Mbit (1M x 8-bit / 512K x 16-bit), 访问时间 55ns, 5V供电, 48引脚 TSOP"
+    "keywords": "AM29F800BB-55EF, Spansion (Spansion/AMD), Integrated circuits (IC) / Memory ICs, Parallel NOR Flash, 5 V Boot Sector flash memory IC, 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 55 ns access time; 5 V supply; 48-lead TSOP package, -40°C to +85°C, RoHS"
   },
   "AM29F800BB-70EF": {
     "mpn": "AM29F800BB-70EF",
     "brand": "Spansion",
-    "title": "AM29F800BB-70EF | Spansion(Spansion/AMD) 5V Boot Sector flash memoryIC | YIXINOU",
-    "category": "存储芯片",
+    "title": "AM29F800BB-70EF | 5 V Boot Sector flash memory IC | YIXINOU",
+    "category": "Integrated circuits (IC) / Memory ICs",
     "categoryHref": "/all-products",
-    "summary": "AM29F800BB-70EF  is  Spansion(Spansion/AMD) of 5V Boot Sector flash memoryIC，classified underintegrated circuits(IC) / memory ICs / parallel NOR Flash. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "The AM29F800BB-70EF is a 5 v boot sector flash memory ic from Spansion (Spansion/AMD). Confirmed specifications: 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 70 ns access time; 5 V supply; 48-lead TSOP package. Operating temperature: -40°C to +85°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AM29F800BB-70EF.jpg",
-    "alt": "飞索半导体(Spansion/AMD) AM29F800BB-70EF product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Spansion (Spansion/AMD) AM29F800BB-70EF 5 V Boot Sector flash memory IC product image",
+    "imageNote": "Processed image from the current product materials; if it is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "飞索半导体(Spansion/AMD)"
-      ],
-      [
-        "Product family",
-        "集成电路(IC)"
+        "Spansion (Spansion/AMD)"
       ],
       [
         "Product category",
-        "存储芯片"
+        "Integrated circuits (IC) / Memory ICs"
       ],
       [
         "Product subcategory",
-        "并行 NOR Flash"
+        "Parallel NOR Flash"
       ],
       [
         "Function",
-        "5V Boot Sector 闪存芯片"
+        "5 V Boot Sector flash memory IC"
       ],
       [
-        "Provided specifications",
-        "容量 8Mbit (1M x 8-bit / 512K x 16-bit)，访问时间 70ns，5V供电，48引脚 TSOP"
+        "Confirmed specifications",
+        "8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 70 ns access time; 5 V supply; 48-lead TSOP package"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
+      ],
+      [
+        "Source basis",
+        "Supplied product materials for the AM29F800BB-70EF"
       ]
     ],
-    "about": "Spansion(Spansion/AMD) AM29F800BB-70EF，the product category isintegrated circuits(IC)，the product class ismemory ICs，the product subclass isparallel NOR Flash. Available function description: 5V Boot Sector flash memoryIC. ",
+    "about": "The AM29F800BB-70EF is described in the supplied materials as a 5 v boot sector flash memory ic from Spansion (Spansion/AMD). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. Supplied product materials for the AM29F800BB-70EF.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "5V Boot Sector 闪存芯片",
-      "容量 8Mbit (1M x 8-bit / 512K x 16-bit)",
-      "访问时间 70ns",
-      "5V供电",
-      "48引脚 TSOP"
+      "5 V Boot Sector flash memory IC",
+      "8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 70 ns access time; 5 V supply; 48-lead TSOP package",
+      "Operating temperature: -40°C to +85°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于存储芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to parallel nor flash.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request AM29F800BB-70EF price and availability?",
-        "a": "请提供型号 AM29F800BB-70EF、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide the part number AM29F800BB-70EF, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for AM29F800BB-70EF?",
-        "a": "当前已提供并保留：品牌/制造商 飞索半导体(Spansion/AMD)、功能 5V Boot Sector 闪存芯片、规格 容量 8Mbit (1M x 8-bit / 512K x 16-bit)，访问时间 70ns，5V供电，48引脚 TSOP、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained for AM29F800BB-70EF is: brand/manufacturer Spansion (Spansion/AMD); function 5 V Boot Sector flash memory IC; confirmed specifications 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 70 ns access time; 5 V supply; 48-lead TSOP package; operating temperature -40°C to +85°C; certification / standard RoHS; source basis Supplied product materials for the AM29F800BB-70EF."
       },
       {
         "q": "Can you provide a replacement for AM29F800BB-70EF?",
-        "a": "可按集成电路(IC) / 存储芯片 / 并行 NOR Flash进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Memory ICs / Parallel NOR Flash, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
+      },
+      {
+        "q": "What image is shown for AM29F800BB-70EF?",
+        "a": "Processed image from the current product materials; if it is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AM29F800BB-70EF, 飞索半导体(Spansion/AMD), 集成电路(IC), 存储芯片, 并行 NOR Flash, 容量 8Mbit (1M x 8-bit / 512K x 16-bit), 访问时间 70ns, 5V供电, 48引脚 TSOP"
+    "keywords": "AM29F800BB-70EF, Spansion (Spansion/AMD), Integrated circuits (IC) / Memory ICs, Parallel NOR Flash, 5 V Boot Sector flash memory IC, 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 70 ns access time; 5 V supply; 48-lead TSOP package, -40°C to +85°C, RoHS"
   },
   "AM29F800BB-90EF": {
     "mpn": "AM29F800BB-90EF",
     "brand": "Spansion",
-    "title": "AM29F800BB-90EF | Spansion(Spansion/AMD) 5V Boot Sector flash memoryIC | YIXINOU",
-    "category": "存储芯片",
+    "title": "AM29F800BB-90EF | 5 V Boot Sector flash memory IC | YIXINOU",
+    "category": "Integrated circuits (IC) / Memory ICs",
     "categoryHref": "/all-products",
-    "summary": "AM29F800BB-90EF  is  Spansion(Spansion/AMD) of 5V Boot Sector flash memoryIC，classified underintegrated circuits(IC) / memory ICs / parallel NOR Flash. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "The AM29F800BB-90EF is a 5 v boot sector flash memory ic from Spansion (Spansion/AMD). Confirmed specifications: 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 90 ns access time; 5 V supply; 48-lead TSOP package. Operating temperature: -40°C to +85°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AM29F800BB-90EF.jpg",
-    "alt": "飞索半导体(Spansion/AMD) AM29F800BB-90EF product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Spansion (Spansion/AMD) AM29F800BB-90EF 5 V Boot Sector flash memory IC product image",
+    "imageNote": "Processed image from the current product materials; if it is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "飞索半导体(Spansion/AMD)"
-      ],
-      [
-        "Product family",
-        "集成电路(IC)"
+        "Spansion (Spansion/AMD)"
       ],
       [
         "Product category",
-        "存储芯片"
+        "Integrated circuits (IC) / Memory ICs"
       ],
       [
         "Product subcategory",
-        "并行 NOR Flash"
+        "Parallel NOR Flash"
       ],
       [
         "Function",
-        "5V Boot Sector 闪存芯片"
+        "5 V Boot Sector flash memory IC"
       ],
       [
-        "Provided specifications",
-        "容量 8Mbit (1M x 8-bit / 512K x 16-bit)，访问时间 90ns，5V供电，48引脚 TSOP"
+        "Confirmed specifications",
+        "8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 90 ns access time; 5 V supply; 48-lead TSOP package"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
+      ],
+      [
+        "Source basis",
+        "Supplied product materials for the AM29F800BB-90EF"
       ]
     ],
-    "about": "Spansion(Spansion/AMD) AM29F800BB-90EF，the product category isintegrated circuits(IC)，the product class ismemory ICs，the product subclass isparallel NOR Flash. Available function description: 5V Boot Sector flash memoryIC. ",
+    "about": "The AM29F800BB-90EF is described in the supplied materials as a 5 v boot sector flash memory ic from Spansion (Spansion/AMD). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. Supplied product materials for the AM29F800BB-90EF.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "5V Boot Sector 闪存芯片",
-      "容量 8Mbit (1M x 8-bit / 512K x 16-bit)",
-      "访问时间 90ns",
-      "5V供电",
-      "48引脚 TSOP"
+      "5 V Boot Sector flash memory IC",
+      "8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 90 ns access time; 5 V supply; 48-lead TSOP package",
+      "Operating temperature: -40°C to +85°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于存储芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to parallel nor flash.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request AM29F800BB-90EF price and availability?",
-        "a": "请提供型号 AM29F800BB-90EF、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide the part number AM29F800BB-90EF, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for AM29F800BB-90EF?",
-        "a": "当前已提供并保留：品牌/制造商 飞索半导体(Spansion/AMD)、功能 5V Boot Sector 闪存芯片、规格 容量 8Mbit (1M x 8-bit / 512K x 16-bit)，访问时间 90ns，5V供电，48引脚 TSOP、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained for AM29F800BB-90EF is: brand/manufacturer Spansion (Spansion/AMD); function 5 V Boot Sector flash memory IC; confirmed specifications 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 90 ns access time; 5 V supply; 48-lead TSOP package; operating temperature -40°C to +85°C; certification / standard RoHS; source basis Supplied product materials for the AM29F800BB-90EF."
       },
       {
         "q": "Can you provide a replacement for AM29F800BB-90EF?",
-        "a": "可按集成电路(IC) / 存储芯片 / 并行 NOR Flash进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Memory ICs / Parallel NOR Flash, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
+      },
+      {
+        "q": "What image is shown for AM29F800BB-90EF?",
+        "a": "Processed image from the current product materials; if it is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AM29F800BB-90EF, 飞索半导体(Spansion/AMD), 集成电路(IC), 存储芯片, 并行 NOR Flash, 容量 8Mbit (1M x 8-bit / 512K x 16-bit), 访问时间 90ns, 5V供电, 48引脚 TSOP"
+    "keywords": "AM29F800BB-90EF, Spansion (Spansion/AMD), Integrated circuits (IC) / Memory ICs, Parallel NOR Flash, 5 V Boot Sector flash memory IC, 8 Mbit (1M × 8-bit / 512K × 16-bit) capacity; 90 ns access time; 5 V supply; 48-lead TSOP package, -40°C to +85°C, RoHS"
   },
   "BSS314PEH6327XTSA1": {
     "mpn": "BSS314PEH6327XTSA1",
@@ -11972,88 +11984,80 @@
   "ATL431BQDBZR": {
     "mpn": "ATL431BQDBZR",
     "brand": "Texas Instruments",
-    "title": "ATL431BQDBZR | Texas Instruments adjustable precision shunt regulator/voltage reference | YIXINOU",
-    "category": "集成电路(IC) / 电源管理芯片 / 可调精密并联稳压器/电压基准",
+    "title": "ATL431BQDBZR | 2.5 V low-quiescent-current adjustable precision shunt regulator | YIXINOU",
+    "category": "Integrated circuits (IC) / Power management ICs",
     "categoryHref": "/all-products",
-    "summary": "ATL431BQDBZR  is  Texas Instruments ofadjustable precision shunt regulator/voltage reference，classified underintegrated circuits(IC) / power management IC / adjustable precision shunt regulator/voltage reference. Available function description: 2.5Vlowquiescent currentadjustableprecisionand contact regulator. Key specifications: outputadjustable2.5V~36V， maximum  small cathodecurrent35μA，maximum100mA，accuracy±0.5%，SOT-23-3package，-40°C~125°C. operating temperature: -40°C~125°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The ATL431BQDBZR is a 2.5 v low-quiescent-current adjustable precision shunt regulator from Texas Instruments. Confirmed specifications: Adjustable 2.5 V to 36 V output; 35 μA minimum cathode current; 100 mA maximum; ±0.5% accuracy; SOT-23-3 package. Operating temperature: -40°C to 125°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ATL431BQDBZR.jpg",
-    "alt": "Texas Instruments ATL431BQDBZR 可调精密并联稳压器/电压基准 product image",
-    "imageNote": "图片类型：封装图。TI官方型号页明确列出ATL431BQDBZR为SOT-23 (DBZ), 3 pins；页面提供TI官方DBZ封装图片。 图片文件通过该官方TI页面所列Image地址下载。",
+    "alt": "Texas Instruments ATL431BQDBZR 2.5 V low-quiescent-current adjustable precision shunt regulator product image",
+    "imageNote": "Package image. TI documentation identifies ATL431BQDBZR as SOT-23 (DBZ), 3 pins; request the actual lot photograph before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Texas Instruments"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "电源管理芯片"
+        "Integrated circuits (IC) / Power management ICs"
       ],
       [
         "Product subcategory",
-        "可调精密并联稳压器/电压基准"
+        "Adjustable precision shunt regulator / voltage reference"
       ],
       [
         "Function",
-        "2.5V低静态电流可调精密并联稳压器"
+        "2.5 V low-quiescent-current adjustable precision shunt regulator"
       ],
       [
-        "Provided specifications",
-        "输出可调2.5V~36V，最小阴极电流35μA，最大100mA，精度±0.5%，SOT-23-3封装，-40°C~125°C"
+        "Confirmed specifications",
+        "Adjustable 2.5 V to 36 V output; 35 μA minimum cathode current; 100 mA maximum; ±0.5% accuracy; SOT-23-3 package"
       ],
       [
         "Operating temperature",
-        "-40°C~125°C"
+        "-40°C to 125°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "TI官方Datasheet明确对应SOT-23-3封装、0.5%精度及-40°C~125°C温区"
+        "Source basis",
+        "TI datasheet confirming SOT-23-3 package, 0.5% accuracy, and -40°C to +125°C temperature range"
       ]
     ],
-    "about": "ATL431BQDBZR  is  Texas Instruments ofadjustable precision shunt regulator/voltage reference，classified underintegrated circuits(IC) / power management IC / adjustable precision shunt regulator/voltage reference. Available function description: 2.5Vlowquiescent currentadjustableprecisionand contact regulator. Key specifications: outputadjustable2.5V~36V， maximum  small cathodecurrent35μA，maximum100mA，accuracy±0.5%，SOT-23-3package，-40°C~125°C. operating temperature: -40°C~125°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The ATL431BQDBZR is described in the supplied materials as a 2.5 v low-quiescent-current adjustable precision shunt regulator from Texas Instruments. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. TI datasheet confirming SOT-23-3 package, 0.5% accuracy, and -40°C to +125°C temperature range.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "2.5V低静态电流可调精密并联稳压器",
-      "输出可调2.5V~36V，最小阴极电流35μA，最大100mA，精度±0.5%，SOT-23-3封装，-40°C~125°C",
-      "工作温度：-40°C~125°C",
-      "认证/标准：RoHS"
+      "2.5 V low-quiescent-current adjustable precision shunt regulator",
+      "Adjustable 2.5 V to 36 V output; 35 μA minimum cathode current; 100 mA maximum; ±0.5% accuracy; SOT-23-3 package",
+      "Operating temperature: -40°C to 125°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于电源管理芯片 / 可调精密并联稳压器/电压基准相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to adjustable precision shunt regulator / voltage reference.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request ATL431BQDBZR price and availability?",
-        "a": "请提供型号 ATL431BQDBZR、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number ATL431BQDBZR, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for ATL431BQDBZR?",
-        "a": "当前已提供并保留：品牌/制造商 Texas Instruments；产品大类 集成电路(IC)；产品分类 电源管理芯片；产品子类 可调精密并联稳压器/电压基准；功能描述 2.5V低静态电流可调精密并联稳压器；主要规格 输出可调2.5V~36V，最小阴极电流35μA，最大100mA，精度±0.5%，SOT-23-3封装，-40°C~125°C；工作温度 -40°C~125°C；认证/标准 RoHS；资料来源 TI官方Datasheet明确对应SOT-23-3封装、0.5%精度及-40°C~125°C温区。"
+        "a": "The supplied information retained for ATL431BQDBZR is: brand/manufacturer Texas Instruments; function 2.5 V low-quiescent-current adjustable precision shunt regulator; confirmed specifications Adjustable 2.5 V to 36 V output; 35 μA minimum cathode current; 100 mA maximum; ±0.5% accuracy; SOT-23-3 package; operating temperature -40°C to 125°C; certification / standard RoHS; source basis TI datasheet confirming SOT-23-3 package, 0.5% accuracy, and -40°C to +125°C temperature range."
       },
       {
         "q": "Can you provide a replacement for ATL431BQDBZR?",
-        "a": "可按 集成电路(IC) / 电源管理芯片 / 可调精密并联稳压器/电压基准 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Power management ICs / Adjustable precision shunt regulator / voltage reference, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for ATL431BQDBZR?",
-        "a": "当前页面使用封装图。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "Package image. TI documentation identifies ATL431BQDBZR as SOT-23 (DBZ), 3 pins; request the actual lot photograph before purchase. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ATL431BQDBZR, Texas Instruments, 集成电路(IC), 电源管理芯片, 可调精密并联稳压器/电压基准, 2.5V低静态电流可调精密并联稳压器, 输出可调2.5V~36V，最小阴极电流35μA，最大100mA，精度±0.5%，SOT-23-3封装，-40°C~125°C, -40°C~125°C, RoHS",
+    "keywords": "ATL431BQDBZR, Texas Instruments, Integrated circuits (IC) / Power management ICs, Adjustable precision shunt regulator / voltage reference, 2.5 V low-quiescent-current adjustable precision shunt regulator, Adjustable 2.5 V to 36 V output; 35 μA minimum cathode current; 100 mA maximum; ±0.5% accuracy; SOT-23-3 package, -40°C to 125°C, RoHS",
     "imageType": "封装图",
     "imageSource": "https://www.ti.com/product/ATL431/part-details/ATL431BQDBZR",
     "imageEvidence": "TI官方型号页明确列出ATL431BQDBZR为SOT-23 (DBZ), 3 pins；页面提供TI官方DBZ封装图片。 图片文件通过该官方TI页面所列Image地址下载。",
@@ -12063,88 +12067,80 @@
   "ADS1271IBPWR": {
     "mpn": "ADS1271IBPWR",
     "brand": "Texas Instruments",
-    "title": "ADS1271IBPWR | Texas Instruments Δ-Σanalog-to-digital converter(ADC) | YIXINOU",
-    "category": "集成电路(IC) / 数据转换器 / Δ-Σ模数转换器(ADC)",
+    "title": "ADS1271IBPWR | 24-bit, 105 kSPS, single-channel, wide-bandwidth delta-sigma ADC | YIXINOU",
+    "category": "Integrated circuits (IC) / Data converters",
     "categoryHref": "/all-products",
-    "summary": "ADS1271IBPWR  is  Texas Instruments ofΔ-Σanalog-to-digital converter(ADC)，classified underintegrated circuits(IC) / data converters / Δ-Σanalog-to-digital converter(ADC). Available function description: 24-bit105kSPSsingle-channel wide bandwidthΔ-Σ ADC. Key specifications: 24-bitresolution，sampling rate105kSPS，single-channel，TSSOP-16(PW)package，-40°C~105°C. operating temperature: -40°C~105°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The ADS1271IBPWR is a 24-bit, 105 ksps, single-channel, wide-bandwidth delta-sigma adc from Texas Instruments. Confirmed specifications: 24-bit resolution; 105 kSPS sampling rate; single channel; TSSOP-16 (PW) package. Operating temperature: -40°C to 105°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ADS1271IBPWR.jpg",
-    "alt": "Texas Instruments ADS1271IBPWR Δ-Σ模数转换器(ADC) product image",
-    "imageNote": "图片类型：封装图。TI官方型号页明确列出ADS1271IBPWR为TSSOP (PW), 16 pins；页面提供TI官方PW封装图片。 图片文件通过该官方TI页面所列Image地址下载。",
+    "alt": "Texas Instruments ADS1271IBPWR 24-bit, 105 kSPS, single-channel, wide-bandwidth delta-sigma ADC product image",
+    "imageNote": "Package image. TI documentation identifies ADS1271IBPWR as TSSOP (PW), 16 pins; request the actual lot photograph before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Texas Instruments"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "数据转换器"
+        "Integrated circuits (IC) / Data converters"
       ],
       [
         "Product subcategory",
-        "Δ-Σ模数转换器(ADC)"
+        "Delta-sigma analog-to-digital converter (ADC)"
       ],
       [
         "Function",
-        "24位105kSPS单通道宽带宽Δ-Σ ADC"
+        "24-bit, 105 kSPS, single-channel, wide-bandwidth delta-sigma ADC"
       ],
       [
-        "Provided specifications",
-        "24位分辨率，采样率105kSPS，单通道，TSSOP-16(PW)封装，-40°C~105°C"
+        "Confirmed specifications",
+        "24-bit resolution; 105 kSPS sampling rate; single channel; TSSOP-16 (PW) package"
       ],
       [
         "Operating temperature",
-        "-40°C~105°C"
+        "-40°C to 105°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "TI官方器件详情页确认24位、105kSPS、16引脚TSSOP封装及工业温区"
+        "Source basis",
+        "TI device documentation confirming 24-bit, 105 kSPS, 16-lead TSSOP package and industrial temperature range"
       ]
     ],
-    "about": "ADS1271IBPWR  is  Texas Instruments ofΔ-Σanalog-to-digital converter(ADC)，classified underintegrated circuits(IC) / data converters / Δ-Σanalog-to-digital converter(ADC). Available function description: 24-bit105kSPSsingle-channel wide bandwidthΔ-Σ ADC. Key specifications: 24-bitresolution，sampling rate105kSPS，single-channel，TSSOP-16(PW)package，-40°C~105°C. operating temperature: -40°C~105°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The ADS1271IBPWR is described in the supplied materials as a 24-bit, 105 ksps, single-channel, wide-bandwidth delta-sigma adc from Texas Instruments. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. TI device documentation confirming 24-bit, 105 kSPS, 16-lead TSSOP package and industrial temperature range.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "24位105kSPS单通道宽带宽Δ-Σ ADC",
-      "24位分辨率，采样率105kSPS，单通道，TSSOP-16(PW)封装，-40°C~105°C",
-      "工作温度：-40°C~105°C",
-      "认证/标准：RoHS"
+      "24-bit, 105 kSPS, single-channel, wide-bandwidth delta-sigma ADC",
+      "24-bit resolution; 105 kSPS sampling rate; single channel; TSSOP-16 (PW) package",
+      "Operating temperature: -40°C to 105°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于数据转换器 / Δ-Σ模数转换器(ADC)相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to delta-sigma analog-to-digital converter (adc).",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request ADS1271IBPWR price and availability?",
-        "a": "请提供型号 ADS1271IBPWR、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number ADS1271IBPWR, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for ADS1271IBPWR?",
-        "a": "当前已提供并保留：品牌/制造商 Texas Instruments；产品大类 集成电路(IC)；产品分类 数据转换器；产品子类 Δ-Σ模数转换器(ADC)；功能描述 24位105kSPS单通道宽带宽Δ-Σ ADC；主要规格 24位分辨率，采样率105kSPS，单通道，TSSOP-16(PW)封装，-40°C~105°C；工作温度 -40°C~105°C；认证/标准 RoHS；资料来源 TI官方器件详情页确认24位、105kSPS、16引脚TSSOP封装及工业温区。"
+        "a": "The supplied information retained for ADS1271IBPWR is: brand/manufacturer Texas Instruments; function 24-bit, 105 kSPS, single-channel, wide-bandwidth delta-sigma ADC; confirmed specifications 24-bit resolution; 105 kSPS sampling rate; single channel; TSSOP-16 (PW) package; operating temperature -40°C to 105°C; certification / standard RoHS; source basis TI device documentation confirming 24-bit, 105 kSPS, 16-lead TSSOP package and industrial temperature range."
       },
       {
         "q": "Can you provide a replacement for ADS1271IBPWR?",
-        "a": "可按 集成电路(IC) / 数据转换器 / Δ-Σ模数转换器(ADC) 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Data converters / Delta-sigma analog-to-digital converter (ADC), but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for ADS1271IBPWR?",
-        "a": "当前页面使用封装图。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "Package image. TI documentation identifies ADS1271IBPWR as TSSOP (PW), 16 pins; request the actual lot photograph before purchase. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ADS1271IBPWR, Texas Instruments, 集成电路(IC), 数据转换器, Δ-Σ模数转换器(ADC), 24位105kSPS单通道宽带宽Δ-Σ ADC, 24位分辨率，采样率105kSPS，单通道，TSSOP-16(PW)封装，-40°C~105°C, -40°C~105°C, RoHS",
+    "keywords": "ADS1271IBPWR, Texas Instruments, Integrated circuits (IC) / Data converters, Delta-sigma analog-to-digital converter (ADC), 24-bit, 105 kSPS, single-channel, wide-bandwidth delta-sigma ADC, 24-bit resolution; 105 kSPS sampling rate; single channel; TSSOP-16 (PW) package, -40°C to 105°C, RoHS",
     "imageType": "封装图",
     "imageSource": "https://www.ti.com/product/ADS1271/part-details/ADS1271IBPWR",
     "imageEvidence": "TI官方型号页明确列出ADS1271IBPWR为TSSOP (PW), 16 pins；页面提供TI官方PW封装图片。 图片文件通过该官方TI页面所列Image地址下载。",
@@ -12154,88 +12150,80 @@
   "ATL431LIBQDBZR": {
     "mpn": "ATL431LIBQDBZR",
     "brand": "Texas Instruments",
-    "title": "ATL431LIBQDBZR | Texas Instruments adjustable precision shunt regulator/voltage reference | YIXINOU",
-    "category": "集成电路(IC) / 电源管理芯片 / 可调精密并联稳压器/电压基准",
+    "title": "ATL431LIBQDBZR | 2.5 V low-quiescent-current adjustable precision shunt regulator | YIXINOU",
+    "category": "Integrated circuits (IC) / Power management ICs",
     "categoryHref": "/all-products",
-    "summary": "ATL431LIBQDBZR  is  Texas Instruments ofadjustable precision shunt regulator/voltage reference，classified underintegrated circuits(IC) / power management IC / adjustable precision shunt regulator/voltage reference. Available function description: 2.5Vlowquiescent currentadjustableprecisionand contact regulator. Key specifications: outputadjustable2.5V~36V，accuracy±0.5%，SOT-23-3(DBZ)package，-40°C~85°C. operating temperature: -40°C~85°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The ATL431LIBQDBZR is a 2.5 v low-quiescent-current adjustable precision shunt regulator from Texas Instruments. Confirmed specifications: Adjustable 2.5 V to 36 V output; ±0.5% accuracy; SOT-23-3 (DBZ) package. Operating temperature: -40°C to 85°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ATL431LIBQDBZR.jpg",
-    "alt": "Texas Instruments ATL431LIBQDBZR 可调精密并联稳压器/电压基准 product image",
-    "imageNote": "图片类型：封装图。TI官方型号页明确列出ATL431LIBQDBZR为SOT-23 (DBZ), 3 pins；页面提供TI官方DBZ封装图片。 图片文件通过该官方TI页面所列Image地址下载。",
+    "alt": "Texas Instruments ATL431LIBQDBZR 2.5 V low-quiescent-current adjustable precision shunt regulator product image",
+    "imageNote": "Package image. TI documentation identifies ATL431LIBQDBZR as SOT-23 (DBZ), 3 pins; request the actual lot photograph before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Texas Instruments"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "电源管理芯片"
+        "Integrated circuits (IC) / Power management ICs"
       ],
       [
         "Product subcategory",
-        "可调精密并联稳压器/电压基准"
+        "Adjustable precision shunt regulator / voltage reference"
       ],
       [
         "Function",
-        "2.5V低静态电流可调精密并联稳压器"
+        "2.5 V low-quiescent-current adjustable precision shunt regulator"
       ],
       [
-        "Provided specifications",
-        "输出可调2.5V~36V，精度±0.5%，SOT-23-3(DBZ)封装，-40°C~85°C"
+        "Confirmed specifications",
+        "Adjustable 2.5 V to 36 V output; ±0.5% accuracy; SOT-23-3 (DBZ) package"
       ],
       [
         "Operating temperature",
-        "-40°C~85°C"
+        "-40°C to 85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "TI ATL43x系列命名规则中LI表示低电流工业级(-40°C~85°C)，DBZR为SOT-23-3卷带"
+        "Source basis",
+        "TI ATL43x naming documentation: LI denotes the low-current industrial range (-40°C to 85°C) and DBZR denotes SOT-23-3 tape-and-reel packaging"
       ]
     ],
-    "about": "ATL431LIBQDBZR  is  Texas Instruments ofadjustable precision shunt regulator/voltage reference，classified underintegrated circuits(IC) / power management IC / adjustable precision shunt regulator/voltage reference. Available function description: 2.5Vlowquiescent currentadjustableprecisionand contact regulator. Key specifications: outputadjustable2.5V~36V，accuracy±0.5%，SOT-23-3(DBZ)package，-40°C~85°C. operating temperature: -40°C~85°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The ATL431LIBQDBZR is described in the supplied materials as a 2.5 v low-quiescent-current adjustable precision shunt regulator from Texas Instruments. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. TI ATL43x naming documentation: LI denotes the low-current industrial range (-40°C to 85°C) and DBZR denotes SOT-23-3 tape-and-reel packaging.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "2.5V低静态电流可调精密并联稳压器",
-      "输出可调2.5V~36V，精度±0.5%，SOT-23-3(DBZ)封装，-40°C~85°C",
-      "工作温度：-40°C~85°C",
-      "认证/标准：RoHS"
+      "2.5 V low-quiescent-current adjustable precision shunt regulator",
+      "Adjustable 2.5 V to 36 V output; ±0.5% accuracy; SOT-23-3 (DBZ) package",
+      "Operating temperature: -40°C to 85°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于电源管理芯片 / 可调精密并联稳压器/电压基准相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to adjustable precision shunt regulator / voltage reference.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request ATL431LIBQDBZR price and availability?",
-        "a": "请提供型号 ATL431LIBQDBZR、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number ATL431LIBQDBZR, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for ATL431LIBQDBZR?",
-        "a": "当前已提供并保留：品牌/制造商 Texas Instruments；产品大类 集成电路(IC)；产品分类 电源管理芯片；产品子类 可调精密并联稳压器/电压基准；功能描述 2.5V低静态电流可调精密并联稳压器；主要规格 输出可调2.5V~36V，精度±0.5%，SOT-23-3(DBZ)封装，-40°C~85°C；工作温度 -40°C~85°C；认证/标准 RoHS；资料来源 TI ATL43x系列命名规则中LI表示低电流工业级(-40°C~85°C)，DBZR为SOT-23-3卷带。"
+        "a": "The supplied information retained for ATL431LIBQDBZR is: brand/manufacturer Texas Instruments; function 2.5 V low-quiescent-current adjustable precision shunt regulator; confirmed specifications Adjustable 2.5 V to 36 V output; ±0.5% accuracy; SOT-23-3 (DBZ) package; operating temperature -40°C to 85°C; certification / standard RoHS; source basis TI ATL43x naming documentation: LI denotes the low-current industrial range (-40°C to 85°C) and DBZR denotes SOT-23-3 tape-and-reel packaging."
       },
       {
         "q": "Can you provide a replacement for ATL431LIBQDBZR?",
-        "a": "可按 集成电路(IC) / 电源管理芯片 / 可调精密并联稳压器/电压基准 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Power management ICs / Adjustable precision shunt regulator / voltage reference, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for ATL431LIBQDBZR?",
-        "a": "当前页面使用封装图。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "Package image. TI documentation identifies ATL431LIBQDBZR as SOT-23 (DBZ), 3 pins; request the actual lot photograph before purchase. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ATL431LIBQDBZR, Texas Instruments, 集成电路(IC), 电源管理芯片, 可调精密并联稳压器/电压基准, 2.5V低静态电流可调精密并联稳压器, 输出可调2.5V~36V，精度±0.5%，SOT-23-3(DBZ)封装，-40°C~85°C, -40°C~85°C, RoHS",
+    "keywords": "ATL431LIBQDBZR, Texas Instruments, Integrated circuits (IC) / Power management ICs, Adjustable precision shunt regulator / voltage reference, 2.5 V low-quiescent-current adjustable precision shunt regulator, Adjustable 2.5 V to 36 V output; ±0.5% accuracy; SOT-23-3 (DBZ) package, -40°C to 85°C, RoHS",
     "imageType": "封装图",
     "imageSource": "https://www.ti.com/product/ATL431LI/part-details/ATL431LIBQDBZR",
     "imageEvidence": "TI官方型号页明确列出ATL431LIBQDBZR为SOT-23 (DBZ), 3 pins；页面提供TI官方DBZ封装图片。 图片文件通过该官方TI页面所列Image地址下载。",
@@ -14352,88 +14340,80 @@
   "ADG3123BRUZ-REEL7": {
     "mpn": "ADG3123BRUZ-REEL7",
     "brand": "Analog Devices",
-    "title": "ADG3123BRUZ-REEL7 | Analog Devices quad-level translator | YIXINOU",
-    "category": "集成电路(IC) / 接口芯片 / 四通道电平转换器",
+    "title": "ADG3123BRUZ-REEL7 | High-speed, low-power, four-channel CMOS level translator | YIXINOU",
+    "category": "Integrated circuits (IC) / Interface ICs",
     "categoryHref": "/all-products",
-    "summary": "ADG3123BRUZ-REEL7  is  Analog Devices ofquad-level translator，classified underintegrated circuits(IC) / interface ICs / quad-level translator. Available function description: high speed low-power four channelsCMOSlevel translator. Key specifications: lowvoltageside1.1V~3.6V，highvoltageside1.8V~5.5V，propagation delaydown to3.5ns，TSSOP-14(RU-14)package，-40°C~85°C. operating temperature: -40°C~85°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The ADG3123BRUZ-REEL7 is a high-speed, low-power, four-channel cmos level translator from Analog Devices. Confirmed specifications: Low-voltage side 1.1 V to 3.6 V; high-voltage side 1.8 V to 5.5 V; propagation delay as low as 3.5 ns; TSSOP-14 (RU-14) package. Operating temperature: -40°C to 85°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ADG3123BRUZ-REEL7.jpg",
-    "alt": "Analog Devices ADG3123BRUZ-REEL7 四通道电平转换器 product image",
-    "imageNote": "图片类型：未找到可靠匹配图片（Logo占位）。本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
+    "alt": "Analog Devices ADG3123BRUZ-REEL7 High-speed, low-power, four-channel CMOS level translator product image",
+    "imageNote": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "接口芯片"
+        "Integrated circuits (IC) / Interface ICs"
       ],
       [
         "Product subcategory",
-        "四通道电平转换器"
+        "Quad-level translator"
       ],
       [
         "Function",
-        "高速低功耗四通道CMOS电平转换器"
+        "High-speed, low-power, four-channel CMOS level translator"
       ],
       [
-        "Provided specifications",
-        "低电压侧1.1V~3.6V，高电压侧1.8V~5.5V，传播延迟低至3.5ns，TSSOP-14(RU-14)封装，-40°C~85°C"
+        "Confirmed specifications",
+        "Low-voltage side 1.1 V to 3.6 V; high-voltage side 1.8 V to 5.5 V; propagation delay as low as 3.5 ns; TSSOP-14 (RU-14) package"
       ],
       [
         "Operating temperature",
-        "-40°C~85°C"
+        "-40°C to 85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "ADI ADG3123标准型号为四通道单向电平转换器，BRUZ对应TSSOP-14无铅封装"
+        "Source basis",
+        "ADI ADG3123 documentation: four-channel unidirectional level translator; BRUZ denotes TSSOP-14 lead-free package"
       ]
     ],
-    "about": "ADG3123BRUZ-REEL7  is  Analog Devices ofquad-level translator，classified underintegrated circuits(IC) / interface ICs / quad-level translator. Available function description: high speed low-power four channelsCMOSlevel translator. Key specifications: lowvoltageside1.1V~3.6V，highvoltageside1.8V~5.5V，propagation delaydown to3.5ns，TSSOP-14(RU-14)package，-40°C~85°C. operating temperature: -40°C~85°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The ADG3123BRUZ-REEL7 is described in the supplied materials as a high-speed, low-power, four-channel cmos level translator from Analog Devices. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI ADG3123 documentation: four-channel unidirectional level translator; BRUZ denotes TSSOP-14 lead-free package.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "高速低功耗四通道CMOS电平转换器",
-      "低电压侧1.1V~3.6V，高电压侧1.8V~5.5V，传播延迟低至3.5ns，TSSOP-14(RU-14)封装，-40°C~85°C",
-      "工作温度：-40°C~85°C",
-      "认证/标准：RoHS"
+      "High-speed, low-power, four-channel CMOS level translator",
+      "Low-voltage side 1.1 V to 3.6 V; high-voltage side 1.8 V to 5.5 V; propagation delay as low as 3.5 ns; TSSOP-14 (RU-14) package",
+      "Operating temperature: -40°C to 85°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于接口芯片 / 四通道电平转换器相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to quad-level translator.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request ADG3123BRUZ-REEL7 price and availability?",
-        "a": "请提供型号 ADG3123BRUZ-REEL7、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number ADG3123BRUZ-REEL7, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for ADG3123BRUZ-REEL7?",
-        "a": "当前已提供并保留：品牌/制造商 Analog Devices；产品大类 集成电路(IC)；产品分类 接口芯片；产品子类 四通道电平转换器；功能描述 高速低功耗四通道CMOS电平转换器；主要规格 低电压侧1.1V~3.6V，高电压侧1.8V~5.5V，传播延迟低至3.5ns，TSSOP-14(RU-14)封装，-40°C~85°C；工作温度 -40°C~85°C；认证/标准 RoHS；资料来源 ADI ADG3123标准型号为四通道单向电平转换器，BRUZ对应TSSOP-14无铅封装。"
+        "a": "The supplied information retained for ADG3123BRUZ-REEL7 is: brand/manufacturer Analog Devices; function High-speed, low-power, four-channel CMOS level translator; confirmed specifications Low-voltage side 1.1 V to 3.6 V; high-voltage side 1.8 V to 5.5 V; propagation delay as low as 3.5 ns; TSSOP-14 (RU-14) package; operating temperature -40°C to 85°C; certification / standard RoHS; source basis ADI ADG3123 documentation: four-channel unidirectional level translator; BRUZ denotes TSSOP-14 lead-free package."
       },
       {
         "q": "Can you provide a replacement for ADG3123BRUZ-REEL7?",
-        "a": "可按 集成电路(IC) / 接口芯片 / 四通道电平转换器 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Interface ICs / Quad-level translator, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for ADG3123BRUZ-REEL7?",
-        "a": "当前页面使用未找到可靠匹配图片（Logo占位）。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ADG3123BRUZ-REEL7, Analog Devices, 集成电路(IC), 接口芯片, 四通道电平转换器, 高速低功耗四通道CMOS电平转换器, 低电压侧1.1V~3.6V，高电压侧1.8V~5.5V，传播延迟低至3.5ns，TSSOP-14(RU-14)封装，-40°C~85°C, -40°C~85°C, RoHS",
+    "keywords": "ADG3123BRUZ-REEL7, Analog Devices, Integrated circuits (IC) / Interface ICs, Quad-level translator, High-speed, low-power, four-channel CMOS level translator, Low-voltage side 1.1 V to 3.6 V; high-voltage side 1.8 V to 5.5 V; propagation delay as low as 3.5 ns; TSSOP-14 (RU-14) package, -40°C to 85°C, RoHS",
     "imageType": "未找到可靠匹配图片（Logo占位）",
     "imageSource": "../_company_logo_placeholder.jpg",
     "imageEvidence": "本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
@@ -14627,88 +14607,80 @@
   "ADM7155ACPZ-02-R7": {
     "mpn": "ADM7155ACPZ-02-R7",
     "brand": "Analog Devices",
-    "title": "ADM7155ACPZ-02-R7 | Analog Devices ultra-low-noise LDO linear regulator | YIXINOU",
-    "category": "集成电路(IC) / 电源管理芯片 / 超低噪声LDO线性稳压器",
+    "title": "ADM7155ACPZ-02-R7 | 1.8 nV/√Hz ultra-low-noise, high-PSRR, 600 mA LDO | YIXINOU",
+    "category": "Integrated circuits (IC) / Power management ICs",
     "categoryHref": "/all-products",
-    "summary": "ADM7155ACPZ-02-R7  is  Analog Devices ofultra-low-noise LDO linear regulator，classified underintegrated circuits(IC) / power management IC / ultra-low-noise LDO linear regulator. Available function description: 1.8nV/√Hzultra-low-noisehighPSRR 600mA LDO. Key specifications: input2.3V~5.5V，output voltageadjustable(02cellmodelcorresponding1.2V~3.3Vrange)，maximumoutput600mA，LFCSP-8(3×3mm)package，-40°C~125°C. operating temperature: -40°C~125°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The ADM7155ACPZ-02-R7 is a 1.8 nv/√hz ultra-low-noise, high-psrr, 600 ma ldo from Analog Devices. Confirmed specifications: 2.3 V to 5.5 V input; adjustable output (the -02 submodel corresponds to the 1.2 V to 3.3 V range); 600 mA maximum output; LFCSP-8 (3 × 3 mm) package. Operating temperature: -40°C to 125°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ADM7155ACPZ-02-R7.jpg",
-    "alt": "Analog Devices ADM7155ACPZ-02-R7 超低噪声LDO线性稳压器 product image",
-    "imageNote": "图片类型：未找到可靠匹配图片（Logo占位）。本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
+    "alt": "Analog Devices ADM7155ACPZ-02-R7 1.8 nV/√Hz ultra-low-noise, high-PSRR, 600 mA LDO product image",
+    "imageNote": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "电源管理芯片"
+        "Integrated circuits (IC) / Power management ICs"
       ],
       [
         "Product subcategory",
-        "超低噪声LDO线性稳压器"
+        "Ultra-low-noise LDO linear regulator"
       ],
       [
         "Function",
-        "1.8nV/√Hz超低噪声高PSRR 600mA LDO"
+        "1.8 nV/√Hz ultra-low-noise, high-PSRR, 600 mA LDO"
       ],
       [
-        "Provided specifications",
-        "输入2.3V~5.5V，输出电压可调(02子型号对应1.2V~3.3V范围)，最大输出600mA，LFCSP-8(3×3mm)封装，-40°C~125°C"
+        "Confirmed specifications",
+        "2.3 V to 5.5 V input; adjustable output (the -02 submodel corresponds to the 1.2 V to 3.3 V range); 600 mA maximum output; LFCSP-8 (3 × 3 mm) package"
       ],
       [
         "Operating temperature",
-        "-40°C~125°C"
+        "-40°C to 125°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "ADI ADM7155系列ACPZ为8引脚LFCSP封装，-02对应特定输出电压调压档位"
+        "Source basis",
+        "ADI ADM7155 family documentation: ACPZ is the 8-lead LFCSP package and -02 identifies the output-voltage option"
       ]
     ],
-    "about": "ADM7155ACPZ-02-R7  is  Analog Devices ofultra-low-noise LDO linear regulator，classified underintegrated circuits(IC) / power management IC / ultra-low-noise LDO linear regulator. Available function description: 1.8nV/√Hzultra-low-noisehighPSRR 600mA LDO. Key specifications: input2.3V~5.5V，output voltageadjustable(02cellmodelcorresponding1.2V~3.3Vrange)，maximumoutput600mA，LFCSP-8(3×3mm)package，-40°C~125°C. operating temperature: -40°C~125°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The ADM7155ACPZ-02-R7 is described in the supplied materials as a 1.8 nv/√hz ultra-low-noise, high-psrr, 600 ma ldo from Analog Devices. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI ADM7155 family documentation: ACPZ is the 8-lead LFCSP package and -02 identifies the output-voltage option.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "1.8nV/√Hz超低噪声高PSRR 600mA LDO",
-      "输入2.3V~5.5V，输出电压可调(02子型号对应1.2V~3.3V范围)，最大输出600mA，LFCSP-8(3×3mm)封装，-40°C~125°C",
-      "工作温度：-40°C~125°C",
-      "认证/标准：RoHS"
+      "1.8 nV/√Hz ultra-low-noise, high-PSRR, 600 mA LDO",
+      "2.3 V to 5.5 V input; adjustable output (the -02 submodel corresponds to the 1.2 V to 3.3 V range); 600 mA maximum output; LFCSP-8 (3 × 3 mm) package",
+      "Operating temperature: -40°C to 125°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于电源管理芯片 / 超低噪声LDO线性稳压器相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to ultra-low-noise ldo linear regulator.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request ADM7155ACPZ-02-R7 price and availability?",
-        "a": "请提供型号 ADM7155ACPZ-02-R7、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number ADM7155ACPZ-02-R7, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for ADM7155ACPZ-02-R7?",
-        "a": "当前已提供并保留：品牌/制造商 Analog Devices；产品大类 集成电路(IC)；产品分类 电源管理芯片；产品子类 超低噪声LDO线性稳压器；功能描述 1.8nV/√Hz超低噪声高PSRR 600mA LDO；主要规格 输入2.3V~5.5V，输出电压可调(02子型号对应1.2V~3.3V范围)，最大输出600mA，LFCSP-8(3×3mm)封装，-40°C~125°C；工作温度 -40°C~125°C；认证/标准 RoHS；资料来源 ADI ADM7155系列ACPZ为8引脚LFCSP封装，-02对应特定输出电压调压档位。"
+        "a": "The supplied information retained for ADM7155ACPZ-02-R7 is: brand/manufacturer Analog Devices; function 1.8 nV/√Hz ultra-low-noise, high-PSRR, 600 mA LDO; confirmed specifications 2.3 V to 5.5 V input; adjustable output (the -02 submodel corresponds to the 1.2 V to 3.3 V range); 600 mA maximum output; LFCSP-8 (3 × 3 mm) package; operating temperature -40°C to 125°C; certification / standard RoHS; source basis ADI ADM7155 family documentation: ACPZ is the 8-lead LFCSP package and -02 identifies the output-voltage option."
       },
       {
         "q": "Can you provide a replacement for ADM7155ACPZ-02-R7?",
-        "a": "可按 集成电路(IC) / 电源管理芯片 / 超低噪声LDO线性稳压器 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Power management ICs / Ultra-low-noise LDO linear regulator, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for ADM7155ACPZ-02-R7?",
-        "a": "当前页面使用未找到可靠匹配图片（Logo占位）。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ADM7155ACPZ-02-R7, Analog Devices, 集成电路(IC), 电源管理芯片, 超低噪声LDO线性稳压器, 1.8nV/√Hz超低噪声高PSRR 600mA LDO, 输入2.3V~5.5V，输出电压可调(02子型号对应1.2V~3.3V范围)，最大输出600mA，LFCSP-8(3×3mm)封装，-40°C~125°C, -40°C~125°C, RoHS",
+    "keywords": "ADM7155ACPZ-02-R7, Analog Devices, Integrated circuits (IC) / Power management ICs, Ultra-low-noise LDO linear regulator, 1.8 nV/√Hz ultra-low-noise, high-PSRR, 600 mA LDO, 2.3 V to 5.5 V input; adjustable output (the -02 submodel corresponds to the 1.2 V to 3.3 V range); 600 mA maximum output; LFCSP-8 (3 × 3 mm) package, -40°C to 125°C, RoHS",
     "imageType": "未找到可靠匹配图片（Logo占位）",
     "imageSource": "../_company_logo_placeholder.jpg",
     "imageEvidence": "本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
@@ -14718,88 +14690,80 @@
   "AD8630ARUZ": {
     "mpn": "AD8630ARUZ",
     "brand": "Analog Devices",
-    "title": "AD8630ARUZ | Analog Devices precision auto-zero operational amplifier | YIXINOU",
-    "category": "集成电路(IC) / 模拟芯片 / 精密自稳零运算放大器",
+    "title": "AD8630ARUZ | Four-channel, low-noise, precision auto-zero (zero-drift) operational amplifier | YIXINOU",
+    "category": "Integrated circuits (IC) / Analog ICs",
     "categoryHref": "/all-products",
-    "summary": "AD8630ARUZ  is  Analog Devices ofprecision auto-zero operational amplifier，classified underintegrated circuits(IC) / analog ICs / precision auto-zero operational amplifier. Available function description:  four channelslow-noiseprecisionauto-zero(zero-drift)op amplify . Key specifications: supply2.7V~5.5V，inputoffset voltagemaximum5μV，offset drift0.005μV/°C，bandwidth2.5MHz，TSSOP-14(RU-14)package，-40°C~125°C. operating temperature: -40°C~125°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The AD8630ARUZ is a four-channel, low-noise, precision auto-zero (zero-drift) operational amplifier from Analog Devices. Confirmed specifications: 2.7 V to 5.5 V supply; maximum 5 μV input offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; TSSOP-14 (RU-14) package. Operating temperature: -40°C to 125°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AD8630ARUZ.jpg",
-    "alt": "Analog Devices AD8630ARUZ 精密自稳零运算放大器 product image",
-    "imageNote": "图片类型：未找到可靠匹配图片（Logo占位）。本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
+    "alt": "Analog Devices AD8630ARUZ Four-channel, low-noise, precision auto-zero (zero-drift) operational amplifier product image",
+    "imageNote": "No reliable matching image was found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "模拟芯片"
+        "Integrated circuits (IC) / Analog ICs"
       ],
       [
         "Product subcategory",
-        "精密自稳零运算放大器"
+        "Precision auto-zero operational amplifier"
       ],
       [
         "Function",
-        "四通道低噪声精密自稳零(零漂移)运放"
+        "Four-channel, low-noise, precision auto-zero (zero-drift) operational amplifier"
       ],
       [
-        "Provided specifications",
-        "供电2.7V~5.5V，输入失调电压最大5μV，失调漂移0.005μV/°C，带宽2.5MHz，TSSOP-14(RU-14)封装，-40°C~125°C"
+        "Confirmed specifications",
+        "2.7 V to 5.5 V supply; maximum 5 μV input offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; TSSOP-14 (RU-14) package"
       ],
       [
         "Operating temperature",
-        "-40°C~125°C"
+        "-40°C to 125°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "ADI AD8630为四通道自稳零运放(对应双通道AD8629)，ARUZ为TSSOP-14封装"
+        "Source basis",
+        "ADI AD8630 documentation: four-channel auto-zero amplifier corresponding to dual-channel AD8629; ARUZ denotes TSSOP-14"
       ]
     ],
-    "about": "AD8630ARUZ  is  Analog Devices ofprecision auto-zero operational amplifier，classified underintegrated circuits(IC) / analog ICs / precision auto-zero operational amplifier. Available function description:  four channelslow-noiseprecisionauto-zero(zero-drift)op amplify . Key specifications: supply2.7V~5.5V，inputoffset voltagemaximum5μV，offset drift0.005μV/°C，bandwidth2.5MHz，TSSOP-14(RU-14)package，-40°C~125°C. operating temperature: -40°C~125°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The AD8630ARUZ is described in the supplied materials as a four-channel, low-noise, precision auto-zero (zero-drift) operational amplifier from Analog Devices. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI AD8630 documentation: four-channel auto-zero amplifier corresponding to dual-channel AD8629; ARUZ denotes TSSOP-14.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "四通道低噪声精密自稳零(零漂移)运放",
-      "供电2.7V~5.5V，输入失调电压最大5μV，失调漂移0.005μV/°C，带宽2.5MHz，TSSOP-14(RU-14)封装，-40°C~125°C",
-      "工作温度：-40°C~125°C",
-      "认证/标准：RoHS"
+      "Four-channel, low-noise, precision auto-zero (zero-drift) operational amplifier",
+      "2.7 V to 5.5 V supply; maximum 5 μV input offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; TSSOP-14 (RU-14) package",
+      "Operating temperature: -40°C to 125°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于模拟芯片 / 精密自稳零运算放大器相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to precision auto-zero operational amplifier.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request AD8630ARUZ price and availability?",
-        "a": "请提供型号 AD8630ARUZ、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number AD8630ARUZ, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for AD8630ARUZ?",
-        "a": "当前已提供并保留：品牌/制造商 Analog Devices；产品大类 集成电路(IC)；产品分类 模拟芯片；产品子类 精密自稳零运算放大器；功能描述 四通道低噪声精密自稳零(零漂移)运放；主要规格 供电2.7V~5.5V，输入失调电压最大5μV，失调漂移0.005μV/°C，带宽2.5MHz，TSSOP-14(RU-14)封装，-40°C~125°C；工作温度 -40°C~125°C；认证/标准 RoHS；资料来源 ADI AD8630为四通道自稳零运放(对应双通道AD8629)，ARUZ为TSSOP-14封装。"
+        "a": "The supplied information retained for AD8630ARUZ is: brand/manufacturer Analog Devices; function Four-channel, low-noise, precision auto-zero (zero-drift) operational amplifier; confirmed specifications 2.7 V to 5.5 V supply; maximum 5 μV input offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; TSSOP-14 (RU-14) package; operating temperature -40°C to 125°C; certification / standard RoHS; source basis ADI AD8630 documentation: four-channel auto-zero amplifier corresponding to dual-channel AD8629; ARUZ denotes TSSOP-14."
       },
       {
         "q": "Can you provide a replacement for AD8630ARUZ?",
-        "a": "可按 集成电路(IC) / 模拟芯片 / 精密自稳零运算放大器 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Analog ICs / Precision auto-zero operational amplifier, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for AD8630ARUZ?",
-        "a": "当前页面使用未找到可靠匹配图片（Logo占位）。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "No reliable matching image was found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AD8630ARUZ, Analog Devices, 集成电路(IC), 模拟芯片, 精密自稳零运算放大器, 四通道低噪声精密自稳零(零漂移)运放, 供电2.7V~5.5V，输入失调电压最大5μV，失调漂移0.005μV/°C，带宽2.5MHz，TSSOP-14(RU-14)封装，-40°C~125°C, -40°C~125°C, RoHS",
+    "keywords": "AD8630ARUZ, Analog Devices, Integrated circuits (IC) / Analog ICs, Precision auto-zero operational amplifier, Four-channel, low-noise, precision auto-zero (zero-drift) operational amplifier, 2.7 V to 5.5 V supply; maximum 5 μV input offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; TSSOP-14 (RU-14) package, -40°C to 125°C, RoHS",
     "imageType": "未找到可靠匹配图片（Logo占位）",
     "imageSource": "../_company_logo_placeholder.jpg",
     "imageEvidence": "本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
@@ -15085,56 +15049,48 @@
   "ADM2587EBRWZ": {
     "mpn": "ADM2587EBRWZ",
     "brand": "Analog Devices",
-    "title": "ADM2587EBRWZ | Analog Devices isolated RS-485/RS-422 transceiver | YIXINOU",
-    "category": "集成电路(IC) / 隔离器 / 隔离式RS-485/RS-422收发器",
+    "title": "ADM2587EBRWZ | RS-485 transceiver with integrated isolated DC-DC, 2.5 kV signal and power isolation | YIXINOU",
+    "category": "Integrated circuits (IC) / Isolators",
     "categoryHref": "/all-products",
-    "summary": "ADM2587EBRWZ  is  Analog Devices ofisolated RS-485/RS-422 transceiver，classified underintegrated circuits(IC) / isolated device  / isolated RS-485/RS-422 transceiver. Available function description: integratedisolatedDC-DCof2.5kVsignalandpowerisolatedRS-485transceiver. Key specifications: isolation withstand voltage2.5kV rms，integratedisoPowerisolatedpower，rate500kbps，±15kV ESDprotection，SOIC-20wide-bodypackage，-40°C~85°C. operating temperature: -40°C~85°C. Certifications/standards: UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The ADM2587EBRWZ is a rs-485 transceiver with integrated isolated dc-dc, 2.5 kv signal and power isolation from Analog Devices. Confirmed specifications: 2.5 kV rms isolation withstand voltage; integrated isoPower isolated supply; 500 kbps data rate; ±15 kV ESD protection; wide-body SOIC-20 package. Operating temperature: -40°C to 85°C. Certification / standard: UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ADM2587EBRWZ.jpg",
-    "alt": "Analog Devices ADM2587EBRWZ 隔离式RS-485/RS-422收发器 product image",
-    "imageNote": "图片类型：未找到可靠匹配图片（Logo占位）。本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
+    "alt": "Analog Devices ADM2587EBRWZ RS-485 transceiver with integrated isolated DC-DC, 2.5 kV signal and power isolation product image",
+    "imageNote": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "隔离器"
+        "Integrated circuits (IC) / Isolators"
       ],
       [
         "Product subcategory",
-        "隔离式RS-485/RS-422收发器"
+        "Isolated RS-485/RS-422 transceiver"
       ],
       [
         "Function",
-        "集成隔离DC-DC的2.5kV信号与电源隔离RS-485收发器"
+        "RS-485 transceiver with integrated isolated DC-DC, 2.5 kV signal and power isolation"
       ],
       [
-        "Provided specifications",
-        "隔离耐压2.5kV rms，集成isoPower隔离电源，速率500kbps，±15kV ESD保护，SOIC-20宽体封装，-40°C~85°C"
+        "Confirmed specifications",
+        "2.5 kV rms isolation withstand voltage; integrated isoPower isolated supply; 500 kbps data rate; ±15 kV ESD protection; wide-body SOIC-20 package"
       ],
       [
         "Operating temperature",
-        "-40°C~85°C"
+        "-40°C to 85°C"
       ],
       [
         "Certification / standard",
         "UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "ADI官方ADM2587EBRWZ产品资料明确2.5kV隔离、500kbps及20引脚宽体SOIC封装"
+        "Source basis",
+        "ADI ADM2587EBRWZ documentation confirming 2.5 kV isolation, 500 kbps, and 20-lead wide-body SOIC package"
       ]
     ],
-    "about": "ADM2587EBRWZ  is  Analog Devices ofisolated RS-485/RS-422 transceiver，classified underintegrated circuits(IC) / isolated device  / isolated RS-485/RS-422 transceiver. Available function description: integratedisolatedDC-DCof2.5kVsignalandpowerisolatedRS-485transceiver. Key specifications: isolation withstand voltage2.5kV rms，integratedisoPowerisolatedpower，rate500kbps，±15kV ESDprotection，SOIC-20wide-bodypackage，-40°C~85°C. operating temperature: -40°C~85°C. Certifications/standards: UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The ADM2587EBRWZ is described in the supplied materials as a rs-485 transceiver with integrated isolated dc-dc, 2.5 kv signal and power isolation from Analog Devices. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI ADM2587EBRWZ documentation confirming 2.5 kV isolation, 500 kbps, and 20-lead wide-body SOIC package.",
     "standards": [
       "UL 1577",
       "VDE 0884-10",
@@ -15142,34 +15098,34 @@
       "RoHS"
     ],
     "features": [
-      "集成隔离DC-DC的2.5kV信号与电源隔离RS-485收发器",
-      "隔离耐压2.5kV rms，集成isoPower隔离电源，速率500kbps，±15kV ESD保护，SOIC-20宽体封装，-40°C~85°C",
-      "工作温度：-40°C~85°C",
-      "认证/标准：UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS"
+      "RS-485 transceiver with integrated isolated DC-DC, 2.5 kV signal and power isolation",
+      "2.5 kV rms isolation withstand voltage; integrated isoPower isolated supply; 500 kbps data rate; ±15 kV ESD protection; wide-body SOIC-20 package",
+      "Operating temperature: -40°C to 85°C",
+      "Certification / standard: UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS"
     ],
     "applications": [
-      "适用于隔离器 / 隔离式RS-485/RS-422收发器相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to isolated rs-485/rs-422 transceiver.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request ADM2587EBRWZ price and availability?",
-        "a": "请提供型号 ADM2587EBRWZ、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number ADM2587EBRWZ, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for ADM2587EBRWZ?",
-        "a": "当前已提供并保留：品牌/制造商 Analog Devices；产品大类 集成电路(IC)；产品分类 隔离器；产品子类 隔离式RS-485/RS-422收发器；功能描述 集成隔离DC-DC的2.5kV信号与电源隔离RS-485收发器；主要规格 隔离耐压2.5kV rms，集成isoPower隔离电源，速率500kbps，±15kV ESD保护，SOIC-20宽体封装，-40°C~85°C；工作温度 -40°C~85°C；认证/标准 UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS；资料来源 ADI官方ADM2587EBRWZ产品资料明确2.5kV隔离、500kbps及20引脚宽体SOIC封装。"
+        "a": "The supplied information retained for ADM2587EBRWZ is: brand/manufacturer Analog Devices; function RS-485 transceiver with integrated isolated DC-DC, 2.5 kV signal and power isolation; confirmed specifications 2.5 kV rms isolation withstand voltage; integrated isoPower isolated supply; 500 kbps data rate; ±15 kV ESD protection; wide-body SOIC-20 package; operating temperature -40°C to 85°C; certification / standard UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS; source basis ADI ADM2587EBRWZ documentation confirming 2.5 kV isolation, 500 kbps, and 20-lead wide-body SOIC package."
       },
       {
         "q": "Can you provide a replacement for ADM2587EBRWZ?",
-        "a": "可按 集成电路(IC) / 隔离器 / 隔离式RS-485/RS-422收发器 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Isolators / Isolated RS-485/RS-422 transceiver, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for ADM2587EBRWZ?",
-        "a": "当前页面使用未找到可靠匹配图片（Logo占位）。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ADM2587EBRWZ, Analog Devices, 集成电路(IC), 隔离器, 隔离式RS-485/RS-422收发器, 集成隔离DC-DC的2.5kV信号与电源隔离RS-485收发器, 隔离耐压2.5kV rms，集成isoPower隔离电源，速率500kbps，±15kV ESD保护，SOIC-20宽体封装，-40°C~85°C, -40°C~85°C, UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS",
+    "keywords": "ADM2587EBRWZ, Analog Devices, Integrated circuits (IC) / Isolators, Isolated RS-485/RS-422 transceiver, RS-485 transceiver with integrated isolated DC-DC, 2.5 kV signal and power isolation, 2.5 kV rms isolation withstand voltage; integrated isoPower isolated supply; 500 kbps data rate; ±15 kV ESD protection; wide-body SOIC-20 package, -40°C to 85°C, UL 1577, VDE 0884-10, TIA/EIA-485-A, RoHS",
     "imageType": "未找到可靠匹配图片（Logo占位）",
     "imageSource": "../_company_logo_placeholder.jpg",
     "imageEvidence": "本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
@@ -15179,89 +15135,81 @@
   "AD5664RBRMZ-5": {
     "mpn": "AD5664RBRMZ-5",
     "brand": "Analog Devices",
-    "title": "AD5664RBRMZ-5 | Analog Devices quad 16-bit digital-to-analog converter(DAC) | YIXINOU",
-    "category": "集成电路(IC) / 数据转换器 / 四通道16位数模转换器(DAC)",
+    "title": "AD5664RBRMZ-5 | Quad 16-bit serial-input DAC with an integrated 2.5 V reference | YIXINOU",
+    "category": "Integrated circuits (IC) / Data converters",
     "categoryHref": "/all-products",
-    "summary": "AD5664RBRMZ-5  is  Analog Devices ofquad 16-bit digital-to-analog converter(DAC)，classified underintegrated circuits(IC) / data converters / quad 16-bit digital-to-analog converter(DAC). Available function description: integrated2.5Vreferenceof four channels16-bitserialinputDAC. Key specifications: 16-bitresolution，4channelsvoltageoutput，integrated2.5V 5ppm/°Creference source ，supply2.7V~5.5V，SPIinterface，MSOP-10(RM-10)package，-40°C~105°C. operating temperature: -40°C~105°C. Certifications/standards: SPI, RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The AD5664RBRMZ-5 is a quad 16-bit serial-input dac with an integrated 2.5 v reference from Analog Devices. Confirmed specifications: 16-bit resolution; four voltage-output channels; integrated 2.5 V, 5 ppm/°C reference; 2.7 V to 5.5 V supply; SPI interface; MSOP-10 (RM-10) package. Operating temperature: -40°C to 105°C. Certification / standard: SPI, RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AD5664RBRMZ-5.jpg",
-    "alt": "Analog Devices AD5664RBRMZ-5 四通道16位数模转换器(DAC) product image",
-    "imageNote": "图片类型：未找到可靠匹配图片（Logo占位）。本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
+    "alt": "Analog Devices AD5664RBRMZ-5 Quad 16-bit serial-input DAC with an integrated 2.5 V reference product image",
+    "imageNote": "No reliable matching image was found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "数据转换器"
+        "Integrated circuits (IC) / Data converters"
       ],
       [
         "Product subcategory",
-        "四通道16位数模转换器(DAC)"
+        "Quad 16-bit digital-to-analog converter (DAC)"
       ],
       [
         "Function",
-        "内置2.5V基准的四通道16位串行输入DAC"
+        "Quad 16-bit serial-input DAC with an integrated 2.5 V reference"
       ],
       [
-        "Provided specifications",
-        "16位分辨率，4通道电压输出，内置2.5V 5ppm/°C基准源，供电2.7V~5.5V，SPI接口，MSOP-10(RM-10)封装，-40°C~105°C"
+        "Confirmed specifications",
+        "16-bit resolution; four voltage-output channels; integrated 2.5 V, 5 ppm/°C reference; 2.7 V to 5.5 V supply; SPI interface; MSOP-10 (RM-10) package"
       ],
       [
         "Operating temperature",
-        "-40°C~105°C"
+        "-40°C to 105°C"
       ],
       [
         "Certification / standard",
         "SPI, RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "ADI官方AD5664R规格书明确四通道16位、内置2.5V基准(-5后缀)及MSOP-10封装"
+        "Source basis",
+        "ADI AD5664R documentation: four 16-bit channels, integrated 2.5 V reference for the -5 suffix, and MSOP-10 package"
       ]
     ],
-    "about": "AD5664RBRMZ-5  is  Analog Devices ofquad 16-bit digital-to-analog converter(DAC)，classified underintegrated circuits(IC) / data converters / quad 16-bit digital-to-analog converter(DAC). Available function description: integrated2.5Vreferenceof four channels16-bitserialinputDAC. Key specifications: 16-bitresolution，4channelsvoltageoutput，integrated2.5V 5ppm/°Creference source ，supply2.7V~5.5V，SPIinterface，MSOP-10(RM-10)package，-40°C~105°C. operating temperature: -40°C~105°C. Certifications/standards: SPI, RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The AD5664RBRMZ-5 is described in the supplied materials as a quad 16-bit serial-input dac with an integrated 2.5 v reference from Analog Devices. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI AD5664R documentation: four 16-bit channels, integrated 2.5 V reference for the -5 suffix, and MSOP-10 package.",
     "standards": [
       "SPI",
       "RoHS"
     ],
     "features": [
-      "内置2.5V基准的四通道16位串行输入DAC",
-      "16位分辨率，4通道电压输出，内置2.5V 5ppm/°C基准源，供电2.7V~5.5V，SPI接口，MSOP-10(RM-10)封装，-40°C~105°C",
-      "工作温度：-40°C~105°C",
-      "认证/标准：SPI, RoHS"
+      "Quad 16-bit serial-input DAC with an integrated 2.5 V reference",
+      "16-bit resolution; four voltage-output channels; integrated 2.5 V, 5 ppm/°C reference; 2.7 V to 5.5 V supply; SPI interface; MSOP-10 (RM-10) package",
+      "Operating temperature: -40°C to 105°C",
+      "Certification / standard: SPI, RoHS"
     ],
     "applications": [
-      "适用于数据转换器 / 四通道16位数模转换器(DAC)相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to quad 16-bit digital-to-analog converter (dac).",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request AD5664RBRMZ-5 price and availability?",
-        "a": "请提供型号 AD5664RBRMZ-5、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number AD5664RBRMZ-5, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for AD5664RBRMZ-5?",
-        "a": "当前已提供并保留：品牌/制造商 Analog Devices；产品大类 集成电路(IC)；产品分类 数据转换器；产品子类 四通道16位数模转换器(DAC)；功能描述 内置2.5V基准的四通道16位串行输入DAC；主要规格 16位分辨率，4通道电压输出，内置2.5V 5ppm/°C基准源，供电2.7V~5.5V，SPI接口，MSOP-10(RM-10)封装，-40°C~105°C；工作温度 -40°C~105°C；认证/标准 SPI, RoHS；资料来源 ADI官方AD5664R规格书明确四通道16位、内置2.5V基准(-5后缀)及MSOP-10封装。"
+        "a": "The supplied information retained for AD5664RBRMZ-5 is: brand/manufacturer Analog Devices; function Quad 16-bit serial-input DAC with an integrated 2.5 V reference; confirmed specifications 16-bit resolution; four voltage-output channels; integrated 2.5 V, 5 ppm/°C reference; 2.7 V to 5.5 V supply; SPI interface; MSOP-10 (RM-10) package; operating temperature -40°C to 105°C; certification / standard SPI, RoHS; source basis ADI AD5664R documentation: four 16-bit channels, integrated 2.5 V reference for the -5 suffix, and MSOP-10 package."
       },
       {
         "q": "Can you provide a replacement for AD5664RBRMZ-5?",
-        "a": "可按 集成电路(IC) / 数据转换器 / 四通道16位数模转换器(DAC) 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Data converters / Quad 16-bit digital-to-analog converter (DAC), but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for AD5664RBRMZ-5?",
-        "a": "当前页面使用未找到可靠匹配图片（Logo占位）。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "No reliable matching image was found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AD5664RBRMZ-5, Analog Devices, 集成电路(IC), 数据转换器, 四通道16位数模转换器(DAC), 内置2.5V基准的四通道16位串行输入DAC, 16位分辨率，4通道电压输出，内置2.5V 5ppm/°C基准源，供电2.7V~5.5V，SPI接口，MSOP-10(RM-10)封装，-40°C~105°C, -40°C~105°C, SPI, RoHS",
+    "keywords": "AD5664RBRMZ-5, Analog Devices, Integrated circuits (IC) / Data converters, Quad 16-bit digital-to-analog converter (DAC), Quad 16-bit serial-input DAC with an integrated 2.5 V reference, 16-bit resolution; four voltage-output channels; integrated 2.5 V, 5 ppm/°C reference; 2.7 V to 5.5 V supply; SPI interface; MSOP-10 (RM-10) package, -40°C to 105°C, SPI, RoHS",
     "imageType": "未找到可靠匹配图片（Logo占位）",
     "imageSource": "../_company_logo_placeholder.jpg",
     "imageEvidence": "本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
@@ -15271,88 +15219,80 @@
   "AD8629ARMZ-REEL": {
     "mpn": "AD8629ARMZ-REEL",
     "brand": "Analog Devices",
-    "title": "AD8629ARMZ-REEL | Analog Devices precision auto-zero operational amplifier | YIXINOU",
-    "category": "集成电路(IC) / 模拟芯片 / 精密自稳零运算放大器",
+    "title": "AD8629ARMZ-REEL | Dual-channel, low-noise, precision auto-zero (zero-drift) operational amplifier | YIXINOU",
+    "category": "Integrated circuits (IC) / Analog ICs",
     "categoryHref": "/all-products",
-    "summary": "AD8629ARMZ-REEL  is  Analog Devices ofprecision auto-zero operational amplifier，classified underintegrated circuits(IC) / analog ICs / precision auto-zero operational amplifier. Available function description: dual-channellow-noiseprecisionauto-zero(zero-drift)op amplify . Key specifications: supply2.7V~5.5V，offset voltagemaximum5μV，offset drift0.005μV/°C，bandwidth2.5MHz，MSOP-8(RM-8)package，-40°C~125°C. operating temperature: -40°C~125°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The AD8629ARMZ-REEL is a dual-channel, low-noise, precision auto-zero (zero-drift) operational amplifier from Analog Devices. Confirmed specifications: 2.7 V to 5.5 V supply; maximum 5 μV offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; MSOP-8 (RM-8) package. Operating temperature: -40°C to 125°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AD8629ARMZ-REEL.jpg",
-    "alt": "Analog Devices AD8629ARMZ-REEL 精密自稳零运算放大器 product image",
-    "imageNote": "图片类型：未找到可靠匹配图片（Logo占位）。本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
+    "alt": "Analog Devices AD8629ARMZ-REEL Dual-channel, low-noise, precision auto-zero (zero-drift) operational amplifier product image",
+    "imageNote": "No reliable matching image was found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "模拟芯片"
+        "Integrated circuits (IC) / Analog ICs"
       ],
       [
         "Product subcategory",
-        "精密自稳零运算放大器"
+        "Precision auto-zero operational amplifier"
       ],
       [
         "Function",
-        "双通道低噪声精密自稳零(零漂移)运放"
+        "Dual-channel, low-noise, precision auto-zero (zero-drift) operational amplifier"
       ],
       [
-        "Provided specifications",
-        "供电2.7V~5.5V，失调电压最大5μV，失调漂移0.005μV/°C，带宽2.5MHz，MSOP-8(RM-8)封装，-40°C~125°C"
+        "Confirmed specifications",
+        "2.7 V to 5.5 V supply; maximum 5 μV offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; MSOP-8 (RM-8) package"
       ],
       [
         "Operating temperature",
-        "-40°C~125°C"
+        "-40°C to 125°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "ADI官方AD8629ARMZ页面确认双通道低噪声自稳零运放及MSOP-8封装"
+        "Source basis",
+        "ADI AD8629ARMZ documentation confirming the dual-channel low-noise auto-zero amplifier and MSOP-8 package"
       ]
     ],
-    "about": "AD8629ARMZ-REEL  is  Analog Devices ofprecision auto-zero operational amplifier，classified underintegrated circuits(IC) / analog ICs / precision auto-zero operational amplifier. Available function description: dual-channellow-noiseprecisionauto-zero(zero-drift)op amplify . Key specifications: supply2.7V~5.5V，offset voltagemaximum5μV，offset drift0.005μV/°C，bandwidth2.5MHz，MSOP-8(RM-8)package，-40°C~125°C. operating temperature: -40°C~125°C. Certifications/standards: RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The AD8629ARMZ-REEL is described in the supplied materials as a dual-channel, low-noise, precision auto-zero (zero-drift) operational amplifier from Analog Devices. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI AD8629ARMZ documentation confirming the dual-channel low-noise auto-zero amplifier and MSOP-8 package.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "双通道低噪声精密自稳零(零漂移)运放",
-      "供电2.7V~5.5V，失调电压最大5μV，失调漂移0.005μV/°C，带宽2.5MHz，MSOP-8(RM-8)封装，-40°C~125°C",
-      "工作温度：-40°C~125°C",
-      "认证/标准：RoHS"
+      "Dual-channel, low-noise, precision auto-zero (zero-drift) operational amplifier",
+      "2.7 V to 5.5 V supply; maximum 5 μV offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; MSOP-8 (RM-8) package",
+      "Operating temperature: -40°C to 125°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于模拟芯片 / 精密自稳零运算放大器相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to precision auto-zero operational amplifier.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request AD8629ARMZ-REEL price and availability?",
-        "a": "请提供型号 AD8629ARMZ-REEL、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number AD8629ARMZ-REEL, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for AD8629ARMZ-REEL?",
-        "a": "当前已提供并保留：品牌/制造商 Analog Devices；产品大类 集成电路(IC)；产品分类 模拟芯片；产品子类 精密自稳零运算放大器；功能描述 双通道低噪声精密自稳零(零漂移)运放；主要规格 供电2.7V~5.5V，失调电压最大5μV，失调漂移0.005μV/°C，带宽2.5MHz，MSOP-8(RM-8)封装，-40°C~125°C；工作温度 -40°C~125°C；认证/标准 RoHS；资料来源 ADI官方AD8629ARMZ页面确认双通道低噪声自稳零运放及MSOP-8封装。"
+        "a": "The supplied information retained for AD8629ARMZ-REEL is: brand/manufacturer Analog Devices; function Dual-channel, low-noise, precision auto-zero (zero-drift) operational amplifier; confirmed specifications 2.7 V to 5.5 V supply; maximum 5 μV offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; MSOP-8 (RM-8) package; operating temperature -40°C to 125°C; certification / standard RoHS; source basis ADI AD8629ARMZ documentation confirming the dual-channel low-noise auto-zero amplifier and MSOP-8 package."
       },
       {
         "q": "Can you provide a replacement for AD8629ARMZ-REEL?",
-        "a": "可按 集成电路(IC) / 模拟芯片 / 精密自稳零运算放大器 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Analog ICs / Precision auto-zero operational amplifier, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for AD8629ARMZ-REEL?",
-        "a": "当前页面使用未找到可靠匹配图片（Logo占位）。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "No reliable matching image was found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AD8629ARMZ-REEL, Analog Devices, 集成电路(IC), 模拟芯片, 精密自稳零运算放大器, 双通道低噪声精密自稳零(零漂移)运放, 供电2.7V~5.5V，失调电压最大5μV，失调漂移0.005μV/°C，带宽2.5MHz，MSOP-8(RM-8)封装，-40°C~125°C, -40°C~125°C, RoHS",
+    "keywords": "AD8629ARMZ-REEL, Analog Devices, Integrated circuits (IC) / Analog ICs, Precision auto-zero operational amplifier, Dual-channel, low-noise, precision auto-zero (zero-drift) operational amplifier, 2.7 V to 5.5 V supply; maximum 5 μV offset voltage; 0.005 μV/°C offset drift; 2.5 MHz bandwidth; MSOP-8 (RM-8) package, -40°C to 125°C, RoHS",
     "imageType": "未找到可靠匹配图片（Logo占位）",
     "imageSource": "../_company_logo_placeholder.jpg",
     "imageEvidence": "本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
@@ -15455,90 +15395,82 @@
   "ADE7880": {
     "mpn": "ADE7880",
     "brand": "Analog Devices",
-    "title": "ADE7880 | Analog Devices high-accuracy three-phase energy metering AFE/IC | YIXINOU",
-    "category": "集成电路(IC) / 模拟芯片 / 高精度三相电能计量AFE/IC",
+    "title": "ADE7880 | High-accuracy multiphase energy-metering IC with harmonic analysis | YIXINOU",
+    "category": "Integrated circuits (IC) / Analog ICs",
     "categoryHref": "/all-products",
-    "summary": "ADE7880  is  Analog Devices ofhigh-accuracy three-phase energy metering AFE/IC，classified underintegrated circuits(IC) / analog ICs / high-accuracy three-phase energy metering AFE/IC. Available function description: supportsharmonic analysisofhigh-accuracymultiphaseenergy meteringIC. Key specifications: measuresactive/reactive/apparent energyandindividual harmonics，active electrical energyaccuracy0.1%(1000:1dynamic range)，LFCSP-40(6×6mm)package，-40°C~85°C. operating temperature: -40°C~85°C. Certifications/standards: IEC 62053-21/22/23, ANSI C12.20, RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "summary": "The ADE7880 is a high-accuracy multiphase energy-metering ic with harmonic analysis from Analog Devices. Confirmed specifications: Measures active, reactive, and apparent energy and individual harmonics; 0.1% active-energy accuracy (1000:1 dynamic range); LFCSP-40 (6 × 6 mm) package. Operating temperature: -40°C to 85°C. Certification / standard: IEC 62053-21/22/23, ANSI C12.20, RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ADE7880.jpg",
-    "alt": "Analog Devices ADE7880 高精度三相电能计量AFE/IC product image",
-    "imageNote": "图片类型：未找到可靠匹配图片（Logo占位）。本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
+    "alt": "Analog Devices ADE7880 High-accuracy multiphase energy-metering IC with harmonic analysis product image",
+    "imageNote": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices"
       ],
       [
-        "Product family",
-        "集成电路(IC)"
-      ],
-      [
         "Product category",
-        "模拟芯片"
+        "Integrated circuits (IC) / Analog ICs"
       ],
       [
         "Product subcategory",
-        "高精度三相电能计量AFE/IC"
+        "High-accuracy three-phase energy-metering AFE/IC"
       ],
       [
         "Function",
-        "支持谐波分析的高精度多相电能计量IC"
+        "High-accuracy multiphase energy-metering IC with harmonic analysis"
       ],
       [
-        "Provided specifications",
-        "测量有功/无功/视在电能及各次谐波，有功电能精度0.1%(1000:1动态范围)，LFCSP-40(6×6mm)封装，-40°C~85°C"
+        "Confirmed specifications",
+        "Measures active, reactive, and apparent energy and individual harmonics; 0.1% active-energy accuracy (1000:1 dynamic range); LFCSP-40 (6 × 6 mm) package"
       ],
       [
         "Operating temperature",
-        "-40°C~85°C"
+        "-40°C to 85°C"
       ],
       [
         "Certification / standard",
         "IEC 62053-21/22/23, ANSI C12.20, RoHS"
       ],
       [
-        "Information confidence",
-        "高"
-      ],
-      [
-        "Information source",
-        "ADI官方ADE7880产品页明确高精度三相电能计量IC及谐波测量功能"
+        "Source basis",
+        "ADI ADE7880 product documentation confirming three-phase energy metering and harmonic measurement"
       ]
     ],
-    "about": "ADE7880  is  Analog Devices ofhigh-accuracy three-phase energy metering AFE/IC，classified underintegrated circuits(IC) / analog ICs / high-accuracy three-phase energy metering AFE/IC. Available function description: supportsharmonic analysisofhigh-accuracymultiphaseenergy meteringIC. Key specifications: measuresactive/reactive/apparent energyandindividual harmonics，active electrical energyaccuracy0.1%(1000:1dynamic range)，LFCSP-40(6×6mm)package，-40°C~85°C. operating temperature: -40°C~85°C. Certifications/standards: IEC 62053-21/22/23, ANSI C12.20, RoHS. For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation; this page does not fabricate inventory or pricing that has not been provided. ",
+    "about": "The ADE7880 is described in the supplied materials as a high-accuracy multiphase energy-metering ic with harmonic analysis from Analog Devices. The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI ADE7880 product documentation confirming three-phase energy metering and harmonic measurement.",
     "standards": [
       "IEC 62053-21/22/23",
       "ANSI C12.20",
       "RoHS"
     ],
     "features": [
-      "支持谐波分析的高精度多相电能计量IC",
-      "测量有功/无功/视在电能及各次谐波，有功电能精度0.1%(1000:1动态范围)，LFCSP-40(6×6mm)封装，-40°C~85°C",
-      "工作温度：-40°C~85°C",
-      "认证/标准：IEC 62053-21/22/23, ANSI C12.20, RoHS"
+      "High-accuracy multiphase energy-metering IC with harmonic analysis",
+      "Measures active, reactive, and apparent energy and individual harmonics; 0.1% active-energy accuracy (1000:1 dynamic range); LFCSP-40 (6 × 6 mm) package",
+      "Operating temperature: -40°C to 85°C",
+      "Certification / standard: IEC 62053-21/22/23, ANSI C12.20, RoHS"
     ],
     "applications": [
-      "适用于模拟芯片 / 高精度三相电能计量AFE/IC相关采购、BOM核对和选型评估。",
-      "具体终端应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "For procurement, BOM checking, and component selection related to high-accuracy three-phase energy-metering afe/ic.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
         "q": "How can I request ADE7880 price and availability?",
-        "a": "请提供型号 ADE7880、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期；当前页面未提供实际库存或报价。"
+        "a": "Please provide the part number ADE7880, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
         "q": "What information is confirmed for ADE7880?",
-        "a": "当前已提供并保留：品牌/制造商 Analog Devices；产品大类 集成电路(IC)；产品分类 模拟芯片；产品子类 高精度三相电能计量AFE/IC；功能描述 支持谐波分析的高精度多相电能计量IC；主要规格 测量有功/无功/视在电能及各次谐波，有功电能精度0.1%(1000:1动态范围)，LFCSP-40(6×6mm)封装，-40°C~85°C；工作温度 -40°C~85°C；认证/标准 IEC 62053-21/22/23, ANSI C12.20, RoHS；资料来源 ADI官方ADE7880产品页明确高精度三相电能计量IC及谐波测量功能。"
+        "a": "The supplied information retained for ADE7880 is: brand/manufacturer Analog Devices; function High-accuracy multiphase energy-metering IC with harmonic analysis; confirmed specifications Measures active, reactive, and apparent energy and individual harmonics; 0.1% active-energy accuracy (1000:1 dynamic range); LFCSP-40 (6 × 6 mm) package; operating temperature -40°C to 85°C; certification / standard IEC 62053-21/22/23, ANSI C12.20, RoHS; source basis ADI ADE7880 product documentation confirming three-phase energy metering and harmonic measurement."
       },
       {
         "q": "Can you provide a replacement for ADE7880?",
-        "a": "可按 集成电路(IC) / 模拟芯片 / 高精度三相电能计量AFE/IC 进行替代选型，但必须依据数据手册、功能、已提供规格、封装/引脚、工作温度和认证/标准逐项确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Analog ICs / High-accuracy three-phase energy-metering AFE/IC, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
         "q": "What image is shown for ADE7880?",
-        "a": "当前页面使用未找到可靠匹配图片（Logo占位）。图片只用于产品/封装识别展示；采购前请索取对应批次照片、标签和可追溯资料。"
+        "a": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ADE7880, Analog Devices, 集成电路(IC), 模拟芯片, 高精度三相电能计量AFE/IC, 支持谐波分析的高精度多相电能计量IC, 测量有功/无功/视在电能及各次谐波，有功电能精度0.1%(1000:1动态范围)，LFCSP-40(6×6mm)封装，-40°C~85°C, -40°C~85°C, IEC 62053-21/22/23, ANSI C12.20, RoHS",
+    "keywords": "ADE7880, Analog Devices, Integrated circuits (IC) / Analog ICs, High-accuracy three-phase energy-metering AFE/IC, High-accuracy multiphase energy-metering IC with harmonic analysis, Measures active, reactive, and apparent energy and individual harmonics; 0.1% active-energy accuracy (1000:1 dynamic range); LFCSP-40 (6 × 6 mm) package, -40°C to 85°C, IEC 62053-21/22/23, ANSI C12.20, RoHS",
     "imageType": "未找到可靠匹配图片（Logo占位）",
     "imageSource": "../_company_logo_placeholder.jpg",
     "imageEvidence": "本轮检索未取得能同时满足官方来源、该型号/系列对应关系和封装明确性的图片；保留Logo占位，未猜测或伪造来源。",
@@ -15639,92 +15571,82 @@
   "ADR4525ARZ-R7": {
     "mpn": "ADR4525ARZ-R7",
     "brand": "Analog Devices",
-    "title": "ADR4525ARZ-R7 | Analog Devices voltage reference Genuine stock and specifications | YIXINOU",
+    "title": "ADR4525ARZ-R7 | Ultra-low-noise, high-accuracy voltage reference | YIXINOU",
     "metaTitle": "ADR4525ARZ-R7 Analog Devices (ADI) 电压基准源 - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Analog Devices (ADI) ADR4525ARZ-R7 电压基准源 原装芯片现货供应与技术资料。核心规格：输出2.5V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C；工作温度：-40°C至+125°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 模拟芯片 / 电压基准源",
+    "category": "Integrated circuits (IC) / Analog ICs",
     "categoryHref": "/all-products",
-    "summary": "ADR4525ARZ-R7  is  Analog Devices (ADI) introduced byhigh-reliability voltage reference，classified under integrated circuits(IC) / analog ICs / voltage reference. Core device function: ultra-low-noise high-accuracyvoltage reference. Key technical specifications: output2.5V, initial accuracy±0.02%, temperature drift2ppm/°C, maximum output current10mA, SOIC-8package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The ADR4525ARZ-R7 is a ultra-low-noise, high-accuracy voltage reference from Analog Devices (ADI). Confirmed specifications: 2.5 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package. Operating temperature: -40°C to +125°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ADR4525ARZ-R7.jpg",
-    "alt": "Analog Devices (ADI) ADR4525ARZ-R7 电压基准源 产品图片",
-    "imageNote": "图片类型：未找到可靠匹配图片。本轮对Analog Devices (ADI)型号ADR4525ARZ-R7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "alt": "Analog Devices (ADI) ADR4525ARZ-R7 Ultra-low-noise, high-accuracy voltage reference product image",
+    "imageNote": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices (ADI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / Analog ICs"
       ],
       [
-        "Product Category",
-        "模拟芯片"
+        "Product subcategory",
+        "Voltage reference"
       ],
       [
-        "Product Subcategory",
-        "电压基准源"
+        "Function",
+        "Ultra-low-noise, high-accuracy voltage reference"
       ],
       [
-        "Function Description",
-        "超低噪声高精度基准电压源"
+        "Confirmed specifications",
+        "2.5 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package"
       ],
       [
-        "Main Specifications",
-        "输出2.5V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C"
+        "Operating temperature",
+        "-40°C to +125°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+125°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "ADI ADR45xx系列经典2.5V超低噪声电压基准，ARZ代表SOIC-8工业级温度范围，R7为卷带包装"
+        "Source basis",
+        "ADI ADR45xx family documentation: 2.5 V ultra-low-noise reference; ARZ denotes SOIC-8 industrial temperature range and R7 tape-and-reel packaging"
       ]
     ],
-    "about": "ADR4525ARZ-R7  is  Analog Devices (ADI) introduced byhigh-reliability voltage reference，classified under integrated circuits(IC) / analog ICs / voltage reference. Core device function: ultra-low-noise high-accuracyvoltage reference. Key technical specifications: output2.5V, initial accuracy±0.02%, temperature drift2ppm/°C, maximum output current10mA, SOIC-8package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The ADR4525ARZ-R7 is described in the supplied materials as a ultra-low-noise, high-accuracy voltage reference from Analog Devices (ADI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI ADR45xx family documentation: 2.5 V ultra-low-noise reference; ARZ denotes SOIC-8 industrial temperature range and R7 tape-and-reel packaging.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：超低噪声高精度基准电压源",
-      "主要技术参数：输出2.5V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C",
-      "工作温度范围：-40°C至+125°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（ADI ADR45xx系列经典2.5V超低噪声电压基准，ARZ代表SOIC-8工业级温度范围，R7为卷带包装）"
+      "Ultra-low-noise, high-accuracy voltage reference",
+      "2.5 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package",
+      "Operating temperature: -40°C to +125°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 模拟芯片 / 电压基准源 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to voltage reference.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 ADR4525ARZ-R7 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 ADR4525ARZ-R7、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request ADR4525ARZ-R7 price and availability?",
+        "a": "Please provide the part number ADR4525ARZ-R7, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 ADR4525ARZ-R7 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 ADR4525ARZ-R7 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for ADR4525ARZ-R7?",
+        "a": "The supplied information retained for ADR4525ARZ-R7 is: brand/manufacturer Analog Devices (ADI); function Ultra-low-noise, high-accuracy voltage reference; confirmed specifications 2.5 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package; operating temperature -40°C to +125°C; certification / standard RoHS; source basis ADI ADR45xx family documentation: 2.5 V ultra-low-noise reference; ARZ denotes SOIC-8 industrial temperature range and R7 tape-and-reel packaging."
       },
       {
-        "q": "ADR4525ARZ-R7 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，ADR4525ARZ-R7 的核心功能为“超低噪声高精度基准电压源”，主要规格参数包括：输出2.5V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C，标准工作温度范围为：-40°C至+125°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for ADR4525ARZ-R7?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Analog ICs / Voltage reference, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 ADR4525ARZ-R7 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 模拟芯片 / 电压基准源 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for ADR4525ARZ-R7?",
+        "a": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ADR4525ARZ-R7, ADR4525ARZ-R7 datasheet, ADR4525ARZ-R7 price, ADR4525ARZ-R7 stock, Analog Devices (ADI) ADR4525ARZ-R7, 电压基准源, 模拟芯片, 输出2.5V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C, -40°C至+125°C, RoHS",
+    "keywords": "ADR4525ARZ-R7, Analog Devices (ADI), Integrated circuits (IC) / Analog ICs, Voltage reference, Ultra-low-noise, high-accuracy voltage reference, 2.5 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package, -40°C to +125°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/adr4525arz.html",
     "imageEvidence": "本轮对Analog Devices (ADI)型号ADR4525ARZ-R7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
@@ -15734,92 +15656,82 @@
   "AD5781BRUZ-REEL7": {
     "mpn": "AD5781BRUZ-REEL7",
     "brand": "Analog Devices",
-    "title": "AD5781BRUZ-REEL7 | Analog Devices digital-to-analog converter (DAC) Genuine stock and specifications | YIXINOU",
+    "title": "AD5781BRUZ-REEL7 | 18-bit high-accuracy voltage-output DAC | YIXINOU",
     "metaTitle": "AD5781BRUZ-REEL7 Analog Devices (ADI) 数模转换器 (DAC) - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Analog Devices (ADI) AD5781BRUZ-REEL7 数模转换器 (DAC) 原装芯片现货供应与技术资料。核心规格：分辨率18位、INL ±0.5 LSB、建立时间1μs、SPI接口、TSSOP-20封装、工作温度-40°C至+125°C；工作温度：-40°C至+125°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 数据转换器 / 数模转换器 (DAC)",
+    "category": "Integrated circuits (IC) / Data converters",
     "categoryHref": "/all-products",
-    "summary": "AD5781BRUZ-REEL7  is  Analog Devices (ADI) introduced byhigh-reliability digital-to-analog converter (DAC)，classified under integrated circuits(IC) / data converters / digital-to-analog converter (DAC). Core device function: 18-bithigh-accuracyvoltageoutputDAC. Key technical specifications: resolution18-bit, INL ±0.5 LSB, settling time1μs, SPIinterface, TSSOP-20package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The AD5781BRUZ-REEL7 is a 18-bit high-accuracy voltage-output dac from Analog Devices (ADI). Confirmed specifications: 18-bit resolution; INL ±0.5 LSB; 1 μs settling time; SPI interface; TSSOP-20 package. Operating temperature: -40°C to +125°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AD5781BRUZ-REEL7.jpg",
-    "alt": "Analog Devices (ADI) AD5781BRUZ-REEL7 数模转换器 (DAC) 产品图片",
-    "imageNote": "图片类型：未找到可靠匹配图片。本轮对Analog Devices (ADI)型号AD5781BRUZ-REEL7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "alt": "Analog Devices (ADI) AD5781BRUZ-REEL7 18-bit high-accuracy voltage-output DAC product image",
+    "imageNote": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices (ADI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / Data converters"
       ],
       [
-        "Product Category",
-        "数据转换器"
+        "Product subcategory",
+        "Digital-to-analog converter (DAC)"
       ],
       [
-        "Product Subcategory",
-        "数模转换器 (DAC)"
+        "Function",
+        "18-bit high-accuracy voltage-output DAC"
       ],
       [
-        "Function Description",
-        "18位高精度电压输出DAC"
+        "Confirmed specifications",
+        "18-bit resolution; INL ±0.5 LSB; 1 μs settling time; SPI interface; TSSOP-20 package"
       ],
       [
-        "Main Specifications",
-        "分辨率18位、INL ±0.5 LSB、建立时间1μs、SPI接口、TSSOP-20封装、工作温度-40°C至+125°C"
+        "Operating temperature",
+        "-40°C to +125°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+125°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "ADI经典18位精密DAC，BRUZ代表B级精度TSSOP-20无铅封装"
+        "Source basis",
+        "ADI 18-bit precision DAC documentation; BRUZ denotes the B-grade TSSOP-20 lead-free package"
       ]
     ],
-    "about": "AD5781BRUZ-REEL7  is  Analog Devices (ADI) introduced byhigh-reliability digital-to-analog converter (DAC)，classified under integrated circuits(IC) / data converters / digital-to-analog converter (DAC). Core device function: 18-bithigh-accuracyvoltageoutputDAC. Key technical specifications: resolution18-bit, INL ±0.5 LSB, settling time1μs, SPIinterface, TSSOP-20package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The AD5781BRUZ-REEL7 is described in the supplied materials as a 18-bit high-accuracy voltage-output dac from Analog Devices (ADI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI 18-bit precision DAC documentation; BRUZ denotes the B-grade TSSOP-20 lead-free package.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：18位高精度电压输出DAC",
-      "主要技术参数：分辨率18位、INL ±0.5 LSB、建立时间1μs、SPI接口、TSSOP-20封装、工作温度-40°C至+125°C",
-      "工作温度范围：-40°C至+125°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（ADI经典18位精密DAC，BRUZ代表B级精度TSSOP-20无铅封装）"
+      "18-bit high-accuracy voltage-output DAC",
+      "18-bit resolution; INL ±0.5 LSB; 1 μs settling time; SPI interface; TSSOP-20 package",
+      "Operating temperature: -40°C to +125°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 数据转换器 / 数模转换器 (DAC) 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to digital-to-analog converter (dac).",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 AD5781BRUZ-REEL7 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 AD5781BRUZ-REEL7、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request AD5781BRUZ-REEL7 price and availability?",
+        "a": "Please provide the part number AD5781BRUZ-REEL7, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 AD5781BRUZ-REEL7 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 AD5781BRUZ-REEL7 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for AD5781BRUZ-REEL7?",
+        "a": "The supplied information retained for AD5781BRUZ-REEL7 is: brand/manufacturer Analog Devices (ADI); function 18-bit high-accuracy voltage-output DAC; confirmed specifications 18-bit resolution; INL ±0.5 LSB; 1 μs settling time; SPI interface; TSSOP-20 package; operating temperature -40°C to +125°C; certification / standard RoHS; source basis ADI 18-bit precision DAC documentation; BRUZ denotes the B-grade TSSOP-20 lead-free package."
       },
       {
-        "q": "AD5781BRUZ-REEL7 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，AD5781BRUZ-REEL7 的核心功能为“18位高精度电压输出DAC”，主要规格参数包括：分辨率18位、INL ±0.5 LSB、建立时间1μs、SPI接口、TSSOP-20封装、工作温度-40°C至+125°C，标准工作温度范围为：-40°C至+125°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for AD5781BRUZ-REEL7?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Data converters / Digital-to-analog converter (DAC), but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 AD5781BRUZ-REEL7 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 数据转换器 / 数模转换器 (DAC) 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for AD5781BRUZ-REEL7?",
+        "a": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AD5781BRUZ-REEL7, AD5781BRUZ-REEL7 datasheet, AD5781BRUZ-REEL7 price, AD5781BRUZ-REEL7 stock, Analog Devices (ADI) AD5781BRUZ-REEL7, 数模转换器 (DAC), 数据转换器, 分辨率18位、INL ±0.5 LSB、建立时间1μs、SPI接口、TSSOP-20封装、工作温度-40°C至+125°C, -40°C至+125°C, RoHS",
+    "keywords": "AD5781BRUZ-REEL7, Analog Devices (ADI), Integrated circuits (IC) / Data converters, Digital-to-analog converter (DAC), 18-bit high-accuracy voltage-output DAC, 18-bit resolution; INL ±0.5 LSB; 1 μs settling time; SPI interface; TSSOP-20 package, -40°C to +125°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/ad5781bruz.html",
     "imageEvidence": "本轮对Analog Devices (ADI)型号AD5781BRUZ-REEL7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
@@ -15829,92 +15741,82 @@
   "AD9851BRSZRL": {
     "mpn": "AD9851BRSZRL",
     "brand": "Analog Devices",
-    "title": "AD9851BRSZRL | Analog Devices direct digital frequency synthesizer (DDS) Genuine stock and specifications | YIXINOU",
+    "title": "AD9851BRSZRL | 180 MHz CMOS DDS frequency synthesizer | YIXINOU",
     "metaTitle": "AD9851BRSZRL Analog Devices (ADI) 直接数字频率合成器 (DDS) - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Analog Devices (ADI) AD9851BRSZRL 直接数字频率合成器 (DDS) 原装芯片现货供应与技术资料。核心规格：最高时钟180MHz、内置6倍参考时钟倍频器、10位DAC、32位频率调谐字、SSOP-28封装、工作温度-40°C至+85°C；工作温度：-40°C至+85°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 射频与微波芯片 / 直接数字频率合成器 (DDS)",
+    "category": "Integrated circuits (IC) / RF and microwave ICs",
     "categoryHref": "/all-products",
-    "summary": "AD9851BRSZRL  is  Analog Devices (ADI) introduced byhigh-reliability direct digital frequency synthesizer (DDS)，classified under integrated circuits(IC) / RF andmicrowaveIC / direct digital frequency synthesizer (DDS). Core device function: 180MHz CMOS DDSfrequency synthesizer. Key technical specifications: maximum clock180MHz, integrated6timesreference-clock multiplier, 10-bitDAC, 32-bitfrequency tuning word, SSOP-28package, operating temperature-40°Cto+85°C. Operating temperature range: -40°Cto+85°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The AD9851BRSZRL is a 180 mhz cmos dds frequency synthesizer from Analog Devices (ADI). Confirmed specifications: 180 MHz maximum clock; integrated 6× reference-clock multiplier; 10-bit DAC; 32-bit frequency-tuning word; SSOP-28 package. Operating temperature: -40°C to +85°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AD9851BRSZRL.jpg",
-    "alt": "Analog Devices (ADI) AD9851BRSZRL 直接数字频率合成器 (DDS) 产品图片",
-    "imageNote": "图片类型：未找到可靠匹配图片。本轮对Analog Devices (ADI)型号AD9851BRSZRL执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "alt": "Analog Devices (ADI) AD9851BRSZRL 180 MHz CMOS DDS frequency synthesizer product image",
+    "imageNote": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices (ADI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / RF and microwave ICs"
       ],
       [
-        "Product Category",
-        "射频与微波芯片"
+        "Product subcategory",
+        "Direct digital frequency synthesizer (DDS)"
       ],
       [
-        "Product Subcategory",
-        "直接数字频率合成器 (DDS)"
+        "Function",
+        "180 MHz CMOS DDS frequency synthesizer"
       ],
       [
-        "Function Description",
-        "180MHz CMOS DDS频率合成器"
+        "Confirmed specifications",
+        "180 MHz maximum clock; integrated 6× reference-clock multiplier; 10-bit DAC; 32-bit frequency-tuning word; SSOP-28 package"
       ],
       [
-        "Main Specifications",
-        "最高时钟180MHz、内置6倍参考时钟倍频器、10位DAC、32位频率调谐字、SSOP-28封装、工作温度-40°C至+85°C"
+        "Operating temperature",
+        "-40°C to +85°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+85°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "ADI经典DDS芯片AD9851，BRSZ代表SSOP-28无铅工业级封装"
+        "Source basis",
+        "ADI AD9851 documentation; BRSZ denotes the SSOP-28 lead-free industrial-grade package"
       ]
     ],
-    "about": "AD9851BRSZRL  is  Analog Devices (ADI) introduced byhigh-reliability direct digital frequency synthesizer (DDS)，classified under integrated circuits(IC) / RF andmicrowaveIC / direct digital frequency synthesizer (DDS). Core device function: 180MHz CMOS DDSfrequency synthesizer. Key technical specifications: maximum clock180MHz, integrated6timesreference-clock multiplier, 10-bitDAC, 32-bitfrequency tuning word, SSOP-28package, operating temperature-40°Cto+85°C. Operating temperature range: -40°Cto+85°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The AD9851BRSZRL is described in the supplied materials as a 180 mhz cmos dds frequency synthesizer from Analog Devices (ADI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI AD9851 documentation; BRSZ denotes the SSOP-28 lead-free industrial-grade package.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：180MHz CMOS DDS频率合成器",
-      "主要技术参数：最高时钟180MHz、内置6倍参考时钟倍频器、10位DAC、32位频率调谐字、SSOP-28封装、工作温度-40°C至+85°C",
-      "工作温度范围：-40°C至+85°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（ADI经典DDS芯片AD9851，BRSZ代表SSOP-28无铅工业级封装）"
+      "180 MHz CMOS DDS frequency synthesizer",
+      "180 MHz maximum clock; integrated 6× reference-clock multiplier; 10-bit DAC; 32-bit frequency-tuning word; SSOP-28 package",
+      "Operating temperature: -40°C to +85°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 射频与微波芯片 / 直接数字频率合成器 (DDS) 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to direct digital frequency synthesizer (dds).",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 AD9851BRSZRL 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 AD9851BRSZRL、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request AD9851BRSZRL price and availability?",
+        "a": "Please provide the part number AD9851BRSZRL, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 AD9851BRSZRL 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 AD9851BRSZRL 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for AD9851BRSZRL?",
+        "a": "The supplied information retained for AD9851BRSZRL is: brand/manufacturer Analog Devices (ADI); function 180 MHz CMOS DDS frequency synthesizer; confirmed specifications 180 MHz maximum clock; integrated 6× reference-clock multiplier; 10-bit DAC; 32-bit frequency-tuning word; SSOP-28 package; operating temperature -40°C to +85°C; certification / standard RoHS; source basis ADI AD9851 documentation; BRSZ denotes the SSOP-28 lead-free industrial-grade package."
       },
       {
-        "q": "AD9851BRSZRL 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，AD9851BRSZRL 的核心功能为“180MHz CMOS DDS频率合成器”，主要规格参数包括：最高时钟180MHz、内置6倍参考时钟倍频器、10位DAC、32位频率调谐字、SSOP-28封装、工作温度-40°C至+85°C，标准工作温度范围为：-40°C至+85°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for AD9851BRSZRL?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / RF and microwave ICs / Direct digital frequency synthesizer (DDS), but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 AD9851BRSZRL 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 射频与微波芯片 / 直接数字频率合成器 (DDS) 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for AD9851BRSZRL?",
+        "a": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AD9851BRSZRL, AD9851BRSZRL datasheet, AD9851BRSZRL price, AD9851BRSZRL stock, Analog Devices (ADI) AD9851BRSZRL, 直接数字频率合成器 (DDS), 射频与微波芯片, 最高时钟180MHz、内置6倍参考时钟倍频器、10位DAC、32位频率调谐字、SSOP-28封装、工作温度-40°C至+85°C, -40°C至+85°C, RoHS",
+    "keywords": "AD9851BRSZRL, Analog Devices (ADI), Integrated circuits (IC) / RF and microwave ICs, Direct digital frequency synthesizer (DDS), 180 MHz CMOS DDS frequency synthesizer, 180 MHz maximum clock; integrated 6× reference-clock multiplier; 10-bit DAC; 32-bit frequency-tuning word; SSOP-28 package, -40°C to +85°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/ad9851brszrl.html",
     "imageEvidence": "本轮对Analog Devices (ADI)型号AD9851BRSZRL执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
@@ -16688,92 +16590,82 @@
   "ADUCM320BBCZI": {
     "mpn": "ADUCM320BBCZI",
     "brand": "Analog Devices",
-    "title": "ADUCM320BBCZI | Analog Devices MCU (32-bit ARM Cortex-M3) Genuine stock and specifications | YIXINOU",
+    "title": "ADUCM320BBCZI | 32-bit MCU with an integrated precision analog front end | YIXINOU",
     "metaTitle": "ADUCM320BBCZI Analog Devices (ADI) MCU（32位 ARM Cortex-M3） - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Analog Devices (ADI) ADUCM320BBCZI MCU（32位 ARM Cortex-M3） 原装芯片现货供应与技术资料。核心规格：内核ARM Cortex-M3(80MHz)、256KB Flash、32KB SRAM、14位1MSPS ADC、12位电压DAC、96引脚CSPBGA封装、工作温度-40°C至+105°C；工作温度：-40°C至+105°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 处理器与控制器 / MCU（32位 ARM Cortex-M3）",
+    "category": "Integrated circuits (IC) / Processors and controllers",
     "categoryHref": "/all-products",
-    "summary": "ADUCM320BBCZI  is  Analog Devices (ADI) introduced byhigh-reliability MCU (32-bit ARM Cortex-M3)，classified under integrated circuits(IC) / processors and controllers / MCU (32-bit ARM Cortex-M3). Core device function: integratedprecision analog before  terminal of32-bitMCU. Key technical specifications: withincoreARM Cortex-M3(80MHz), 256KB Flash, 32KB SRAM, 14-bit1MSPS ADC, 12-bitvoltageDAC, 96pinsCSPBGApackage, operating temperature-40°Cto+105°C. Operating temperature range: -40°Cto+105°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The ADUCM320BBCZI is a 32-bit mcu with an integrated precision analog front end from Analog Devices (ADI). Confirmed specifications: ARM Cortex-M3 core (80 MHz); 256 KB Flash; 32 KB SRAM; 14-bit, 1 MSPS ADC; 12-bit voltage DAC; 96-lead CSPBGA package. Operating temperature: -40°C to +105°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ADUCM320BBCZI.jpg",
-    "alt": "Analog Devices (ADI) ADUCM320BBCZI MCU（32位 ARM Cortex-M3） 产品图片",
-    "imageNote": "图片类型：未找到可靠匹配图片。本轮对Analog Devices (ADI)型号ADUCM320BBCZI执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "alt": "Analog Devices (ADI) ADUCM320BBCZI 32-bit MCU with an integrated precision analog front end product image",
+    "imageNote": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices (ADI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / Processors and controllers"
       ],
       [
-        "Product Category",
-        "处理器与控制器"
+        "Product subcategory",
+        "MCU (32-bit ARM Cortex-M3)"
       ],
       [
-        "Product Subcategory",
-        "MCU（32位 ARM Cortex-M3）"
+        "Function",
+        "32-bit MCU with an integrated precision analog front end"
       ],
       [
-        "Function Description",
-        "集成精密模拟前端的32位MCU"
+        "Confirmed specifications",
+        "ARM Cortex-M3 core (80 MHz); 256 KB Flash; 32 KB SRAM; 14-bit, 1 MSPS ADC; 12-bit voltage DAC; 96-lead CSPBGA package"
       ],
       [
-        "Main Specifications",
-        "内核ARM Cortex-M3(80MHz)、256KB Flash、32KB SRAM、14位1MSPS ADC、12位电压DAC、96引脚CSPBGA封装、工作温度-40°C至+105°C"
+        "Operating temperature",
+        "-40°C to +105°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+105°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "ADI专为光模块及工业控制设计的模拟微控制器，BBCZI为96-BGA封装"
+        "Source basis",
+        "ADI analog microcontroller documentation for optical-module and industrial-control designs; BBCZI denotes the 96-BGA package"
       ]
     ],
-    "about": "ADUCM320BBCZI  is  Analog Devices (ADI) introduced byhigh-reliability MCU (32-bit ARM Cortex-M3)，classified under integrated circuits(IC) / processors and controllers / MCU (32-bit ARM Cortex-M3). Core device function: integratedprecision analog before  terminal of32-bitMCU. Key technical specifications: withincoreARM Cortex-M3(80MHz), 256KB Flash, 32KB SRAM, 14-bit1MSPS ADC, 12-bitvoltageDAC, 96pinsCSPBGApackage, operating temperature-40°Cto+105°C. Operating temperature range: -40°Cto+105°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The ADUCM320BBCZI is described in the supplied materials as a 32-bit mcu with an integrated precision analog front end from Analog Devices (ADI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI analog microcontroller documentation for optical-module and industrial-control designs; BBCZI denotes the 96-BGA package.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：集成精密模拟前端的32位MCU",
-      "主要技术参数：内核ARM Cortex-M3(80MHz)、256KB Flash、32KB SRAM、14位1MSPS ADC、12位电压DAC、96引脚CSPBGA封装、工作温度-40°C至+105°C",
-      "工作温度范围：-40°C至+105°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（ADI专为光模块及工业控制设计的模拟微控制器，BBCZI为96-BGA封装）"
+      "32-bit MCU with an integrated precision analog front end",
+      "ARM Cortex-M3 core (80 MHz); 256 KB Flash; 32 KB SRAM; 14-bit, 1 MSPS ADC; 12-bit voltage DAC; 96-lead CSPBGA package",
+      "Operating temperature: -40°C to +105°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 处理器与控制器 / MCU（32位 ARM Cortex-M3） 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to mcu (32-bit arm cortex-m3).",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 ADUCM320BBCZI 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 ADUCM320BBCZI、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request ADUCM320BBCZI price and availability?",
+        "a": "Please provide the part number ADUCM320BBCZI, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 ADUCM320BBCZI 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 ADUCM320BBCZI 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for ADUCM320BBCZI?",
+        "a": "The supplied information retained for ADUCM320BBCZI is: brand/manufacturer Analog Devices (ADI); function 32-bit MCU with an integrated precision analog front end; confirmed specifications ARM Cortex-M3 core (80 MHz); 256 KB Flash; 32 KB SRAM; 14-bit, 1 MSPS ADC; 12-bit voltage DAC; 96-lead CSPBGA package; operating temperature -40°C to +105°C; certification / standard RoHS; source basis ADI analog microcontroller documentation for optical-module and industrial-control designs; BBCZI denotes the 96-BGA package."
       },
       {
-        "q": "ADUCM320BBCZI 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，ADUCM320BBCZI 的核心功能为“集成精密模拟前端的32位MCU”，主要规格参数包括：内核ARM Cortex-M3(80MHz)、256KB Flash、32KB SRAM、14位1MSPS ADC、12位电压DAC、96引脚CSPBGA封装、工作温度-40°C至+105°C，标准工作温度范围为：-40°C至+105°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for ADUCM320BBCZI?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Processors and controllers / MCU (32-bit ARM Cortex-M3), but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 ADUCM320BBCZI 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 处理器与控制器 / MCU（32位 ARM Cortex-M3） 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for ADUCM320BBCZI?",
+        "a": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ADUCM320BBCZI, ADUCM320BBCZI datasheet, ADUCM320BBCZI price, ADUCM320BBCZI stock, Analog Devices (ADI) ADUCM320BBCZI, MCU（32位 ARM Cortex-M3）, 处理器与控制器, 内核ARM Cortex-M3(80MHz)、256KB Flash、32KB SRAM、14位1MSPS ADC、12位电压DAC、96引脚CSPBGA封装、工作温度-40°C至+105°C, -40°C至+105°C, RoHS",
+    "keywords": "ADUCM320BBCZI, Analog Devices (ADI), Integrated circuits (IC) / Processors and controllers, MCU (32-bit ARM Cortex-M3), 32-bit MCU with an integrated precision analog front end, ARM Cortex-M3 core (80 MHz); 256 KB Flash; 32 KB SRAM; 14-bit, 1 MSPS ADC; 12-bit voltage DAC; 96-lead CSPBGA package, -40°C to +105°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/aducm320bbczi.html",
     "imageEvidence": "本轮对Analog Devices (ADI)型号ADUCM320BBCZI执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
@@ -18399,92 +18291,82 @@
   "BQ24130RHLR": {
     "mpn": "BQ24130RHLR",
     "brand": "Texas Instruments",
-    "title": "BQ24130RHLR | Texas Instruments battery charging management IC Genuine stock and specifications | YIXINOU",
+    "title": "BQ24130RHLR | 1-to-3-cell lithium-battery synchronous switching charger | YIXINOU",
     "metaTitle": "BQ24130RHLR Texas Instruments (TI) 电池充电管理芯片 - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Texas Instruments (TI) BQ24130RHLR 电池充电管理芯片 原装芯片现货供应与技术资料。核心规格：支持1-3节串联锂电池、最高输入24V、最大充电电流4A、开关频率1.6MHz、VQFN-20封装、工作温度-40°C至+85°C；工作温度：-40°C至+85°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 电源管理芯片 / 电池充电管理芯片",
+    "category": "Integrated circuits (IC) / Power management ICs",
     "categoryHref": "/all-products",
-    "summary": "BQ24130RHLR  is  Texas Instruments (TI) introduced byhigh-reliability battery charging management IC，classified under integrated circuits(IC) / power management IC / battery charging management IC. Core device function: 1to3series cellslithium batterysynchronousswitchingcharging device . Key technical specifications: supports1-3series cellsseries contact lithium battery, maximuminput24V, maximum charging current4A, switching frequency1.6MHz, VQFN-20package, operating temperature-40°Cto+85°C. Operating temperature range: -40°Cto+85°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The BQ24130RHLR is a 1-to-3-cell lithium-battery synchronous switching charger from Texas Instruments (TI). Confirmed specifications: Supports 1–3 series-connected lithium cells; 24 V maximum input; 4 A maximum charge current; 1.6 MHz switching frequency; VQFN-20 package. Operating temperature: -40°C to +85°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/BQ24130RHLR.jpg",
-    "alt": "Texas Instruments (TI) BQ24130RHLR 电池充电管理芯片 产品图片",
-    "imageNote": "图片类型：封装图。TI官方型号页明确列出BQ24130RHLR为VQFN (RHL), 20 pins；页面提供TI官方RHL封装图片。图片文件通过该官方TI页面所列Image地址下载。",
+    "alt": "Texas Instruments (TI) BQ24130RHLR 1-to-3-cell lithium-battery synchronous switching charger product image",
+    "imageNote": "Package image. TI documentation identifies BQ24130RHLR as VQFN (RHL), 20 pins; request the actual lot photograph before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Texas Instruments (TI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / Power management ICs"
       ],
       [
-        "Product Category",
-        "电源管理芯片"
+        "Product subcategory",
+        "Battery charging management IC"
       ],
       [
-        "Product Subcategory",
-        "电池充电管理芯片"
+        "Function",
+        "1-to-3-cell lithium-battery synchronous switching charger"
       ],
       [
-        "Function Description",
-        "1至3节锂电池同步开关充电器"
+        "Confirmed specifications",
+        "Supports 1–3 series-connected lithium cells; 24 V maximum input; 4 A maximum charge current; 1.6 MHz switching frequency; VQFN-20 package"
       ],
       [
-        "Main Specifications",
-        "支持1-3节串联锂电池、最高输入24V、最大充电电流4A、开关频率1.6MHz、VQFN-20封装、工作温度-40°C至+85°C"
+        "Operating temperature",
+        "-40°C to +85°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+85°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "TI独立式多节锂电池同步降压充电管理IC，RHLR为VQFN-20封装"
+        "Source basis",
+        "TI standalone multi-cell lithium-battery synchronous buck charger documentation; RHLR denotes VQFN-20"
       ]
     ],
-    "about": "BQ24130RHLR  is  Texas Instruments (TI) introduced byhigh-reliability battery charging management IC，classified under integrated circuits(IC) / power management IC / battery charging management IC. Core device function: 1to3series cellslithium batterysynchronousswitchingcharging device . Key technical specifications: supports1-3series cellsseries contact lithium battery, maximuminput24V, maximum charging current4A, switching frequency1.6MHz, VQFN-20package, operating temperature-40°Cto+85°C. Operating temperature range: -40°Cto+85°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The BQ24130RHLR is described in the supplied materials as a 1-to-3-cell lithium-battery synchronous switching charger from Texas Instruments (TI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. TI standalone multi-cell lithium-battery synchronous buck charger documentation; RHLR denotes VQFN-20.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：1至3节锂电池同步开关充电器",
-      "主要技术参数：支持1-3节串联锂电池、最高输入24V、最大充电电流4A、开关频率1.6MHz、VQFN-20封装、工作温度-40°C至+85°C",
-      "工作温度范围：-40°C至+85°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（TI独立式多节锂电池同步降压充电管理IC，RHLR为VQFN-20封装）"
+      "1-to-3-cell lithium-battery synchronous switching charger",
+      "Supports 1–3 series-connected lithium cells; 24 V maximum input; 4 A maximum charge current; 1.6 MHz switching frequency; VQFN-20 package",
+      "Operating temperature: -40°C to +85°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 电源管理芯片 / 电池充电管理芯片 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to battery charging management ic.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 BQ24130RHLR 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 BQ24130RHLR、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request BQ24130RHLR price and availability?",
+        "a": "Please provide the part number BQ24130RHLR, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 BQ24130RHLR 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 BQ24130RHLR 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for BQ24130RHLR?",
+        "a": "The supplied information retained for BQ24130RHLR is: brand/manufacturer Texas Instruments (TI); function 1-to-3-cell lithium-battery synchronous switching charger; confirmed specifications Supports 1–3 series-connected lithium cells; 24 V maximum input; 4 A maximum charge current; 1.6 MHz switching frequency; VQFN-20 package; operating temperature -40°C to +85°C; certification / standard RoHS; source basis TI standalone multi-cell lithium-battery synchronous buck charger documentation; RHLR denotes VQFN-20."
       },
       {
-        "q": "BQ24130RHLR 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，BQ24130RHLR 的核心功能为“1至3节锂电池同步开关充电器”，主要规格参数包括：支持1-3节串联锂电池、最高输入24V、最大充电电流4A、开关频率1.6MHz、VQFN-20封装、工作温度-40°C至+85°C，标准工作温度范围为：-40°C至+85°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for BQ24130RHLR?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Power management ICs / Battery charging management IC, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 BQ24130RHLR 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 电源管理芯片 / 电池充电管理芯片 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for BQ24130RHLR?",
+        "a": "Package image. TI documentation identifies BQ24130RHLR as VQFN (RHL), 20 pins; request the actual lot photograph before purchase. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "BQ24130RHLR, BQ24130RHLR datasheet, BQ24130RHLR price, BQ24130RHLR stock, Texas Instruments (TI) BQ24130RHLR, 电池充电管理芯片, 电源管理芯片, 支持1-3节串联锂电池、最高输入24V、最大充电电流4A、开关频率1.6MHz、VQFN-20封装、工作温度-40°C至+85°C, -40°C至+85°C, RoHS",
+    "keywords": "BQ24130RHLR, Texas Instruments (TI), Integrated circuits (IC) / Power management ICs, Battery charging management IC, 1-to-3-cell lithium-battery synchronous switching charger, Supports 1–3 series-connected lithium cells; 24 V maximum input; 4 A maximum charge current; 1.6 MHz switching frequency; VQFN-20 package, -40°C to +85°C, RoHS",
     "imageType": "封装图",
     "imageSource": "https://www.ti.com/product/BQ24130/part-details/BQ24130RHLR",
     "imageEvidence": "TI官方型号页明确列出BQ24130RHLR为VQFN (RHL), 20 pins；页面提供TI官方RHL封装图片。图片文件通过该官方TI页面所列Image地址下载。",
@@ -19358,92 +19240,82 @@
   "AD5593RBCPZ-RL7": {
     "mpn": "AD5593RBCPZ-RL7",
     "brand": "Analog Devices",
-    "title": "AD5593RBCPZ-RL7 | Analog Devices configurable ADC/DAC mixed-signal IC Genuine stock and specifications | YIXINOU",
+    "title": "AD5593RBCPZ-RL7 | Eight-channel, 12-bit configurable ADC/DAC/GPIO | YIXINOU",
     "metaTitle": "AD5593RBCPZ-RL7 Analog Devices (ADI) 可配置ADC/DAC混合信号芯片 - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Analog Devices (ADI) AD5593RBCPZ-RL7 可配置ADC/DAC混合信号芯片 原装芯片现货供应与技术资料。核心规格：8路可独立配置为12位ADC、12位DAC或数字GPIO、I2C接口、内部2.5V基准、LFCSP-16(3mm×3mm)封装、工作温度-40°C至+105°C；工作温度：-40°C至+105°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 数据转换器 / 可配置ADC/DAC混合信号芯片",
+    "category": "Integrated circuits (IC) / Data converters",
     "categoryHref": "/all-products",
-    "summary": "AD5593RBCPZ-RL7  is  Analog Devices (ADI) introduced byhigh-reliability configurable ADC/DAC mixed-signal IC，classified under integrated circuits(IC) / data converters / configurable ADC/DAC mixed-signal IC. Core device function: 8channels12-bitconfigurableADC/DAC/GPIO. Key technical specifications: 8channels can independentconfiguresetis12-bitADC, 12-bitDACordigitalGPIO, I2Cinterface, within external 2.5Vreference, LFCSP-16(3mm×3mm)package, operating temperature-40°Cto+105°C. Operating temperature range: -40°Cto+105°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The AD5593RBCPZ-RL7 is a eight-channel, 12-bit configurable adc/dac/gpio from Analog Devices (ADI). Confirmed specifications: Eight channels independently configurable as 12-bit ADC, 12-bit DAC, or digital GPIO; I2C interface; internal 2.5 V reference; LFCSP-16 (3 mm × 3 mm) package. Operating temperature: -40°C to +105°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AD5593RBCPZ-RL7.jpg",
-    "alt": "Analog Devices (ADI) AD5593RBCPZ-RL7 可配置ADC/DAC混合信号芯片 产品图片",
-    "imageNote": "图片类型：未找到可靠匹配图片。本轮对Analog Devices (ADI)型号AD5593RBCPZ-RL7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "alt": "Analog Devices (ADI) AD5593RBCPZ-RL7 Eight-channel, 12-bit configurable ADC/DAC/GPIO product image",
+    "imageNote": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices (ADI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / Data converters"
       ],
       [
-        "Product Category",
-        "数据转换器"
+        "Product subcategory",
+        "Configurable ADC/DAC mixed-signal IC"
       ],
       [
-        "Product Subcategory",
-        "可配置ADC/DAC混合信号芯片"
+        "Function",
+        "Eight-channel, 12-bit configurable ADC/DAC/GPIO"
       ],
       [
-        "Function Description",
-        "8通道12位可配置ADC/DAC/GPIO"
+        "Confirmed specifications",
+        "Eight channels independently configurable as 12-bit ADC, 12-bit DAC, or digital GPIO; I2C interface; internal 2.5 V reference; LFCSP-16 (3 mm × 3 mm) package"
       ],
       [
-        "Main Specifications",
-        "8路可独立配置为12位ADC、12位DAC或数字GPIO、I2C接口、内部2.5V基准、LFCSP-16(3mm×3mm)封装、工作温度-40°C至+105°C"
+        "Operating temperature",
+        "-40°C to +105°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+105°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "ADI多通道可配置混合信号IO扩展器(I2C接口版，SPI版为AD5592R)"
+        "Source basis",
+        "ADI multi-channel configurable mixed-signal I/O expander; I2C version (SPI version: AD5592R)"
       ]
     ],
-    "about": "AD5593RBCPZ-RL7  is  Analog Devices (ADI) introduced byhigh-reliability configurable ADC/DAC mixed-signal IC，classified under integrated circuits(IC) / data converters / configurable ADC/DAC mixed-signal IC. Core device function: 8channels12-bitconfigurableADC/DAC/GPIO. Key technical specifications: 8channels can independentconfiguresetis12-bitADC, 12-bitDACordigitalGPIO, I2Cinterface, within external 2.5Vreference, LFCSP-16(3mm×3mm)package, operating temperature-40°Cto+105°C. Operating temperature range: -40°Cto+105°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The AD5593RBCPZ-RL7 is described in the supplied materials as a eight-channel, 12-bit configurable adc/dac/gpio from Analog Devices (ADI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI multi-channel configurable mixed-signal I/O expander; I2C version (SPI version: AD5592R).",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：8通道12位可配置ADC/DAC/GPIO",
-      "主要技术参数：8路可独立配置为12位ADC、12位DAC或数字GPIO、I2C接口、内部2.5V基准、LFCSP-16(3mm×3mm)封装、工作温度-40°C至+105°C",
-      "工作温度范围：-40°C至+105°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（ADI多通道可配置混合信号IO扩展器(I2C接口版，SPI版为AD5592R)）"
+      "Eight-channel, 12-bit configurable ADC/DAC/GPIO",
+      "Eight channels independently configurable as 12-bit ADC, 12-bit DAC, or digital GPIO; I2C interface; internal 2.5 V reference; LFCSP-16 (3 mm × 3 mm) package",
+      "Operating temperature: -40°C to +105°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 数据转换器 / 可配置ADC/DAC混合信号芯片 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to configurable adc/dac mixed-signal ic.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 AD5593RBCPZ-RL7 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 AD5593RBCPZ-RL7、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request AD5593RBCPZ-RL7 price and availability?",
+        "a": "Please provide the part number AD5593RBCPZ-RL7, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 AD5593RBCPZ-RL7 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 AD5593RBCPZ-RL7 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for AD5593RBCPZ-RL7?",
+        "a": "The supplied information retained for AD5593RBCPZ-RL7 is: brand/manufacturer Analog Devices (ADI); function Eight-channel, 12-bit configurable ADC/DAC/GPIO; confirmed specifications Eight channels independently configurable as 12-bit ADC, 12-bit DAC, or digital GPIO; I2C interface; internal 2.5 V reference; LFCSP-16 (3 mm × 3 mm) package; operating temperature -40°C to +105°C; certification / standard RoHS; source basis ADI multi-channel configurable mixed-signal I/O expander; I2C version (SPI version: AD5592R)."
       },
       {
-        "q": "AD5593RBCPZ-RL7 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，AD5593RBCPZ-RL7 的核心功能为“8通道12位可配置ADC/DAC/GPIO”，主要规格参数包括：8路可独立配置为12位ADC、12位DAC或数字GPIO、I2C接口、内部2.5V基准、LFCSP-16(3mm×3mm)封装、工作温度-40°C至+105°C，标准工作温度范围为：-40°C至+105°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for AD5593RBCPZ-RL7?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Data converters / Configurable ADC/DAC mixed-signal IC, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 AD5593RBCPZ-RL7 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 数据转换器 / 可配置ADC/DAC混合信号芯片 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for AD5593RBCPZ-RL7?",
+        "a": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AD5593RBCPZ-RL7, AD5593RBCPZ-RL7 datasheet, AD5593RBCPZ-RL7 price, AD5593RBCPZ-RL7 stock, Analog Devices (ADI) AD5593RBCPZ-RL7, 可配置ADC/DAC混合信号芯片, 数据转换器, 8路可独立配置为12位ADC、12位DAC或数字GPIO、I2C接口、内部2.5V基准、LFCSP-16(3mm×3mm)封装、工作温度-40°C至+105°C, -40°C至+105°C, RoHS",
+    "keywords": "AD5593RBCPZ-RL7, Analog Devices (ADI), Integrated circuits (IC) / Data converters, Configurable ADC/DAC mixed-signal IC, Eight-channel, 12-bit configurable ADC/DAC/GPIO, Eight channels independently configurable as 12-bit ADC, 12-bit DAC, or digital GPIO; I2C interface; internal 2.5 V reference; LFCSP-16 (3 mm × 3 mm) package, -40°C to +105°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/ad5593rbcpz.html",
     "imageEvidence": "本轮对Analog Devices (ADI)型号AD5593RBCPZ-RL7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
@@ -19928,92 +19800,82 @@
   "AD8613AUJZ-REEL7": {
     "mpn": "AD8613AUJZ-REEL7",
     "brand": "Analog Devices",
-    "title": "AD8613AUJZ-REEL7 | Analog Devices operational amplifier (CMOS) Genuine stock and specifications | YIXINOU",
+    "title": "AD8613AUJZ-REEL7 | Micropower, rail-to-rail input/output, single operational amplifier | YIXINOU",
     "metaTitle": "AD8613AUJZ-REEL7 Analog Devices (ADI) 运算放大器 (CMOS) - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Analog Devices (ADI) AD8613AUJZ-REEL7 运算放大器 (CMOS) 原装芯片现货供应与技术资料。核心规格：单通道、静态电流38μA、带宽400kHz、供电1.8V至5V、轨到轨输入输出、TSOT-23-5封装、工作温度-40°C至+125°C；工作温度：-40°C至+125°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 模拟芯片 / 运算放大器 (CMOS)",
+    "category": "Integrated circuits (IC) / Analog ICs",
     "categoryHref": "/all-products",
-    "summary": "AD8613AUJZ-REEL7  is  Analog Devices (ADI) introduced byhigh-reliability operational amplifier (CMOS)，classified under integrated circuits(IC) / analog ICs / operational amplifier (CMOS). Core device function: micropower consumptionrailtorailinput/output single op amplify . Key technical specifications: single-channel, quiescent current38μA, bandwidth400kHz, supply1.8Vto5V, railtorailinputoutput, TSOT-23-5package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The AD8613AUJZ-REEL7 is a micropower, rail-to-rail input/output, single operational amplifier from Analog Devices (ADI). Confirmed specifications: Single channel; 38 μA quiescent current; 400 kHz bandwidth; 1.8 V to 5 V supply; rail-to-rail input/output; TSOT-23-5 package. Operating temperature: -40°C to +125°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AD8613AUJZ-REEL7.jpg",
-    "alt": "Analog Devices (ADI) AD8613AUJZ-REEL7 运算放大器 (CMOS) 产品图片",
-    "imageNote": "图片类型：未找到可靠匹配图片。本轮对Analog Devices (ADI)型号AD8613AUJZ-REEL7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "alt": "Analog Devices (ADI) AD8613AUJZ-REEL7 Micropower, rail-to-rail input/output, single operational amplifier product image",
+    "imageNote": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices (ADI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / Analog ICs"
       ],
       [
-        "Product Category",
-        "模拟芯片"
+        "Product subcategory",
+        "CMOS operational amplifier"
       ],
       [
-        "Product Subcategory",
-        "运算放大器 (CMOS)"
+        "Function",
+        "Micropower, rail-to-rail input/output, single operational amplifier"
       ],
       [
-        "Function Description",
-        "微功耗轨到轨输入/输出单运放"
+        "Confirmed specifications",
+        "Single channel; 38 μA quiescent current; 400 kHz bandwidth; 1.8 V to 5 V supply; rail-to-rail input/output; TSOT-23-5 package"
       ],
       [
-        "Main Specifications",
-        "单通道、静态电流38μA、带宽400kHz、供电1.8V至5V、轨到轨输入输出、TSOT-23-5封装、工作温度-40°C至+125°C"
+        "Operating temperature",
+        "-40°C to +125°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+125°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "ADI微功耗单通道CMOS运放，AUJZ为5引脚TSOT-23封装"
+        "Source basis",
+        "ADI micropower single-channel CMOS operational amplifier documentation; AUJZ denotes the 5-lead TSOT-23 package"
       ]
     ],
-    "about": "AD8613AUJZ-REEL7  is  Analog Devices (ADI) introduced byhigh-reliability operational amplifier (CMOS)，classified under integrated circuits(IC) / analog ICs / operational amplifier (CMOS). Core device function: micropower consumptionrailtorailinput/output single op amplify . Key technical specifications: single-channel, quiescent current38μA, bandwidth400kHz, supply1.8Vto5V, railtorailinputoutput, TSOT-23-5package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The AD8613AUJZ-REEL7 is described in the supplied materials as a micropower, rail-to-rail input/output, single operational amplifier from Analog Devices (ADI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI micropower single-channel CMOS operational amplifier documentation; AUJZ denotes the 5-lead TSOT-23 package.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：微功耗轨到轨输入/输出单运放",
-      "主要技术参数：单通道、静态电流38μA、带宽400kHz、供电1.8V至5V、轨到轨输入输出、TSOT-23-5封装、工作温度-40°C至+125°C",
-      "工作温度范围：-40°C至+125°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（ADI微功耗单通道CMOS运放，AUJZ为5引脚TSOT-23封装）"
+      "Micropower, rail-to-rail input/output, single operational amplifier",
+      "Single channel; 38 μA quiescent current; 400 kHz bandwidth; 1.8 V to 5 V supply; rail-to-rail input/output; TSOT-23-5 package",
+      "Operating temperature: -40°C to +125°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 模拟芯片 / 运算放大器 (CMOS) 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to cmos operational amplifier.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 AD8613AUJZ-REEL7 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 AD8613AUJZ-REEL7、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request AD8613AUJZ-REEL7 price and availability?",
+        "a": "Please provide the part number AD8613AUJZ-REEL7, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 AD8613AUJZ-REEL7 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 AD8613AUJZ-REEL7 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for AD8613AUJZ-REEL7?",
+        "a": "The supplied information retained for AD8613AUJZ-REEL7 is: brand/manufacturer Analog Devices (ADI); function Micropower, rail-to-rail input/output, single operational amplifier; confirmed specifications Single channel; 38 μA quiescent current; 400 kHz bandwidth; 1.8 V to 5 V supply; rail-to-rail input/output; TSOT-23-5 package; operating temperature -40°C to +125°C; certification / standard RoHS; source basis ADI micropower single-channel CMOS operational amplifier documentation; AUJZ denotes the 5-lead TSOT-23 package."
       },
       {
-        "q": "AD8613AUJZ-REEL7 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，AD8613AUJZ-REEL7 的核心功能为“微功耗轨到轨输入/输出单运放”，主要规格参数包括：单通道、静态电流38μA、带宽400kHz、供电1.8V至5V、轨到轨输入输出、TSOT-23-5封装、工作温度-40°C至+125°C，标准工作温度范围为：-40°C至+125°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for AD8613AUJZ-REEL7?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Analog ICs / CMOS operational amplifier, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 AD8613AUJZ-REEL7 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 模拟芯片 / 运算放大器 (CMOS) 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for AD8613AUJZ-REEL7?",
+        "a": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AD8613AUJZ-REEL7, AD8613AUJZ-REEL7 datasheet, AD8613AUJZ-REEL7 price, AD8613AUJZ-REEL7 stock, Analog Devices (ADI) AD8613AUJZ-REEL7, 运算放大器 (CMOS), 模拟芯片, 单通道、静态电流38μA、带宽400kHz、供电1.8V至5V、轨到轨输入输出、TSOT-23-5封装、工作温度-40°C至+125°C, -40°C至+125°C, RoHS",
+    "keywords": "AD8613AUJZ-REEL7, Analog Devices (ADI), Integrated circuits (IC) / Analog ICs, CMOS operational amplifier, Micropower, rail-to-rail input/output, single operational amplifier, Single channel; 38 μA quiescent current; 400 kHz bandwidth; 1.8 V to 5 V supply; rail-to-rail input/output; TSOT-23-5 package, -40°C to +125°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/ad8613aujz.html",
     "imageEvidence": "本轮对Analog Devices (ADI)型号AD8613AUJZ-REEL7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
@@ -20118,92 +19980,82 @@
   "AD7732BRUZ-REEL7": {
     "mpn": "AD7732BRUZ-REEL7",
     "brand": "Analog Devices",
-    "title": "AD7732BRUZ-REEL7 | Analog Devices analog-to-digital converter (ADC) Genuine stock and specifications | YIXINOU",
+    "title": "AD7732BRUZ-REEL7 | Dual-channel, 24-bit, high-throughput sigma-delta ADC | YIXINOU",
     "metaTitle": "AD7732BRUZ-REEL7 Analog Devices (ADI) 模数转换器 (ADC) - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Analog Devices (ADI) AD7732BRUZ-REEL7 模数转换器 (ADC) 原装芯片现货供应与技术资料。核心规格：分辨率24位、2路全差分输入、支持±10V/±5V真双极性输入、通道切换速率最高800Hz、TSSOP-28封装、工作温度-40°C至+105°C；工作温度：-40°C至+105°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 数据转换器 / 模数转换器 (ADC)",
+    "category": "Integrated circuits (IC) / Data converters",
     "categoryHref": "/all-products",
-    "summary": "AD7732BRUZ-REEL7  is  Analog Devices (ADI) introduced byhigh-reliability analog-to-digital converter (ADC)，classified under integrated circuits(IC) / data converters / analog-to-digital converter (ADC). Core device function: dual-channel24-bithigh-throughputΣ-Δ ADC. Key technical specifications: resolution24-bit, 2channelsfully differential input, supports±10V/±5Vtrue bipolar input, channel switching ratemaximum800Hz, TSSOP-28package, operating temperature-40°Cto+105°C. Operating temperature range: -40°Cto+105°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The AD7732BRUZ-REEL7 is a dual-channel, 24-bit, high-throughput sigma-delta adc from Analog Devices (ADI). Confirmed specifications: 24-bit resolution; two fully differential inputs; ±10 V / ±5 V true bipolar input; maximum channel-switching rate 800 Hz; TSSOP-28 package. Operating temperature: -40°C to +105°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/AD7732BRUZ-REEL7.jpg",
-    "alt": "Analog Devices (ADI) AD7732BRUZ-REEL7 模数转换器 (ADC) 产品图片",
-    "imageNote": "图片类型：未找到可靠匹配图片。本轮对Analog Devices (ADI)型号AD7732BRUZ-REEL7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "alt": "Analog Devices (ADI) AD7732BRUZ-REEL7 Dual-channel, 24-bit, high-throughput sigma-delta ADC product image",
+    "imageNote": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices (ADI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / Data converters"
       ],
       [
-        "Product Category",
-        "数据转换器"
+        "Product subcategory",
+        "Analog-to-digital converter (ADC)"
       ],
       [
-        "Product Subcategory",
-        "模数转换器 (ADC)"
+        "Function",
+        "Dual-channel, 24-bit, high-throughput sigma-delta ADC"
       ],
       [
-        "Function Description",
-        "双通道24位高吞吐量Σ-Δ ADC"
+        "Confirmed specifications",
+        "24-bit resolution; two fully differential inputs; ±10 V / ±5 V true bipolar input; maximum channel-switching rate 800 Hz; TSSOP-28 package"
       ],
       [
-        "Main Specifications",
-        "分辨率24位、2路全差分输入、支持±10V/±5V真双极性输入、通道切换速率最高800Hz、TSSOP-28封装、工作温度-40°C至+105°C"
+        "Operating temperature",
+        "-40°C to +105°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+105°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "ADI工业PLC专用高压真双极性24位Σ-Δ ADC，BRUZ为TSSOP-28封装"
+        "Source basis",
+        "ADI high-voltage true-bipolar 24-bit sigma-delta ADC documentation; BRUZ denotes TSSOP-28"
       ]
     ],
-    "about": "AD7732BRUZ-REEL7  is  Analog Devices (ADI) introduced byhigh-reliability analog-to-digital converter (ADC)，classified under integrated circuits(IC) / data converters / analog-to-digital converter (ADC). Core device function: dual-channel24-bithigh-throughputΣ-Δ ADC. Key technical specifications: resolution24-bit, 2channelsfully differential input, supports±10V/±5Vtrue bipolar input, channel switching ratemaximum800Hz, TSSOP-28package, operating temperature-40°Cto+105°C. Operating temperature range: -40°Cto+105°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The AD7732BRUZ-REEL7 is described in the supplied materials as a dual-channel, 24-bit, high-throughput sigma-delta adc from Analog Devices (ADI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI high-voltage true-bipolar 24-bit sigma-delta ADC documentation; BRUZ denotes TSSOP-28.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：双通道24位高吞吐量Σ-Δ ADC",
-      "主要技术参数：分辨率24位、2路全差分输入、支持±10V/±5V真双极性输入、通道切换速率最高800Hz、TSSOP-28封装、工作温度-40°C至+105°C",
-      "工作温度范围：-40°C至+105°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（ADI工业PLC专用高压真双极性24位Σ-Δ ADC，BRUZ为TSSOP-28封装）"
+      "Dual-channel, 24-bit, high-throughput sigma-delta ADC",
+      "24-bit resolution; two fully differential inputs; ±10 V / ±5 V true bipolar input; maximum channel-switching rate 800 Hz; TSSOP-28 package",
+      "Operating temperature: -40°C to +105°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 数据转换器 / 模数转换器 (ADC) 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to analog-to-digital converter (adc).",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 AD7732BRUZ-REEL7 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 AD7732BRUZ-REEL7、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request AD7732BRUZ-REEL7 price and availability?",
+        "a": "Please provide the part number AD7732BRUZ-REEL7, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 AD7732BRUZ-REEL7 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 AD7732BRUZ-REEL7 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for AD7732BRUZ-REEL7?",
+        "a": "The supplied information retained for AD7732BRUZ-REEL7 is: brand/manufacturer Analog Devices (ADI); function Dual-channel, 24-bit, high-throughput sigma-delta ADC; confirmed specifications 24-bit resolution; two fully differential inputs; ±10 V / ±5 V true bipolar input; maximum channel-switching rate 800 Hz; TSSOP-28 package; operating temperature -40°C to +105°C; certification / standard RoHS; source basis ADI high-voltage true-bipolar 24-bit sigma-delta ADC documentation; BRUZ denotes TSSOP-28."
       },
       {
-        "q": "AD7732BRUZ-REEL7 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，AD7732BRUZ-REEL7 的核心功能为“双通道24位高吞吐量Σ-Δ ADC”，主要规格参数包括：分辨率24位、2路全差分输入、支持±10V/±5V真双极性输入、通道切换速率最高800Hz、TSSOP-28封装、工作温度-40°C至+105°C，标准工作温度范围为：-40°C至+105°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for AD7732BRUZ-REEL7?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Data converters / Analog-to-digital converter (ADC), but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 AD7732BRUZ-REEL7 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 数据转换器 / 模数转换器 (ADC) 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for AD7732BRUZ-REEL7?",
+        "a": "No reliable matching image was found. The page retains a logo placeholder; no collage, stacked image, or mismatched model is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "AD7732BRUZ-REEL7, AD7732BRUZ-REEL7 datasheet, AD7732BRUZ-REEL7 price, AD7732BRUZ-REEL7 stock, Analog Devices (ADI) AD7732BRUZ-REEL7, 模数转换器 (ADC), 数据转换器, 分辨率24位、2路全差分输入、支持±10V/±5V真双极性输入、通道切换速率最高800Hz、TSSOP-28封装、工作温度-40°C至+105°C, -40°C至+105°C, RoHS",
+    "keywords": "AD7732BRUZ-REEL7, Analog Devices (ADI), Integrated circuits (IC) / Data converters, Analog-to-digital converter (ADC), Dual-channel, 24-bit, high-throughput sigma-delta ADC, 24-bit resolution; two fully differential inputs; ±10 V / ±5 V true bipolar input; maximum channel-switching rate 800 Hz; TSSOP-28 package, -40°C to +105°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/ad7732bruz.html",
     "imageEvidence": "本轮对Analog Devices (ADI)型号AD7732BRUZ-REEL7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
@@ -20213,92 +20065,82 @@
   "ADR4550ARZ-R7": {
     "mpn": "ADR4550ARZ-R7",
     "brand": "Analog Devices",
-    "title": "ADR4550ARZ-R7 | Analog Devices voltage reference Genuine stock and specifications | YIXINOU",
+    "title": "ADR4550ARZ-R7 | Ultra-low-noise, high-accuracy voltage reference | YIXINOU",
     "metaTitle": "ADR4550ARZ-R7 Analog Devices (ADI) 电压基准源 - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Analog Devices (ADI) ADR4550ARZ-R7 电压基准源 原装芯片现货供应与技术资料。核心规格：输出5.0V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C；工作温度：-40°C至+125°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 模拟芯片 / 电压基准源",
+    "category": "Integrated circuits (IC) / Analog ICs",
     "categoryHref": "/all-products",
-    "summary": "ADR4550ARZ-R7  is  Analog Devices (ADI) introduced byhigh-reliability voltage reference，classified under integrated circuits(IC) / analog ICs / voltage reference. Core device function: ultra-low-noise high-accuracyvoltage reference. Key technical specifications: output5.0V, initial accuracy±0.02%, temperature drift2ppm/°C, maximum output current10mA, SOIC-8package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "The ADR4550ARZ-R7 is a ultra-low-noise, high-accuracy voltage reference from Analog Devices (ADI). Confirmed specifications: 5.0 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package. Operating temperature: -40°C to +125°C. Certification / standard: RoHS. For current inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/ADR4550ARZ-R7.jpg",
-    "alt": "Analog Devices (ADI) ADR4550ARZ-R7 电压基准源 产品图片",
-    "imageNote": "图片类型：未找到可靠匹配图片。本轮对Analog Devices (ADI)型号ADR4550ARZ-R7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
+    "alt": "Analog Devices (ADI) ADR4550ARZ-R7 Ultra-low-noise, high-accuracy voltage reference product image",
+    "imageNote": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used.",
     "specs": [
       [
         "Brand / Manufacturer",
         "Analog Devices (ADI)"
       ],
       [
-        "Product Family",
-        "集成电路(IC)"
+        "Product category",
+        "Integrated circuits (IC) / Analog ICs"
       ],
       [
-        "Product Category",
-        "模拟芯片"
+        "Product subcategory",
+        "Voltage reference"
       ],
       [
-        "Product Subcategory",
-        "电压基准源"
+        "Function",
+        "Ultra-low-noise, high-accuracy voltage reference"
       ],
       [
-        "Function Description",
-        "超低噪声高精度基准电压源"
+        "Confirmed specifications",
+        "5.0 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package"
       ],
       [
-        "Main Specifications",
-        "输出5.0V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C"
+        "Operating temperature",
+        "-40°C to +125°C"
       ],
       [
-        "Operating Temperature",
-        "-40°C至+125°C"
-      ],
-      [
-        "Certifications / Standards",
+        "Certification / standard",
         "RoHS"
       ],
       [
-        "Information Confidence",
-        "高"
-      ],
-      [
-        "Source Basis",
-        "ADI ADR45xx系列5.0V超低噪声电压基准，ARZ为SOIC-8工业级封装"
+        "Source basis",
+        "ADI ADR45xx family documentation: 5.0 V ultra-low-noise reference; ARZ denotes the SOIC-8 industrial-grade package"
       ]
     ],
-    "about": "ADR4550ARZ-R7  is  Analog Devices (ADI) introduced byhigh-reliability voltage reference，classified under integrated circuits(IC) / analog ICs / voltage reference. Core device function: ultra-low-noise high-accuracyvoltage reference. Key technical specifications: output5.0V, initial accuracy±0.02%, temperature drift2ppm/°C, maximum output current10mA, SOIC-8package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "The ADR4550ARZ-R7 is described in the supplied materials as a ultra-low-noise, high-accuracy voltage reference from Analog Devices (ADI). The confirmed information is limited to the function, specifications, operating temperature, and certification listed on this page. ADI ADR45xx family documentation: 5.0 V ultra-low-noise reference; ARZ denotes the SOIC-8 industrial-grade package.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：超低噪声高精度基准电压源",
-      "主要技术参数：输出5.0V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C",
-      "工作温度范围：-40°C至+125°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（ADI ADR45xx系列5.0V超低噪声电压基准，ARZ为SOIC-8工业级封装）"
+      "Ultra-low-noise, high-accuracy voltage reference",
+      "5.0 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package",
+      "Operating temperature: -40°C to +125°C",
+      "Certification / standard: RoHS"
     ],
     "applications": [
-      "适用于 模拟芯片 / 电压基准源 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For procurement, BOM checking, and component selection related to voltage reference.",
+      "Specific end-use applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer's design requirements."
     ],
     "faq": [
       {
-        "q": "如何获取 ADR4550ARZ-R7 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 ADR4550ARZ-R7、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request ADR4550ARZ-R7 price and availability?",
+        "a": "Please provide the part number ADR4550ARZ-R7, required quantity, target lead time, and destination. YIXINOU will verify current inventory, pricing, MOQ, and lead time."
       },
       {
-        "q": "YIXINOU 供应的 ADR4550ARZ-R7 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 ADR4550ARZ-R7 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "What information is confirmed for ADR4550ARZ-R7?",
+        "a": "The supplied information retained for ADR4550ARZ-R7 is: brand/manufacturer Analog Devices (ADI); function Ultra-low-noise, high-accuracy voltage reference; confirmed specifications 5.0 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package; operating temperature -40°C to +125°C; certification / standard RoHS; source basis ADI ADR45xx family documentation: 5.0 V ultra-low-noise reference; ARZ denotes the SOIC-8 industrial-grade package."
       },
       {
-        "q": "ADR4550ARZ-R7 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，ADR4550ARZ-R7 的核心功能为“超低噪声高精度基准电压源”，主要规格参数包括：输出5.0V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C，标准工作温度范围为：-40°C至+125°C，认证标准为：RoHS。"
+        "q": "Can you provide a replacement for ADR4550ARZ-R7?",
+        "a": "Replacement selection may be considered within Integrated circuits (IC) / Analog ICs / Voltage reference, but the buyer must verify the datasheet, function, package, pinout, operating temperature, and certification item by item. No replacement part number is specified in the current materials."
       },
       {
-        "q": "如果 ADR4550ARZ-R7 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 模拟芯片 / 电压基准源 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "What image is shown for ADR4550ARZ-R7?",
+        "a": "No reliable matching image found (logo placeholder). No unverified or mismatched package image is used. The image is for product or package identification only; request the corresponding lot photograph, labels, and traceability records before purchase."
       }
     ],
-    "keywords": "ADR4550ARZ-R7, ADR4550ARZ-R7 datasheet, ADR4550ARZ-R7 price, ADR4550ARZ-R7 stock, Analog Devices (ADI) ADR4550ARZ-R7, 电压基准源, 模拟芯片, 输出5.0V、初始精度±0.02%、温漂2ppm/°C、最大输出电流10mA、SOIC-8封装、工作温度-40°C至+125°C, -40°C至+125°C, RoHS",
+    "keywords": "ADR4550ARZ-R7, Analog Devices (ADI), Integrated circuits (IC) / Analog ICs, Voltage reference, Ultra-low-noise, high-accuracy voltage reference, 5.0 V output; ±0.02% initial accuracy; 2 ppm/°C temperature drift; 10 mA maximum output current; SOIC-8 package, -40°C to +125°C, RoHS",
     "imageType": "未找到可靠匹配图片",
     "imageSource": "https://www.analog.com/en/products/adr4550arz.html",
     "imageEvidence": "本轮对Analog Devices (ADI)型号ADR4550ARZ-R7执行检索，暂未取得能同时满足官方来源、该具体型号对应关系和封装明确性的无争议单器件图片；按规范明确标注“未找到可靠匹配图片”并使用Logo占位，绝不使用拼图、堆叠图或非匹配型号虚构来源。",
