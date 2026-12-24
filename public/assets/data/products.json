@@ -10452,30 +10452,105 @@
     "alt": "Renesas R9A08G045S15GBG#BC0 RZ/G3S microprocessor in 361-LFBGA package",
     "imageNote": "Processed product image from the current YIXINOU material set. Confirm package marking, date code and the quoted lot against supplier documentation before production use.",
     "specs": [
-      ["Brand / manufacturer", "Renesas"],
-      ["Product family", "RZ/G3S general-purpose microprocessor"],
-      ["Product category", "Processors & Controllers / Microprocessors (MPU)"],
-      ["Main CPU", "Arm Cortex-A55 × 1, up to 1.1GHz; Cortex-M33 × 1, up to 250MHz"],
-      ["On-chip memory", "1MB ECC SRAM"],
-      ["External memory interface", "16-bit DDR4-1600 or LPDDR4-1600"],
-      ["Package", "361-lead LFBGA, 13 × 13 × 1.4mm, 0.5mm pitch"],
-      ["Supply voltage", "3.0V to 3.6V"],
-      ["Operating temperature", "Ta = -40°C to +85°C"],
-      ["Connectivity and peripherals", "Gigabit Ethernet × 2, USB 2.0 × 2, CAN-FD × 2, I2C × 4, SPI × 5, SDHI × 3, 12-bit ADC × 8"],
-      ["Security functions", "Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone"],
-      ["Environmental / package status", "RoHS, Pb-free; MSL 3"]
+      [
+        "Brand / manufacturer",
+        "Renesas"
+      ],
+      [
+        "Product family",
+        "RZ/G3S general-purpose microprocessor"
+      ],
+      [
+        "Product category",
+        "Processors & Controllers / Microprocessors (MPU)"
+      ],
+      [
+        "Main CPU",
+        "Arm Cortex-A55 × 1, up to 1.1GHz; Cortex-M33 × 1, up to 250MHz"
+      ],
+      [
+        "On-chip memory",
+        "1MB ECC SRAM"
+      ],
+      [
+        "External memory interface",
+        "16-bit DDR4-1600 or LPDDR4-1600"
+      ],
+      [
+        "Package",
+        "361-lead LFBGA, 13 × 13 × 1.4mm, 0.5mm pitch"
+      ],
+      [
+        "Supply voltage",
+        "3.0V to 3.6V"
+      ],
+      [
+        "Operating temperature",
+        "Ta = -40°C to +85°C"
+      ],
+      [
+        "Connectivity and peripherals",
+        "Gigabit Ethernet × 2, USB 2.0 × 2, CAN-FD × 2, I2C × 4, SPI × 5, SDHI × 3, 12-bit ADC × 8"
+      ],
+      [
+        "Security functions",
+        "Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone"
+      ],
+      [
+        "Environmental / package status",
+        "RoHS, Pb-free; MSL 3"
+      ]
     ],
     "about": "R9A08G045S15GBG#BC0 is a Renesas RZ/G3S general-purpose microprocessor for embedded and IoT edge designs. According to Renesas' official part information, this exact orderable part uses a 64-bit Arm Cortex-A55 main CPU with one Cortex-M33 sub-CPU, provides 1MB of ECC-protected on-chip SRAM, and is supplied in a 361-lead LFBGA package measuring 13 × 13 × 1.4mm with 0.5mm pitch. The part supports a 16-bit DDR4-1600 or LPDDR4-1600 memory interface, operates from 3.0V to 3.6V, and is specified for Ta = -40°C to +85°C. The RZ/G3S platform includes interfaces such as dual Gigabit Ethernet, dual USB 2.0, dual CAN-FD, SD, SPI, I2C and an eight-channel 12-bit ADC. Security features listed by Renesas include Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone. Verify the latest datasheet revision, package marking, date code, lot traceability, assembly details and design requirements against the exact quoted batch before production use.",
-    "standards": ["RoHS", "Pb-free", "MSL 3"],
-    "features": ["Renesas RZ/G3S 64-bit general-purpose MPU", "Arm Cortex-A55 single core up to 1.1GHz", "Arm Cortex-M33 sub-CPU up to 250MHz", "1MB on-chip ECC SRAM", "16-bit DDR4-1600 / LPDDR4-1600 memory interface", "Dual Gigabit Ethernet, dual USB 2.0 and dual CAN-FD interfaces", "Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone", "361-lead LFBGA, 13 × 13mm body, 0.5mm pitch"],
-    "applications": ["IoT edge gateways and connected embedded systems", "Industrial single-board computers and gateway controllers", "Embedded Linux products requiring Cortex-A55 application processing and Cortex-M33 real-time control", "Networked equipment using Gigabit Ethernet, USB 2.0, CAN-FD or SD interfaces"],
-    "sourcing": {"stockNote": "YIXINOU does not publish a fixed stock position, price or delivery commitment for this part on this page. Send the required quantity, target delivery date, destination, packaging preference and traceability requirements for a current lot-specific quotation.", "quoteCta": "Request current stock and pricing for R9A08G045S15GBG#BC0", "dataConfidence": "High for the listed manufacturer specifications; verify the latest revision before design-in", "dataSource": "Renesas official part page and RZ/G3S Group Datasheet", "imageEvidence": "The page uses the current processed YIXINOU product image. Request a clear lot photo showing the package marking when physical identity must be confirmed."},
+    "standards": [
+      "RoHS",
+      "Pb-free",
+      "MSL 3"
+    ],
+    "features": [
+      "Renesas RZ/G3S 64-bit general-purpose MPU",
+      "Arm Cortex-A55 single core up to 1.1GHz",
+      "Arm Cortex-M33 sub-CPU up to 250MHz",
+      "1MB on-chip ECC SRAM",
+      "16-bit DDR4-1600 / LPDDR4-1600 memory interface",
+      "Dual Gigabit Ethernet, dual USB 2.0 and dual CAN-FD interfaces",
+      "Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone",
+      "361-lead LFBGA, 13 × 13mm body, 0.5mm pitch"
+    ],
+    "applications": [
+      "IoT edge gateways and connected embedded systems",
+      "Industrial single-board computers and gateway controllers",
+      "Embedded Linux products requiring Cortex-A55 application processing and Cortex-M33 real-time control",
+      "Networked equipment using Gigabit Ethernet, USB 2.0, CAN-FD or SD interfaces"
+    ],
+    "sourcing": {
+      "stockNote": "YIXINOU does not publish a fixed stock position, price or delivery commitment for this part on this page. Send the required quantity, target delivery date, destination, packaging preference and traceability requirements for a current lot-specific quotation.",
+      "quoteCta": "Request current stock and pricing for R9A08G045S15GBG#BC0",
+      "dataConfidence": "High for the listed manufacturer specifications; verify the latest revision before design-in",
+      "dataSource": "Renesas official part page and RZ/G3S Group Datasheet",
+      "imageEvidence": "The page uses the current processed YIXINOU product image. Request a clear lot photo showing the package marking when physical identity must be confirmed."
+    },
     "faq": [
-      {"q": "What is R9A08G045S15GBG#BC0?", "a": "R9A08G045S15GBG#BC0 is a Renesas RZ/G3S general-purpose microprocessor. The exact part is specified with one Arm Cortex-A55 main CPU up to 1.1GHz, one Cortex-M33 sub-CPU up to 250MHz, 1MB ECC SRAM and a 361-lead LFBGA package."},
-      {"q": "What package does R9A08G045S15GBG#BC0 use?", "a": "Renesas lists this exact part as a 361-lead LFBGA in a 13 × 13 × 1.4mm body with 0.5mm pitch. Confirm the package drawing and land pattern from the current Renesas documentation before PCB release."},
-      {"q": "What interfaces and security features are listed for this Renesas MPU?", "a": "The listed attributes include DDR4-1600 or LPDDR4-1600 through a 16-bit interface, two Gigabit Ethernet channels, two USB 2.0 channels, two CAN-FD channels, four I2C channels, five SPI channels and eight 12-bit ADC channels. Security functions include Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone."},
-      {"q": "Can I request R9A08G045S15GBG#BC0 stock, price and lead time?", "a": "Yes. Contact YIXINOU with the part number, quantity, target delivery date, destination and traceability requirements. Stock, price, MOQ, lead time, date code and packaging should be confirmed against the specific quoted lot rather than assumed from this product page."},
-      {"q": "Can you recommend a replacement for R9A08G045S15GBG#BC0?", "a": "No drop-in replacement is asserted here. Any alternative must be checked against the CPU configuration, memory interface, package and pinout, supply range, peripherals, security requirements, temperature range, software support and qualification plan. Provide the BOM, schematic constraints and target application for a controlled comparison."}
+      {
+        "q": "What is R9A08G045S15GBG#BC0?",
+        "a": "R9A08G045S15GBG#BC0 is a Renesas RZ/G3S general-purpose microprocessor. The exact part is specified with one Arm Cortex-A55 main CPU up to 1.1GHz, one Cortex-M33 sub-CPU up to 250MHz, 1MB ECC SRAM and a 361-lead LFBGA package."
+      },
+      {
+        "q": "What package does R9A08G045S15GBG#BC0 use?",
+        "a": "Renesas lists this exact part as a 361-lead LFBGA in a 13 × 13 × 1.4mm body with 0.5mm pitch. Confirm the package drawing and land pattern from the current Renesas documentation before PCB release."
+      },
+      {
+        "q": "What interfaces and security features are listed for this Renesas MPU?",
+        "a": "The listed attributes include DDR4-1600 or LPDDR4-1600 through a 16-bit interface, two Gigabit Ethernet channels, two USB 2.0 channels, two CAN-FD channels, four I2C channels, five SPI channels and eight 12-bit ADC channels. Security functions include Secure Boot, AES, RSA, ECC, SHA-2, TRNG and Arm TrustZone."
+      },
+      {
+        "q": "Can I request R9A08G045S15GBG#BC0 stock, price and lead time?",
+        "a": "Yes. Contact YIXINOU with the part number, quantity, target delivery date, destination and traceability requirements. Stock, price, MOQ, lead time, date code and packaging should be confirmed against the specific quoted lot rather than assumed from this product page."
+      },
+      {
+        "q": "Can you recommend a replacement for R9A08G045S15GBG#BC0?",
+        "a": "No drop-in replacement is asserted here. Any alternative must be checked against the CPU configuration, memory interface, package and pinout, supply range, peripherals, security requirements, temperature range, software support and qualification plan. Provide the BOM, schematic constraints and target application for a controlled comparison."
+      }
     ],
     "keywords": "R9A08G045S15GBG#BC0, R9A08G045S15GBG BC0, Renesas RZ/G3S, RZ/G3S microprocessor, RZ/G3S MPU, Cortex-A55 1.1GHz, Cortex-M33 250MHz, 361-LFBGA 13x13mm, DDR4-1600, LPDDR4-1600, R9A08G045S15GBG#BC0 datasheet, R9A08G045S15GBG#BC0 package, R9A08G045S15GBG#BC0 price, R9A08G045S15GBG#BC0 stock, R9A08G045S15GBG#BC0 RFQ"
   },

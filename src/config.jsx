@@ -143,7 +143,7 @@ export function ConfigProvider({ children }) {
       .then((parts) => {
 
         if (!alive || !parts) return;
-        const mergedParts = { ...parts, ...DEFAULT_CONFIG.productParts };
+        const mergedParts = { ...DEFAULT_CONFIG.productParts, ...parts };
         setRouteData({ productParts: mergedParts, products: { items: Object.values(mergedParts) } });
       })
       .catch(() => {});
