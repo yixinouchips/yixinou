@@ -56,7 +56,17 @@ export default function ProductDetail() {
   const wechat = findInfo(/wechat/i);
 
 
-  const part = productParts && mpn ? productParts[mpn] : null;
+  const rawPart = productParts && mpn ? productParts[mpn] : null;
+  const part = rawPart
+    ? {
+        ...rawPart,
+        specs: Array.isArray(rawPart.specs) ? rawPart.specs : [],
+        features: Array.isArray(rawPart.features) ? rawPart.features : [],
+        standards: Array.isArray(rawPart.standards) ? rawPart.standards : [],
+        applications: Array.isArray(rawPart.applications) ? rawPart.applications : [],
+        faq: Array.isArray(rawPart.faq) ? rawPart.faq : [],
+      }
+    : null;
 
   if (!part) {
     return (
