@@ -138,7 +138,7 @@ export function ConfigProvider({ children }) {
   useEffect(() => {
     if (!needsProductData) return;
     let alive = true;
-    fetch('/assets/data/products.json')
+    fetch('/assets/data/products.json?v=20261228', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((parts) => {
 
