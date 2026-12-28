@@ -7042,7 +7042,7 @@
       },
       {
         "q": "How does YIXINOU check an STM32F103RCT6 in a 64-pin LQFP package before it ships?",
-        "a": "Because this family is frequently counterfeited, each lot is checked for original markings, laser marking quality and packaging details, and the 64-pin LQFP leads are inspected for coplanarity and rework traces. Laboratory analysis — X-ray, XRF, decapsulation, solderability and electrical testing — is carried out by our partner laboratories; YIXINOU does not operate its own testing laboratory."
+        "a": "Because this family is frequently counterfeited, Each lot is checked for original markings, laser marking quality and packaging details, and the 64-pin LQFP leads are inspected for coplanarity and rework traces. Laboratory analysis — X-ray, XRF, decapsulation, solderability and electrical testing — is carried out by our partner laboratories; YIXINOU does not operate its own testing laboratory."
       }
     ]
   },
@@ -8354,12 +8354,12 @@
   "TMS320F28335PGFA": {
     "mpn": "TMS320F28335PGFA",
     "brand": "Texas Instruments (TI)",
-    "title": "TMS320F28335PGFA | Texas Instruments (TI) DSC/MCU（32位 C2000） | YIXINOU",
-    "category": "集成电路(IC) / 处理器与控制器 / DSC/MCU（32位 C2000）",
+    "title": "TMS320F28335PGFA | Texas Instruments (TI) DSC/MCU (32-bit C2000) | YIXINOU",
+    "category": "Integrated circuit (IC) / Processors and Controllers / DSC/MCU (32-bit C2000)",
     "categoryHref": "/all-products",
-    "summary": "TMS320F28335PGFA is a DSC/MCU（32位 C2000） from Texas Instruments (TI). It is classified as 集成电路(IC) / 处理器与控制器 / DSC/MCU（32位 C2000）. The provided function description is: C2000™ 32 位浮点数字信号控制器. The provided specification is: 32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装；工作温度 -40°C~+85°C. Inventory, price, MOQ and lead time are confirmed by quotation for the requested lot.",
+    "summary": "TMS320F28335PGFA is a DSC/MCU (32-bit C2000) from Texas Instruments (TI). It is classified as Integrated circuit (IC) / Processors and Controllers / DSC/MCU (32-bit C2000). The provided function description is: C2000™ 32-bitfloating-pointdigitalsignalcontroller. The provided specification is: 32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16-channel 12-bit ADC, core 1.9V / IO 3.3V;LQFP-176 (PGF) package;operating temperature -40°C~+85°C. Inventory, price, MOQ and lead time are confirmed by quotation for the requested lot.",
     "img": "/assets/images/TMS320F28335PGFA.jpg",
-    "alt": "Texas Instruments (TI) TMS320F28335PGFA DSC/MCU（32位 C2000） package image",
+    "alt": "Texas Instruments (TI) TMS320F28335PGFA DSC/MCU (32-bit C2000) package image",
     "imageNote": "Local model-folder image; confirm the actual lot marking and image type before shipment.",
     "specs": [
       [
@@ -8368,23 +8368,23 @@
       ],
       [
         "Product class",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "处理器与控制器"
+        "Processors and Controllers"
       ],
       [
         "Product subcategory",
-        "DSC/MCU（32位 C2000）"
+        "DSC/MCU (32-bit C2000)"
       ],
       [
         "Function",
-        "C2000™ 32 位浮点数字信号控制器"
+        "C2000™ 32-bitfloating-pointdigitalsignalcontroller"
       ],
       [
         "Provided specification",
-        "32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装；工作温度 -40°C~+85°C"
+        "32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16-channel 12-bit ADC, core 1.9V / IO 3.3V;LQFP-176 (PGF) package;operating temperature -40°C~+85°C"
       ],
       [
         "Package",
@@ -8396,31 +8396,31 @@
       ],
       [
         "Certification / standard",
-        "IEEE 1149.1 (JTAG)、RoHS"
+        "IEEE 1149.1 (JTAG), RoHS"
       ],
       [
         "Information confidence",
-        "高"
+        "high"
       ],
       [
         "Information basis",
-        "TI TMS320F28335 官方数据手册确认封装与温度等级 A (-40°C~85°C)"
+        "TI TMS320F28335 official datasheet confirms the package and temperaturegrade A (-40°C~85°C)"
       ]
     ],
-    "about": "TMS320F28335PGFA is a DSC/MCU（32位 C2000） from Texas Instruments (TI). It is classified as 集成电路(IC) / 处理器与控制器 / DSC/MCU（32位 C2000）. The provided function description is: C2000™ 32 位浮点数字信号控制器. The provided specification is: 32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装；工作温度 -40°C~+85°C. Inventory, price, MOQ and lead time are confirmed by quotation for the requested lot.",
+    "about": "TMS320F28335PGFA is a DSC/MCU (32-bit C2000) from Texas Instruments (TI). It is classified as Integrated circuit (IC) / Processors and Controllers / DSC/MCU (32-bit C2000). The provided function description is: C2000™ 32-bitfloating-pointdigitalsignalcontroller. The provided specification is: 32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16-channel 12-bit ADC, core 1.9V / IO 3.3V;LQFP-176 (PGF) package;operating temperature -40°C~+85°C. Inventory, price, MOQ and lead time are confirmed by quotation for the requested lot.",
     "standards": [
       "IEEE 1149.1 (JTAG)",
       "RoHS"
     ],
     "features": [
-      "C2000™ 32 位浮点数字信号控制器",
-      "32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装",
+      "C2000™ 32-bitfloating-pointdigitalsignalcontroller",
+      "32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16-channel 12-bit ADC, core 1.9V / IO 3.3V;LQFP-176 (PGF) package",
       "LQFP-176 (PGF)",
       "Operating temperature -40°C~+85°C",
-      "Certification / standard: IEEE 1149.1 (JTAG)、RoHS"
+      "Certification / standard: IEEE 1149.1 (JTAG), RoHS"
     ],
     "applications": [
-      "Procurement and BOM review for Processor and controller / DSC/MCU（32位 C2000）.",
+      "Procurement and BOM review for Processor and controller / DSC/MCU (32-bit C2000).",
       "Specific end-use applications were not provided in the source record; confirm the design use with the manufacturer documentation and buyer requirements."
     ],
     "faq": [
@@ -8430,18 +8430,18 @@
       },
       {
         "q": "What information is confirmed for TMS320F28335PGFA?",
-        "a": "Confirmed source information: brand/manufacturer Texas Instruments (TI); classification 集成电路(IC) / 处理器与控制器 / DSC/MCU（32位 C2000）; function C2000™ 32 位浮点数字信号控制器; specification 32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装；工作温度 -40°C~+85°C; package LQFP-176 (PGF); operating temperature -40°C~+85°C; certification/standard IEEE 1149.1 (JTAG)、RoHS. Source basis: TI TMS320F28335 官方数据手册确认封装与温度等级 A (-40°C~85°C)."
+        "a": "Confirmed source information: brand/manufacturer Texas Instruments (TI); classification Integrated circuit (IC) / Processors and Controllers / DSC/MCU (32-bit C2000); function C2000™ 32-bitfloating-pointdigitalsignalcontroller; specification 32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16-channel 12-bit ADC, core 1.9V / IO 3.3V;LQFP-176 (PGF) package;operating temperature -40°C~+85°C; package LQFP-176 (PGF); operating temperature -40°C~+85°C; certification/standard IEEE 1149.1 (JTAG), RoHS. Source basis: TI TMS320F28335 official datasheet confirms the package and temperaturegrade A (-40°C~85°C)."
       },
       {
         "q": "Can you suggest a replacement for TMS320F28335PGFA?",
-        "a": "A replacement must be checked against the function, provided specification (32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装), package/pin compatibility, operating temperature and certification/standard. No specific replacement model is provided in the source record, so do not substitute without documented verification."
+        "a": "A replacement must be checked against the function, provided specification (32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16-channel 12-bit ADC, core 1.9V / IO 3.3V;LQFP-176 (PGF) package), package/pin compatibility, operating temperature and certification/standard. No specific replacement model is provided in the source record, so do not substitute without documented verification."
       },
       {
         "q": "What should be checked before ordering TMS320F28335PGFA?",
         "a": "Confirm original/genuine status, available quantity, price and MOQ, lead time, supply stability, lifecycle status, date/lot code, package and packing, the stated technical parameters, compatibility, certification, inspection records and after-sales/return terms for the quoted lot."
       }
     ],
-    "keywords": "TMS320F28335PGFA, Texas Instruments (TI), Processor and controller, DSC/MCU（32位 C2000）, C2000™ 32 位浮点数字信号控制器, 32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装, LQFP-176 (PGF), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 1149.1 (JTAG)、RoHS"
+    "keywords": "TMS320F28335PGFA, Texas Instruments (TI), Processor and controller, DSC/MCU (32-bit C2000), C2000™ 32-bitfloating-pointdigitalsignalcontroller, 32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16-channel 12-bit ADC, core 1.9V / IO 3.3V;LQFP-176 (PGF) package, LQFP-176 (PGF), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 1149.1 (JTAG), RoHS"
   },
   "TMS320F28335ZJZA": {
     "mpn": "TMS320F28335ZJZA",
@@ -9572,7 +9572,7 @@
     "mpn": "STM32G474VET6",
     "brand": "STMicroelectronics",
     "title": "170MHz STM32G4 MCU with 512KB Flash, 128KB RAM and LQFP-100 package.",
-    "category": "处理器与控制器 / MCU（32位 ARM Cortex-M4）",
+    "category": "Processors and Controllers / MCU (32-bit ARM Cortex-M4)",
     "categoryHref": "/all-products",
     "summary": "STM32G474VET6 from STMicroelectronics: 170MHz STM32G4 MCU with 512KB Flash, 128KB RAM and LQFP-100 package. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/STM32G474VET6.jpg",
@@ -9662,7 +9662,7 @@
     "mpn": "STM32G071RBT6",
     "brand": "STMicroelectronics",
     "title": "64MHz STM32G0 MCU with 128KB Flash, 36KB RAM and LQFP-64 package.",
-    "category": "处理器与控制器 / MCU（32位 ARM Cortex-M0+）",
+    "category": "Processors and Controllers / MCU (32-bit ARM Cortex-M0+)",
     "categoryHref": "/all-products",
     "summary": "STM32G071RBT6 from STMicroelectronics: 64MHz STM32G0 MCU with 128KB Flash, 36KB RAM and LQFP-64 package. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/STM32G071RBT6.jpg",
@@ -9752,7 +9752,7 @@
     "mpn": "TCPP02-M18",
     "brand": "STMicroelectronics",
     "title": "USB Type-C protection IC with VBUS/CC high-voltage short-circuit protection, ESD protection and overvoltage protection.",
-    "category": "电源管理芯片 / USB Type-C 保护IC",
+    "category": "Power Management ICs / USB Type-C protectionIC",
     "categoryHref": "/all-products",
     "summary": "TCPP02-M18 from STMicroelectronics: USB Type-C protection IC with VBUS/CC high-voltage short-circuit protection, ESD protection and overvoltage protection. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/TCPP02-M18.jpg",
@@ -9830,7 +9830,7 @@
     "mpn": "LM51772RHAR",
     "brand": "Texas Instruments",
     "title": "Synchronous buck-boost controller with 0V-55V input, 1V-55V output, I2C programming and VQFN-28 package.",
-    "category": "电源管理芯片 / 升降压控制器（Buck-Boost Controller）",
+    "category": "Power Management ICs / buck-boost controller (Buck-Boost Controller)",
     "categoryHref": "/all-products",
     "summary": "LM51772RHAR from Texas Instruments: Synchronous buck-boost controller with 0V-55V input, 1V-55V output, I2C programming and VQFN-28 package. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/LM51772RHAR.jpg",
@@ -9916,7 +9916,7 @@
     "mpn": "BQ25756RRVR",
     "brand": "Texas Instruments",
     "title": "Bidirectional synchronous buck-boost battery charger controller for up to 70V and 1-14 series lithium-ion batteries, with MPPT and I2C.",
-    "category": "电源管理芯片 / 双向升降压电池充电控制器",
+    "category": "Power Management ICs / bidirectional buck-boost battery charger controller",
     "categoryHref": "/all-products",
     "summary": "BQ25756RRVR from Texas Instruments: Bidirectional synchronous buck-boost battery charger controller for up to 70V and 1-14 series lithium-ion batteries, with MPPT and I2C. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/BQ25756RRVR.jpg",
@@ -10002,7 +10002,7 @@
     "mpn": "LM74800QDRRRQ1",
     "brand": "Texas Instruments",
     "title": "Automotive-grade ideal diode controller with 3V-65V operating voltage, -65V withstand rating and integrated drive with overvoltage shutdown/clamp.",
-    "category": "电源管理芯片 / 理想二极管控制器/防反接保护IC",
+    "category": "Power Management ICs / ideal-diodecontroller/reverse-polarityprotectionIC",
     "categoryHref": "/all-products",
     "summary": "LM74800QDRRRQ1 from Texas Instruments: Automotive-grade ideal diode controller with 3V-65V operating voltage, -65V withstand rating and integrated drive with overvoltage shutdown/clamp. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/LM74800QDRRRQ1.jpg",
@@ -10088,7 +10088,7 @@
     "mpn": "TPS259470LRPWR",
     "brand": "Texas Instruments",
     "title": "Smart eFuse with 2.7V-23V operating voltage, integrated back-to-back FET, 28.3mΩ resistance and adjustable 0.5A-6A current limit.",
-    "category": "电源管理芯片 / 电子保险丝（eFuse）",
+    "category": "Power Management ICs / eFuse",
     "categoryHref": "/all-products",
     "summary": "TPS259470LRPWR from Texas Instruments: Smart eFuse with 2.7V-23V operating voltage, integrated back-to-back FET, 28.3mΩ resistance and adjustable 0.5A-6A current limit. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/TPS259470LRPWR.jpg",
@@ -10174,7 +10174,7 @@
     "mpn": "BQ28Z610DRZR-R1",
     "brand": "Texas Instruments",
     "title": "Battery fuel gauge and protection IC for 1-2 series lithium-ion/lithium-polymer batteries with Impedance Track™ algorithm, I2C/HDQ and VSON-12.",
-    "category": "电源管理芯片 / 电池电量计（Gas Gauge）",
+    "category": "Power Management ICs / batteryfuel gauge (Gas Gauge)",
     "categoryHref": "/all-products",
     "summary": "BQ28Z610DRZR-R1 from Texas Instruments: Battery fuel gauge and protection IC for 1-2 series lithium-ion/lithium-polymer batteries with Impedance Track™ algorithm, I2C/HDQ and VSON-12. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/BQ28Z610DRZR-R1.jpg",
@@ -10262,12 +10262,12 @@
     "title": "INA226AIDGSR | Texas Instruments digital current/power monitor Genuine stock and specifications | YIXINOU",
     "metaTitle": "INA226AIDGSR Texas Instruments (TI) 数字电流/功率监控器 - 现货供应/技术规格/RFQ报价 | YIXINOU",
     "metaDescription": "YIXINOU提供 Texas Instruments (TI) INA226AIDGSR 数字电流/功率监控器 原装芯片现货供应与技术资料。核心规格：共模总线电压0V至36V、16位ADC、最大增益误差0.1%、最大失调10μV、I2C/SMBus接口、VSSOP-10(MSOP-10)封装、工作温度-40°C至+125°C；工作温度：-40°C至+125°C；认证：RoHS。支持BOM配单与快速询价。",
-    "category": "集成电路(IC) / 模拟芯片 / 数字电流/功率监控器",
+    "category": "Integrated circuit (IC) / Analog ICs / digital current/power monitor",
     "categoryHref": "/all-products",
-    "summary": "INA226AIDGSR  is  Texas Instruments (TI) introduced byhigh-reliability digital current/power monitor，classified under integrated circuits(IC) / analog ICs / digital current/power monitor. Core device function: 36Vbidirectional high-/low-side current and power monitor. Key technical specifications: common-mode bus voltage0Vto36V, 16-bitADC, maximum gain error0.1%, maximum offset10μV, I2C/SMBusinterface, VSSOP-10(MSOP-10)package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "summary": "INA226AIDGSR is Texas Instruments (TI) introduced byhigh-reliability digital current/power monitor, classified under integrated circuits(IC) / analog ICs / digital current/power monitor. Core device function: 36Vbidirectional high-/low-side current and power monitor. Key technical specifications: common-mode bus voltage0Vto36V, 16-bitADC, maximum gain error0.1%, maximum offset10μV, I2C/SMBusinterface, VSSOP-10 (MSOP-10) package, operating temperature -40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support, supports verification of actual inventory, volume pricingandtechnical selection support.",
     "img": "/assets/images/INA226AIDGSR.jpg",
-    "alt": "Texas Instruments (TI) INA226AIDGSR 数字电流/功率监控器 产品图片",
-    "imageNote": "图片类型：封装图。TI官方型号页明确列出INA226AIDGSR为VSSOP (DGS), 10 pins；页面提供TI官方DGS封装图片。图片文件通过该官方TI页面所列Image地址下载。",
+    "alt": "Texas Instruments (TI) INA226AIDGSR digital current/power monitor productimage",
+    "imageNote": "Image type: package image.TIofficial product pageidentifiesINA226AIDGSRasVSSOP (DGS), 10 pins;The page providesTIofficialDGSpackage image.image filethroughtheofficialTIpagelistedImage URLdownloaded.",
     "specs": [
       [
         "Brand / Manufacturer",
@@ -10275,27 +10275,27 @@
       ],
       [
         "Product Family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product Category",
-        "模拟芯片"
+        "Analog ICs"
       ],
       [
         "Product Subcategory",
-        "数字电流/功率监控器"
+        "Digital current/power monitor"
       ],
       [
         "Function Description",
-        "36V双向高/低侧电流与功率监控器"
+        "36 V bidirectional high-/low-side current and power monitor"
       ],
       [
         "Main Specifications",
-        "共模总线电压0V至36V、16位ADC、最大增益误差0.1%、最大失调10μV、I2C/SMBus接口、VSSOP-10(MSOP-10)封装、工作温度-40°C至+125°C"
+        "0 V to 36 V common-mode bus voltage, 16-bit ADC, 0.1% maximum gain error, 10 μV maximum offset, I2C/SMBus interface, VSSOP-10 (MSOP-10) package, -40°C to +125°C operating temperature"
       ],
       [
         "Operating Temperature",
-        "-40°C至+125°C"
+        "-40°C to +125°C"
       ],
       [
         "Certifications / Standards",
@@ -10303,48 +10303,48 @@
       ],
       [
         "Information Confidence",
-        "高"
+        "High"
       ],
       [
         "Source Basis",
-        "TI经典16位数字功率计芯片，AIDGSR为VSSOP-10封装"
+        "TI 16-bit digital power monitor IC; AIDGSR denotes the VSSOP-10 package"
       ]
     ],
-    "about": "INA226AIDGSR  is  Texas Instruments (TI) introduced byhigh-reliability digital current/power monitor，classified under integrated circuits(IC) / analog ICs / digital current/power monitor. Core device function: 36Vbidirectional high-/low-side current and power monitor. Key technical specifications: common-mode bus voltage0Vto36V, 16-bitADC, maximum gain error0.1%, maximum offset10μV, I2C/SMBusinterface, VSSOP-10(MSOP-10)package, operating temperature-40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support，supports verification of actual inventory, volume pricingandtechnical selection support. ",
+    "about": "INA226AIDGSR is Texas Instruments (TI) introduced byhigh-reliability digital current/power monitor, classified under integrated circuits(IC) / analog ICs / digital current/power monitor. Core device function: 36Vbidirectional high-/low-side current and power monitor. Key technical specifications: common-mode bus voltage0Vto36V, 16-bitADC, maximum gain error0.1%, maximum offset10μV, I2C/SMBusinterface, VSSOP-10 (MSOP-10) package, operating temperature -40°Cto+125°C. Operating temperature range: -40°Cto+125°C. Certifications/standards: RoHS. YIXINOU provideoriginal-manufacturer sourcing and quality inspection support, supports verification of actual inventory, volume pricingandtechnical selection support.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "核心功能：36V双向高/低侧电流与功率监控器",
-      "主要技术参数：共模总线电压0V至36V、16位ADC、最大增益误差0.1%、最大失调10μV、I2C/SMBus接口、VSSOP-10(MSOP-10)封装、工作温度-40°C至+125°C",
-      "工作温度范围：-40°C至+125°C",
-      "合规与认证标准：RoHS",
-      "资料可信度与来源：高（TI经典16位数字功率计芯片，AIDGSR为VSSOP-10封装）"
+      "Core function: 36 V bidirectional high-/low-side current and power monitor",
+      "Key technical specifications: 0 V to 36 V common-mode bus voltage, 16-bit ADC, 0.1% maximum gain error, 10 μV maximum offset, I2C/SMBus interface, VSSOP-10 (MSOP-10) package, -40°C to +125°C operating temperature",
+      "Operating temperature range: -40°C to +125°C",
+      "Compliance and certification standard: RoHS",
+      "Information confidence and source: High; TI 16-bit digital power monitor IC, AIDGSR denotes the VSSOP-10 package"
     ],
     "applications": [
-      "适用于 模拟芯片 / 数字电流/功率监控器 相关电路设计、工业自动化与嵌入式硬件系统",
-      "适用于汽车电子、通信基站、精密测量仪器及高可靠性电源/模拟信号链路",
-      "具体终端设计与应用方案请依据制造商官方数据手册及实际电路设计裕量核验"
+      "For Analog ICs / digital current/power monitor related circuitsdesign, industrial automationand embedded hardware systems",
+      "For automotive electronics, communications base stations, precision measurement instruments and high-reliability power / analog signal chains",
+      "Verify specific end-use designs and applications against the manufacturer official datasheet and actual design margin"
     ],
     "faq": [
       {
-        "q": "如何获取 INA226AIDGSR 的现货库存状态、MOQ 及阶梯报价？",
-        "a": "请通过页面询价表单或邮件联系 YIXINOU 销售团队，提供所需型号 INA226AIDGSR、采购数量、目标交期及交付目的地。我们将第一时间为您核实最新实盘库存、最小起订量 (MOQ) 及具有竞争力的阶梯价格。"
+        "q": "How can I request INA226AIDGSR physical stock status, MOQ, and tiered pricing?",
+        "a": "Contact the YIXINOU sales team through the page RFQ form or email. Provide the required part number INA226AIDGSR, required quantity, target delivery date, and destination. We will promptly verify current physical stock, MOQ, and competitive tiered pricing."
       },
       {
-        "q": "YIXINOU 供应的 INA226AIDGSR 是否为原厂正品？如何保障品质？",
-        "a": "YIXINOU 严格执行正品溯源保障。每批 INA226AIDGSR 均来源于原厂或授权合规渠道，入库经过外观显微镜检验、引脚共面性检测、标签丝印核对及防静电真空包装核验，并可提供原厂出厂证明 (COC) 及可追溯批次报告。"
+        "q": "Does YIXINOU supply INA226AIDGSR as genuine manufacturer parts, and how is quality assured?",
+        "a": "YIXINOU follows strict authenticity and traceability controls. Each lot of INA226AIDGSR is sourced from the manufacturer or an authorized compliant channel. On receipt, it undergoes visual microscopy, lead coplanarity inspection, marking verification, and antistatic vacuum-packaging verification. A manufacturer certificate of conformance (COC) and traceable lot report can be provided."
       },
       {
-        "q": "INA226AIDGSR 的核心技术规格与工作温度范围是什么？",
-        "a": "根据原厂官方技术资料，INA226AIDGSR 的核心功能为“36V双向高/低侧电流与功率监控器”，主要规格参数包括：共模总线电压0V至36V、16位ADC、最大增益误差0.1%、最大失调10μV、I2C/SMBus接口、VSSOP-10(MSOP-10)封装、工作温度-40°C至+125°C，标准工作温度范围为：-40°C至+125°C，认证标准为：RoHS。"
+        "q": "What are the key technical specifications and operating temperature range of INA226AIDGSR?",
+        "a": "According to the manufacturer technical documentation, INA226AIDGSR is a 36 V bidirectional high-/low-side current and power monitor. Key specifications include 0 V to 36 V common-mode bus voltage, 16-bit ADC, 0.1% maximum gain error, 10 μV maximum offset, I2C/SMBus interface, VSSOP-10 (MSOP-10) package, -40°C to +125°C operating temperature, and RoHS."
       },
       {
-        "q": "如果 INA226AIDGSR 面临交期较长或缺货，是否有兼容替代选型方案？",
-        "a": "YIXINOU 资深 FAE 团队可基于 集成电路(IC) / 模拟芯片 / 数字电流/功率监控器 为您提供 Pin-to-Pin 兼容或功能等效的替代选型建议，但替代方案需根据完整 Datasheet、电气参数容限及 PCB 布局逐项确认。"
+        "q": "Are compatible replacement options available if INA226AIDGSR has a long lead time or is out of stock?",
+        "a": "YIXINOU FAE support can suggest pin-to-pin compatible or functionally equivalent replacement options in the digital current/power monitor category. Any replacement must be checked item by item against the complete datasheet, electrical tolerances, and PCB layout."
       }
     ],
-    "keywords": "INA226AIDGSR, INA226AIDGSR datasheet, INA226AIDGSR price, INA226AIDGSR stock, Texas Instruments (TI) INA226AIDGSR, 数字电流/功率监控器, 模拟芯片, 共模总线电压0V至36V、16位ADC、最大增益误差0.1%、最大失调10μV、I2C/SMBus接口、VSSOP-10(MSOP-10)封装、工作温度-40°C至+125°C, -40°C至+125°C, RoHS",
+    "keywords": "INA226AIDGSR, INA226AIDGSR datasheet, INA226AIDGSR price, INA226AIDGSR stock, Texas Instruments (TI) INA226AIDGSR, digital current/power monitor, Analog ICs, common-mode bus voltage0V to 36V, 16-bit ADC, maximumgain error0.1%, maximum offset10μV, I2C/SMBusinterface, VSSOP-10 (MSOP-10) package, operating temperature -40°C to +125°C, -40°C to +125°C, RoHS",
     "imageType": "封装图",
     "imageSource": "https://www.ti.com/product/INA226/part-details/INA226AIDGSR",
     "imageEvidence": "TI官方型号页明确列出INA226AIDGSR为VSSOP (DGS), 10 pins；页面提供TI官方DGS封装图片。图片文件通过该官方TI页面所列Image地址下载。",
@@ -10355,7 +10355,7 @@
     "mpn": "TPS63070RNMR",
     "brand": "Texas Instruments",
     "title": "Synchronous buck-boost DC-DC converter with 2.0V-16V input, 2.5V-9V output, up to 2A switch current and 2.4MHz frequency.",
-    "category": "电源管理芯片 / 开关稳压器（Buck-Boost DC-DC）",
+    "category": "Power Management ICs / Buck-Boost Switching Regulator (Buck-Boost DC-DC)",
     "categoryHref": "/all-products",
     "summary": "TPS63070RNMR from Texas Instruments: Synchronous buck-boost DC-DC converter with 2.0V-16V input, 2.5V-9V output, up to 2A switch current and 2.4MHz frequency. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
     "img": "/assets/images/TPS63070RNMR.jpg",
@@ -10557,375 +10557,375 @@
   "STM32G0B1VCI6TR": {
     "mpn": "STM32G0B1VCI6TR",
     "brand": "STMicroelectronics",
-    "title": "STM32G0B1VCI6TR | STMicroelectronics(STMicroelectronics) STM32G0 32-bitmicrocontroller | YIXINOU",
-    "category": "处理器与控制器",
+    "title": "STM32G0B1VCI6TR | STMicroelectronics STM32G0 32-bitmicrocontroller | YIXINOU",
+    "category": "Processors and Controllers",
     "categoryHref": "/all-products",
-    "summary": "STM32G0B1VCI6TR  is  STMicroelectronics(STMicroelectronics) of STM32G0 32-bitmicrocontroller，classified underintegrated circuits(IC) / processors and controllers / MCU (32-bit ARM Cortex-M0+). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "STM32G0B1VCI6TR is STMicroelectronics of STM32G0 32-bitmicrocontroller, classified underintegrated circuits(IC) / processors and controllers / MCU (32-bit ARM Cortex-M0+). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/STM32G0B1VCI6TR.jpg",
-    "alt": "意法半导体(STMicroelectronics) STM32G0B1VCI6TR product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "STMicroelectronics STM32G0B1VCI6TR product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "意法半导体(STMicroelectronics)"
+        "STMicroelectronics"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "处理器与控制器"
+        "Processors and Controllers"
       ],
       [
         "Product subcategory",
-        "MCU（32位 ARM Cortex-M0+）"
+        "MCU (32-bit ARM Cortex-M0+)"
       ],
       [
         "Function",
-        "STM32G0 32位微控制器"
+        "STM32G0 32-bitmicrocontroller"
       ],
       [
         "Provided specifications",
-        "256KB Flash，144KB RAM，主频 64MHz，100引脚 UFBGA (7x7 mm)"
+        "256KB Flash, 144KB RAM, clock frequency 64MHz, 100pin UFBGA (7x7 mm)"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ]
     ],
-    "about": "STMicroelectronics(STMicroelectronics) STM32G0B1VCI6TR，the product category isintegrated circuits(IC)，the product class isprocessors and controllers，the product subclass isMCU (32-bit ARM Cortex-M0+). Available function description: STM32G0 32-bitmicrocontroller. ",
+    "about": "STMicroelectronics STM32G0B1VCI6TR, the product category isintegrated circuits(IC), the product class isprocessors and controllers, the product subclass isMCU (32-bit ARM Cortex-M0+). Available function description: STM32G0 32-bitmicrocontroller.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "STM32G0 32位微控制器",
+      "STM32G0 32-bitmicrocontroller",
       "256KB Flash",
       "144KB RAM",
-      "主频 64MHz",
-      "100引脚 UFBGA (7x7 mm)"
+      "clock frequency 64MHz",
+      "100pin UFBGA (7x7 mm)"
     ],
     "applications": [
-      "适用于处理器与控制器相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "ForProcessors and Controllersrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request STM32G0B1VCI6TR price and availability?",
-        "a": "请提供型号 STM32G0B1VCI6TR、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number STM32G0B1VCI6TR, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for STM32G0B1VCI6TR?",
-        "a": "当前已提供并保留：品牌/制造商 意法半导体(STMicroelectronics)、功能 STM32G0 32位微控制器、规格 256KB Flash，144KB RAM，主频 64MHz，100引脚 UFBGA (7x7 mm)、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer STMicroelectronics, function STM32G0 32-bitmicrocontroller, specifications 256KB Flash, 144KB RAM, clock frequency 64MHz, 100pin UFBGA (7x7 mm), operating temperature -40°C to +85°C, certification / standard RoHS."
       },
       {
         "q": "Can you provide a replacement for STM32G0B1VCI6TR?",
-        "a": "可按集成电路(IC) / 处理器与控制器 / MCU（32位 ARM Cortex-M0+）进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / Processors and Controllers / MCU (32-bit ARM Cortex-M0+), but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "STM32G0B1VCI6TR, 意法半导体(STMicroelectronics), 集成电路(IC), 处理器与控制器, MCU（32位 ARM Cortex-M0+）, 256KB Flash, 144KB RAM, 主频 64MHz, 100引脚 UFBGA (7x7 mm)"
+    "keywords": "STM32G0B1VCI6TR, STMicroelectronics, Integrated circuit (IC), Processors and Controllers, MCU (32-bit ARM Cortex-M0+), 256KB Flash, 144KB RAM, clock frequency 64MHz, 100pin UFBGA (7x7 mm)"
   },
   "RAA2214904GNP#HBB": {
     "mpn": "RAA2214904GNP#HBB",
     "brand": "Renesas",
-    "title": "RAA2214904GNP#HBB | Renesas(Renesas) high-efficiency synchronous-rectification buck regulator IC | YIXINOU",
-    "category": "电源管理芯片",
+    "title": "RAA2214904GNP#HBB | Renesas high-efficiency synchronous-rectification buck regulator IC | YIXINOU",
+    "category": "Power Management ICs",
     "categoryHref": "/all-products",
-    "summary": "RAA2214904GNP#HBB  is  Renesas(Renesas) of high-efficiency synchronous-rectification buck regulator IC，classified underintegrated circuits(IC) / power management IC / DC-DCbuck convert  switch  device . This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "RAA2214904GNP#HBB is Renesas of high-efficiency synchronous-rectification buck regulator IC, classified underintegrated circuits(IC) / power management IC / DC-DCbuck convert switch device . This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/RAA2214904GNP%23HBB.jpg",
-    "alt": "瑞萨(Renesas) RAA2214904GNP#HBB product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Renesas RAA2214904GNP#HBB product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "瑞萨(Renesas)"
+        "Renesas"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "电源管理芯片"
+        "Power Management ICs"
       ],
       [
         "Product subcategory",
-        "DC-DC降压转换器"
+        "DC-DCbuck converter"
       ],
       [
         "Function",
-        "高效率同步整流降压稳压器IC"
+        "high-efficiency synchronous buck regulator IC"
       ],
       [
         "Provided specifications",
-        "输入电压4.5V至18V，输出电流达4A，开关频率500kHz，QFN封装"
+        "input voltage4.5V to 18V, output currentup to4A, switching frequency500kHz, QFNpackage"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ]
     ],
-    "about": "Renesas(Renesas) RAA2214904GNP#HBB，the product category isintegrated circuits(IC)，the product class ispower management IC，the product subclass isDC-DCbuck convert  switch  device . Available function description: high-efficiency synchronous-rectification buck regulator IC. ",
+    "about": "Renesas RAA2214904GNP#HBB, the product category isintegrated circuits(IC), the product class ispower management IC, the product subclass isDC-DCbuck convert switch device . Available function description: high-efficiency synchronous-rectification buck regulator IC.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "高效率同步整流降压稳压器IC",
-      "输入电压4.5V至18V",
-      "输出电流达4A",
-      "开关频率500kHz",
-      "QFN封装"
+      "high-efficiency synchronous buck regulator IC",
+      "input voltage4.5V to 18V",
+      "output currentup to4A",
+      "switching frequency500kHz",
+      "QFNpackage"
     ],
     "applications": [
-      "适用于电源管理芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "ForPower Management ICsrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request RAA2214904GNP#HBB price and availability?",
-        "a": "请提供型号 RAA2214904GNP#HBB、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number RAA2214904GNP#HBB, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for RAA2214904GNP#HBB?",
-        "a": "当前已提供并保留：品牌/制造商 瑞萨(Renesas)、功能 高效率同步整流降压稳压器IC、规格 输入电压4.5V至18V，输出电流达4A，开关频率500kHz，QFN封装、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer Renesas, function high-efficiency synchronous buck regulator IC, specifications input voltage4.5V to 18V, output currentup to4A, switching frequency500kHz, QFNpackage, operating temperature -40°C to +85°C, certification / standard RoHS."
       },
       {
         "q": "Can you provide a replacement for RAA2214904GNP#HBB?",
-        "a": "可按集成电路(IC) / 电源管理芯片 / DC-DC降压转换器进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / Power Management ICs / DC-DCbuck converter, but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "RAA2214904GNP#HBB, 瑞萨(Renesas), 集成电路(IC), 电源管理芯片, DC-DC降压转换器, 输入电压4.5V至18V, 输出电流达4A, 开关频率500kHz, QFN封装"
+    "keywords": "RAA2214904GNP#HBB, Renesas, Integrated circuit (IC), Power Management ICs, DC-DCbuck converter, input voltage4.5V to 18V, output currentup to4A, switching frequency500kHz, QFNpackage"
   },
   "FS32K148UAT0VLQR": {
     "mpn": "FS32K148UAT0VLQR",
     "brand": "NXP Semiconductors",
-    "title": "FS32K148UAT0VLQR | NXP(NXP) S32K1 automotive-grademicrocontroller | YIXINOU",
-    "category": "处理器与控制器",
+    "title": "FS32K148UAT0VLQR | NXP S32K1 automotive-grademicrocontroller | YIXINOU",
+    "category": "Processors and Controllers",
     "categoryHref": "/all-products",
-    "summary": "FS32K148UAT0VLQR  is  NXP(NXP) of S32K1 automotive-grademicrocontroller，classified underintegrated circuits(IC) / processors and controllers / MCU (32-bit ARM Cortex-M4F). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "FS32K148UAT0VLQR is NXP of S32K1 automotive-grademicrocontroller, classified underintegrated circuits(IC) / processors and controllers / MCU (32-bit ARM Cortex-M4F). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/FS32K148UAT0VLQR.jpg",
-    "alt": "恩智浦(NXP) FS32K148UAT0VLQR product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "NXP FS32K148UAT0VLQR product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "恩智浦(NXP)"
+        "NXP"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "处理器与控制器"
+        "Processors and Controllers"
       ],
       [
         "Product subcategory",
-        "MCU（32位 ARM Cortex-M4F）"
+        "MCU (32-bit ARM Cortex-M4F)"
       ],
       [
         "Function",
-        "S32K1 车规级微控制器"
+        "S32K1 automotive-grademicrocontroller"
       ],
       [
         "Provided specifications",
-        "2MB Flash，主频 112MHz，144引脚 LQFP (20x20 mm)"
+        "2MB Flash, clock frequency 112MHz, 144pin LQFP (20x20 mm)"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +125°C"
+        "-40°C to +125°C"
       ],
       [
         "Certification / standard",
         "AEC-Q100, RoHS"
       ]
     ],
-    "about": "NXP(NXP) FS32K148UAT0VLQR，the product category isintegrated circuits(IC)，the product class isprocessors and controllers，the product subclass isMCU (32-bit ARM Cortex-M4F). Available function description: S32K1 automotive-grademicrocontroller. ",
+    "about": "NXP FS32K148UAT0VLQR, the product category isintegrated circuits(IC), the product class isprocessors and controllers, the product subclass isMCU (32-bit ARM Cortex-M4F). Available function description: S32K1 automotive-grademicrocontroller.",
     "standards": [
       "AEC-Q100, RoHS"
     ],
     "features": [
-      "S32K1 车规级微控制器",
+      "S32K1 automotive-grademicrocontroller",
       "2MB Flash",
-      "主频 112MHz",
-      "144引脚 LQFP (20x20 mm)"
+      "clock frequency 112MHz",
+      "144pin LQFP (20x20 mm)"
     ],
     "applications": [
-      "适用于处理器与控制器相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "ForProcessors and Controllersrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request FS32K148UAT0VLQR price and availability?",
-        "a": "请提供型号 FS32K148UAT0VLQR、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number FS32K148UAT0VLQR, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for FS32K148UAT0VLQR?",
-        "a": "当前已提供并保留：品牌/制造商 恩智浦(NXP)、功能 S32K1 车规级微控制器、规格 2MB Flash，主频 112MHz，144引脚 LQFP (20x20 mm)、工作温度 -40°C 至 +125°C、认证/标准 AEC-Q100, RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer NXP, function S32K1 automotive-grademicrocontroller, specifications 2MB Flash, clock frequency 112MHz, 144pin LQFP (20x20 mm), operating temperature -40°C to +125°C, certification / standard AEC-Q100, RoHS."
       },
       {
         "q": "Can you provide a replacement for FS32K148UAT0VLQR?",
-        "a": "可按集成电路(IC) / 处理器与控制器 / MCU（32位 ARM Cortex-M4F）进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / Processors and Controllers / MCU (32-bit ARM Cortex-M4F), but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "FS32K148UAT0VLQR, 恩智浦(NXP), 集成电路(IC), 处理器与控制器, MCU（32位 ARM Cortex-M4F）, 2MB Flash, 主频 112MHz, 144引脚 LQFP (20x20 mm)"
+    "keywords": "FS32K148UAT0VLQR, NXP, Integrated circuit (IC), Processors and Controllers, MCU (32-bit ARM Cortex-M4F), 2MB Flash, clock frequency 112MHz, 144pin LQFP (20x20 mm)"
   },
   "LT4256-2IS8#TRPBF": {
     "mpn": "LT4256-2IS8#TRPBF",
     "brand": "Analog Devices",
     "title": "LT4256-2IS8#TRPBF | Analog Devices(ADI/Linear Tech) high-voltage hot-swap controller IC | YIXINOU",
-    "category": "电源管理芯片",
+    "category": "Power Management ICs",
     "categoryHref": "/all-products",
-    "summary": "LT4256-2IS8#TRPBF  is  Analog Devices(ADI/Linear Tech) of high-voltage hot-swap controller IC，classified underintegrated circuits(IC) / power management IC / hot-swapcontroller. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "LT4256-2IS8#TRPBF is Analog Devices(ADI/Linear Tech) of high-voltage hot-swap controller IC, classified underintegrated circuits(IC) / power management IC / hot-swapcontroller. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/LT4256-2IS8%23TRPBF.jpg",
-    "alt": "亚德诺(ADI/Linear Tech) LT4256-2IS8#TRPBF product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Analog Devices (ADI/Linear Tech) LT4256-2IS8#TRPBF product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "亚德诺(ADI/Linear Tech)"
+        "Analog Devices (ADI/Linear Tech)"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "电源管理芯片"
+        "Power Management ICs"
       ],
       [
         "Product subcategory",
-        "热插拔控制器"
+        "hot-swapcontroller"
       ],
       [
         "Function",
-        "高电压热插拔控制器IC"
+        "high-voltage hot-swap controller IC"
       ],
       [
         "Provided specifications",
-        "工作电压10.8V至80V，外部N-Channel MOSFET驱动，8引脚 SOIC"
+        "operating voltage10.8V to 80V, external N-channel MOSFET drive, 8pin SOIC"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ]
     ],
-    "about": "Analog Devices(ADI/Linear Tech) LT4256-2IS8#TRPBF，the product category isintegrated circuits(IC)，the product class ispower management IC，the product subclass ishot-swapcontroller. Available function description: high-voltage hot-swap controller IC. ",
+    "about": "Analog Devices(ADI/Linear Tech) LT4256-2IS8#TRPBF, the product category isintegrated circuits(IC), the product class ispower management IC, the product subclass ishot-swapcontroller. Available function description: high-voltage hot-swap controller IC.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "高电压热插拔控制器IC",
-      "工作电压10.8V至80V",
-      "外部N-Channel MOSFET驱动",
-      "8引脚 SOIC"
+      "high-voltage hot-swap controller IC",
+      "operating voltage10.8V to 80V",
+      "external N-channel MOSFET drive",
+      "8pin SOIC"
     ],
     "applications": [
-      "适用于电源管理芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "ForPower Management ICsrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request LT4256-2IS8#TRPBF price and availability?",
-        "a": "请提供型号 LT4256-2IS8#TRPBF、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number LT4256-2IS8#TRPBF, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for LT4256-2IS8#TRPBF?",
-        "a": "当前已提供并保留：品牌/制造商 亚德诺(ADI/Linear Tech)、功能 高电压热插拔控制器IC、规格 工作电压10.8V至80V，外部N-Channel MOSFET驱动，8引脚 SOIC、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer Analog Devices (ADI/Linear Tech), function high-voltage hot-swap controller IC, specifications operating voltage10.8V to 80V, external N-channel MOSFET drive, 8pin SOIC, operating temperature -40°C to +85°C, certification / standard RoHS."
       },
       {
         "q": "Can you provide a replacement for LT4256-2IS8#TRPBF?",
-        "a": "可按集成电路(IC) / 电源管理芯片 / 热插拔控制器进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / Power Management ICs / hot-swapcontroller, but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "LT4256-2IS8#TRPBF, 亚德诺(ADI/Linear Tech), 集成电路(IC), 电源管理芯片, 热插拔控制器, 工作电压10.8V至80V, 外部N-Channel MOSFET驱动, 8引脚 SOIC"
+    "keywords": "LT4256-2IS8#TRPBF, Analog Devices (ADI/Linear Tech), Integrated circuit (IC), Power Management ICs, hot-swapcontroller, operating voltage10.8V to 80V, external N-channel MOSFET drive, 8pin SOIC"
   },
   "R9A07G044L13GBG#BC0": {
     "mpn": "R9A07G044L13GBG#BC0",
     "brand": "Renesas",
-    "title": "R9A07G044L13GBG#BC0 | Renesas(Renesas) RZ/G2LC general-purpose microprocessor | YIXINOU",
-    "category": "处理器与控制器",
+    "title": "R9A07G044L13GBG#BC0 | Renesas RZ/G2LC general-purpose microprocessor | YIXINOU",
+    "category": "Processors and Controllers",
     "categoryHref": "/all-products",
-    "summary": "R9A07G044L13GBG#BC0  is  Renesas(Renesas) of RZ/G2LC general-purpose microprocessor，classified underintegrated circuits(IC) / processors and controllers / microprocessor (MPU). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "R9A07G044L13GBG#BC0 is Renesas of RZ/G2LC general-purpose microprocessor, classified underintegrated circuits(IC) / processors and controllers / microprocessor (MPU). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/R9A07G044L13GBG%23BC0.jpg",
-    "alt": "瑞萨(Renesas) R9A07G044L13GBG#BC0 product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Renesas R9A07G044L13GBG#BC0 product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "瑞萨(Renesas)"
+        "Renesas"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "处理器与控制器"
+        "Processors and Controllers"
       ],
       [
         "Product subcategory",
-        "微处理器 (MPU)"
+        "microprocessor (MPU)"
       ],
       [
         "Function",
-        "RZ/G2LC 通用微处理器"
+        "RZ/G2LC general-purposemicroprocessor"
       ],
       [
         "Provided specifications",
-        "Cortex-A55 (1.2GHz) CPU，Mali-G31 3D图形引擎，16位 DDR3L/DDR4 接口，456引脚 BGA"
+        "Cortex-A55 (1.2GHz) CPU, Mali-G31 3Dgraphicsengine, 16-bit DDR3L/DDR4 interface, 456pin BGA"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ]
     ],
-    "about": "Renesas(Renesas) R9A07G044L13GBG#BC0，the product category isintegrated circuits(IC)，the product class isprocessors and controllers，the product subclass ismicroprocessor (MPU). Available function description: RZ/G2LC general-purpose microprocessor. ",
+    "about": "Renesas R9A07G044L13GBG#BC0, the product category isintegrated circuits(IC), the product class isprocessors and controllers, the product subclass ismicroprocessor (MPU). Available function description: RZ/G2LC general-purpose microprocessor.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "RZ/G2LC 通用微处理器",
+      "RZ/G2LC general-purposemicroprocessor",
       "Cortex-A55 (1.2GHz) CPU",
-      "Mali-G31 3D图形引擎",
-      "16位 DDR3L/DDR4 接口",
-      "456引脚 BGA"
+      "Mali-G31 3Dgraphicsengine",
+      "16-bit DDR3L/DDR4 interface",
+      "456pin BGA"
     ],
     "applications": [
-      "适用于处理器与控制器相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "ForProcessors and Controllersrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request R9A07G044L13GBG#BC0 price and availability?",
-        "a": "请提供型号 R9A07G044L13GBG#BC0、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number R9A07G044L13GBG#BC0, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for R9A07G044L13GBG#BC0?",
-        "a": "当前已提供并保留：品牌/制造商 瑞萨(Renesas)、功能 RZ/G2LC 通用微处理器、规格 Cortex-A55 (1.2GHz) CPU，Mali-G31 3D图形引擎，16位 DDR3L/DDR4 接口，456引脚 BGA、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer Renesas, function RZ/G2LC general-purposemicroprocessor, specifications Cortex-A55 (1.2GHz) CPU, Mali-G31 3Dgraphicsengine, 16-bit DDR3L/DDR4 interface, 456pin BGA, operating temperature -40°C to +85°C, certification / standard RoHS."
       },
       {
         "q": "Can you provide a replacement for R9A07G044L13GBG#BC0?",
-        "a": "可按集成电路(IC) / 处理器与控制器 / 微处理器 (MPU)进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / Processors and Controllers / microprocessor (MPU), but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "R9A07G044L13GBG#BC0, 瑞萨(Renesas), 集成电路(IC), 处理器与控制器, 微处理器 (MPU), Cortex-A55 (1.2GHz) CPU, Mali-G31 3D图形引擎, 16位 DDR3L/DDR4 接口, 456引脚 BGA"
+    "keywords": "R9A07G044L13GBG#BC0, Renesas, Integrated circuit (IC), Processors and Controllers, microprocessor (MPU), Cortex-A55 (1.2GHz) CPU, Mali-G31 3Dgraphicsengine, 16-bit DDR3L/DDR4 interface, 456pin BGA"
   },
   "AD622ARZ-R7": {
     "mpn": "AD622ARZ-R7",
@@ -11005,25 +11005,25 @@
   "MX25L25645GXDI-10G": {
     "mpn": "MX25L25645GXDI-10G",
     "brand": "Macronix",
-    "title": "MX25L25645GXDI-10G | Macronix(Macronix) serial flash memory IC | YIXINOU",
-    "category": "存储芯片",
+    "title": "MX25L25645GXDI-10G | Macronix serial flash memory IC | YIXINOU",
+    "category": "memory IC",
     "categoryHref": "/all-products",
-    "summary": "MX25L25645GXDI-10G  is  Macronix(Macronix) of serial flash memory IC，classified underintegrated circuits(IC) / memory ICs / SPI NOR Flash. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "MX25L25645GXDI-10G is Macronix of serial flash memory IC, classified underintegrated circuits(IC) / memory ICs / SPI NOR Flash. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/MX25L25645GXDI-10G.jpg",
-    "alt": "旺宏(Macronix) MX25L25645GXDI-10G product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Macronix MX25L25645GXDI-10G product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "旺宏(Macronix)"
+        "Macronix"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "存储芯片"
+        "memory IC"
       ],
       [
         "Product subcategory",
@@ -11031,151 +11031,151 @@
       ],
       [
         "Function",
-        "串行闪存芯片"
+        "serial flashIC"
       ],
       [
         "Provided specifications",
-        "容量 256Mbit (32MB)，SPI / Quad I/O 接口，最高速率 104MHz，24引脚 CSPBGA"
+        "capacity 256Mbit (32MB), SPI / Quad I/O interface, maximumdata rate 104MHz, 24pin CSPBGA"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ]
     ],
-    "about": "Macronix(Macronix) MX25L25645GXDI-10G，the product category isintegrated circuits(IC)，the product class ismemory ICs，the product subclass isSPI NOR Flash. Available function description: serial flash memory IC. ",
+    "about": "Macronix MX25L25645GXDI-10G, the product category isintegrated circuits(IC), the product class ismemory ICs, the product subclass isSPI NOR Flash. Available function description: serial flash memory IC.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "串行闪存芯片",
-      "容量 256Mbit (32MB)",
-      "SPI / Quad I/O 接口",
-      "最高速率 104MHz",
-      "24引脚 CSPBGA"
+      "serial flashIC",
+      "capacity 256Mbit (32MB)",
+      "SPI / Quad I/O interface",
+      "maximumdata rate 104MHz",
+      "24pin CSPBGA"
     ],
     "applications": [
-      "适用于存储芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "Formemory ICrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request MX25L25645GXDI-10G price and availability?",
-        "a": "请提供型号 MX25L25645GXDI-10G、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number MX25L25645GXDI-10G, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for MX25L25645GXDI-10G?",
-        "a": "当前已提供并保留：品牌/制造商 旺宏(Macronix)、功能 串行闪存芯片、规格 容量 256Mbit (32MB)，SPI / Quad I/O 接口，最高速率 104MHz，24引脚 CSPBGA、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer Macronix, function serial flashIC, specifications capacity 256Mbit (32MB), SPI / Quad I/O interface, maximumdata rate 104MHz, 24pin CSPBGA, operating temperature -40°C to +85°C, certification / standard RoHS."
       },
       {
         "q": "Can you provide a replacement for MX25L25645GXDI-10G?",
-        "a": "可按集成电路(IC) / 存储芯片 / SPI NOR Flash进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / memory IC / SPI NOR Flash, but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "MX25L25645GXDI-10G, 旺宏(Macronix), 集成电路(IC), 存储芯片, SPI NOR Flash, 容量 256Mbit (32MB), SPI / Quad I/O 接口, 最高速率 104MHz, 24引脚 CSPBGA"
+    "keywords": "MX25L25645GXDI-10G, Macronix, Integrated circuit (IC), memory IC, SPI NOR Flash, capacity 256Mbit (32MB), SPI / Quad I/O interface, maximumdata rate 104MHz, 24pin CSPBGA"
   },
   "R7F701304EAFP-C#BA1": {
     "mpn": "R7F701304EAFP-C#BA1",
     "brand": "Renesas",
-    "title": "R7F701304EAFP-C#BA1 | Renesas(Renesas) RH850/F1K automotive-grademicrocontroller | YIXINOU",
-    "category": "处理器与控制器",
+    "title": "R7F701304EAFP-C#BA1 | Renesas RH850/F1K automotive-grademicrocontroller | YIXINOU",
+    "category": "Processors and Controllers",
     "categoryHref": "/all-products",
-    "summary": "R7F701304EAFP-C#BA1  is  Renesas(Renesas) of RH850/F1K automotive-grademicrocontroller，classified underintegrated circuits(IC) / processors and controllers / MCU (32-bit RH850). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "R7F701304EAFP-C#BA1 is Renesas of RH850/F1K automotive-grademicrocontroller, classified underintegrated circuits(IC) / processors and controllers / MCU (32-bit RH850). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/R7F701304EAFP-C%23BA1.jpg",
-    "alt": "瑞萨(Renesas) R7F701304EAFP-C#BA1 product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Renesas R7F701304EAFP-C#BA1 product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "瑞萨(Renesas)"
+        "Renesas"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "处理器与控制器"
+        "Processors and Controllers"
       ],
       [
         "Product subcategory",
-        "MCU（32位 RH850）"
+        "MCU (32-bit RH850)"
       ],
       [
         "Function",
-        "RH850/F1K 车规级微控制器"
+        "RH850/F1K automotive-grademicrocontroller"
       ],
       [
         "Provided specifications",
-        "2MB Flash，100引脚 LFQFP"
+        "2MB Flash, 100pin LFQFP"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +105°C"
+        "-40°C to +105°C"
       ],
       [
         "Certification / standard",
         "AEC-Q100, RoHS"
       ]
     ],
-    "about": "Renesas(Renesas) R7F701304EAFP-C#BA1，the product category isintegrated circuits(IC)，the product class isprocessors and controllers，the product subclass isMCU (32-bit RH850). Available function description: RH850/F1K automotive-grademicrocontroller. ",
+    "about": "Renesas R7F701304EAFP-C#BA1, the product category isintegrated circuits(IC), the product class isprocessors and controllers, the product subclass isMCU (32-bit RH850). Available function description: RH850/F1K automotive-grademicrocontroller.",
     "standards": [
       "AEC-Q100, RoHS"
     ],
     "features": [
-      "RH850/F1K 车规级微控制器",
+      "RH850/F1K automotive-grademicrocontroller",
       "2MB Flash",
-      "100引脚 LFQFP"
+      "100pin LFQFP"
     ],
     "applications": [
-      "适用于处理器与控制器相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "ForProcessors and Controllersrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request R7F701304EAFP-C#BA1 price and availability?",
-        "a": "请提供型号 R7F701304EAFP-C#BA1、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number R7F701304EAFP-C#BA1, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for R7F701304EAFP-C#BA1?",
-        "a": "当前已提供并保留：品牌/制造商 瑞萨(Renesas)、功能 RH850/F1K 车规级微控制器、规格 2MB Flash，100引脚 LFQFP、工作温度 -40°C 至 +105°C、认证/标准 AEC-Q100, RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer Renesas, function RH850/F1K automotive-grademicrocontroller, specifications 2MB Flash, 100pin LFQFP, operating temperature -40°C to +105°C, certification / standard AEC-Q100, RoHS."
       },
       {
         "q": "Can you provide a replacement for R7F701304EAFP-C#BA1?",
-        "a": "可按集成电路(IC) / 处理器与控制器 / MCU（32位 RH850）进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / Processors and Controllers / MCU (32-bit RH850), but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "R7F701304EAFP-C#BA1, 瑞萨(Renesas), 集成电路(IC), 处理器与控制器, MCU（32位 RH850）, 2MB Flash, 100引脚 LFQFP"
+    "keywords": "R7F701304EAFP-C#BA1, Renesas, Integrated circuit (IC), Processors and Controllers, MCU (32-bit RH850), 2MB Flash, 100pin LFQFP"
   },
   "TDA88240": {
     "mpn": "TDA88240",
     "brand": "Infineon",
-    "title": "TDA88240 | Infineon(Infineon) Power Stage / Gate Driver IC | YIXINOU",
-    "category": "电源管理芯片",
+    "title": "TDA88240 | Infineon Power Stage / Gate Driver IC | YIXINOU",
+    "category": "Power Management ICs",
     "categoryHref": "/all-products",
-    "summary": "TDA88240  is  Infineon(Infineon) of Power Stage / Gate Driver IC，classified underintegrated circuits(IC) / power management IC / gate driver / power-stage driver. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "TDA88240 is Infineon of Power Stage / Gate Driver IC, classified underintegrated circuits(IC) / power management IC / gate driver / power-stage driver. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/TDA88240.jpg",
-    "alt": "英飞凌(Infineon) TDA88240 product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Infineon TDA88240 product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "英飞凌(Infineon)"
+        "Infineon"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "电源管理芯片"
+        "Power Management ICs"
       ],
       [
         "Product subcategory",
-        "栅极驱动器 / 电源级驱动"
+        "gate driver / power-stage driver"
       ],
       [
         "Function",
@@ -11183,45 +11183,45 @@
       ],
       [
         "Provided specifications",
-        "集成DC-DC开关稳压与栅极驱动，30引脚 QFN"
+        "integrated DC-DC switching regulation and gate drive, 30pin QFN"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ]
     ],
-    "about": "Infineon(Infineon) TDA88240，the product category isintegrated circuits(IC)，the product class ispower management IC，the product subclass isgate driver / power-stage driver. Available function description: Power Stage / Gate Driver IC. ",
+    "about": "Infineon TDA88240, the product category isintegrated circuits(IC), the product class ispower management IC, the product subclass isgate driver / power-stage driver. Available function description: Power Stage / Gate Driver IC.",
     "standards": [
       "RoHS"
     ],
     "features": [
       "Power Stage / Gate Driver IC",
-      "集成DC-DC开关稳压与栅极驱动",
-      "30引脚 QFN"
+      "integrated DC-DC switching regulation and gate drive",
+      "30pin QFN"
     ],
     "applications": [
-      "适用于电源管理芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "ForPower Management ICsrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request TDA88240 price and availability?",
-        "a": "请提供型号 TDA88240、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number TDA88240, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for TDA88240?",
-        "a": "当前已提供并保留：品牌/制造商 英飞凌(Infineon)、功能 Power Stage / Gate Driver IC、规格 集成DC-DC开关稳压与栅极驱动，30引脚 QFN、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer Infineon, function Power Stage / Gate Driver IC, specifications integrated DC-DC switching regulation and gate drive, 30pin QFN, operating temperature -40°C to +85°C, certification / standard RoHS."
       },
       {
         "q": "Can you provide a replacement for TDA88240?",
-        "a": "可按集成电路(IC) / 电源管理芯片 / 栅极驱动器 / 电源级驱动进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / Power Management ICs / gate driver / power-stage driver, but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "TDA88240, 英飞凌(Infineon), 集成电路(IC), 电源管理芯片, 栅极驱动器 / 电源级驱动, 集成DC-DC开关稳压与栅极驱动, 30引脚 QFN"
+    "keywords": "TDA88240, Infineon, Integrated circuit (IC), Power Management ICs, gate driver / power-stage driver, integrated DC-DC switching regulation and gate drive, 30pin QFN"
   },
   "ACPL-C87BT-500E": {
     "mpn": "ACPL-C87BT-500E",
@@ -11304,99 +11304,99 @@
   "NX20P0407UKAZ": {
     "mpn": "NX20P0407UKAZ",
     "brand": "NXP Semiconductors",
-    "title": "NX20P0407UKAZ | NXP(NXP) highvoltageinputsideovervoltage/surge protection switch IC | YIXINOU",
-    "category": "电源管理芯片",
+    "title": "NX20P0407UKAZ | NXP highvoltageinputsideovervoltage/surge protection switch IC | YIXINOU",
+    "category": "Power Management ICs",
     "categoryHref": "/all-products",
-    "summary": "NX20P0407UKAZ  is  NXP(NXP) of highvoltageinputsideovervoltage/surge protection switch IC，classified underintegrated circuits(IC) / power management IC / overvoltageprotectionIC (OVP). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "NX20P0407UKAZ is NXP of highvoltageinputsideovervoltage/surge protection switch IC, classified underintegrated circuits(IC) / power management IC / overvoltageprotectionIC (OVP). This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/NX20P0407UKAZ.jpg",
-    "alt": "恩智浦(NXP) NX20P0407UKAZ product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "NXP NX20P0407UKAZ product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "恩智浦(NXP)"
+        "NXP"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "电源管理芯片"
+        "Power Management ICs"
       ],
       [
         "Product subcategory",
-        "过压保护芯片 (OVP)"
+        "overvoltage protectionIC (OVP)"
       ],
       [
         "Function",
-        "高电压输入侧过压/浪涌保护开关IC"
+        "high-voltage input-side overvoltage / surge protection switch IC"
       ],
       [
         "Provided specifications",
-        "耐压高达28V，内置低导通电阻开关，12引脚 WLCSP (1.67x1.27 mm)"
+        "withstands up to28V, integrated low-on-resistance switch, 12pin WLCSP (1.67x1.27 mm)"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +85°C"
+        "-40°C to +85°C"
       ],
       [
         "Certification / standard",
         "RoHS"
       ]
     ],
-    "about": "NXP(NXP) NX20P0407UKAZ，the product category isintegrated circuits(IC)，the product class ispower management IC，the product subclass isovervoltageprotectionIC (OVP). Available function description: highvoltageinputsideovervoltage/surge protection switch IC. ",
+    "about": "NXP NX20P0407UKAZ, the product category isintegrated circuits(IC), the product class ispower management IC, the product subclass isovervoltageprotectionIC (OVP). Available function description: highvoltageinputsideovervoltage/surge protection switch IC.",
     "standards": [
       "RoHS"
     ],
     "features": [
-      "高电压输入侧过压/浪涌保护开关IC",
-      "耐压高达28V",
-      "内置低导通电阻开关",
-      "12引脚 WLCSP (1.67x1.27 mm)"
+      "high-voltage input-side overvoltage / surge protection switch IC",
+      "withstands up to28V",
+      "integrated low-on-resistance switch",
+      "12pin WLCSP (1.67x1.27 mm)"
     ],
     "applications": [
-      "适用于电源管理芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "ForPower Management ICsrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request NX20P0407UKAZ price and availability?",
-        "a": "请提供型号 NX20P0407UKAZ、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number NX20P0407UKAZ, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for NX20P0407UKAZ?",
-        "a": "当前已提供并保留：品牌/制造商 恩智浦(NXP)、功能 高电压输入侧过压/浪涌保护开关IC、规格 耐压高达28V，内置低导通电阻开关，12引脚 WLCSP (1.67x1.27 mm)、工作温度 -40°C 至 +85°C、认证/标准 RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer NXP, function high-voltage input-side overvoltage / surge protection switch IC, specifications withstands up to28V, integrated low-on-resistance switch, 12pin WLCSP (1.67x1.27 mm), operating temperature -40°C to +85°C, certification / standard RoHS."
       },
       {
         "q": "Can you provide a replacement for NX20P0407UKAZ?",
-        "a": "可按集成电路(IC) / 电源管理芯片 / 过压保护芯片 (OVP)进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / Power Management ICs / overvoltage protectionIC (OVP), but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "NX20P0407UKAZ, 恩智浦(NXP), 集成电路(IC), 电源管理芯片, 过压保护芯片 (OVP), 耐压高达28V, 内置低导通电阻开关, 12引脚 WLCSP (1.67x1.27 mm)"
+    "keywords": "NX20P0407UKAZ, NXP, Integrated circuit (IC), Power Management ICs, overvoltage protectionIC (OVP), withstands up to28V, integrated low-on-resistance switch, 12pin WLCSP (1.67x1.27 mm)"
   },
   "NT5CC256M16ER-EKH": {
     "mpn": "NT5CC256M16ER-EKH",
     "brand": "Nanya",
     "title": "NT5CC256M16ER-EKH | Nanya(Nanya) 4Gb DDR3L memory die | YIXINOU",
-    "category": "存储芯片",
+    "category": "memory IC",
     "categoryHref": "/all-products",
-    "summary": "NT5CC256M16ER-EKH  is  Nanya(Nanya) of 4Gb DDR3L memory die，classified underintegrated circuits(IC) / memory ICs / DDR3L SDRAM. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation. ",
+    "summary": "NT5CC256M16ER-EKH is Nanya(Nanya) of 4Gb DDR3L memory die, classified underintegrated circuits(IC) / memory ICs / DDR3L SDRAM. This page lists only the model, category, function, specifications, operating temperature, and certification information currently provided; For inventory, pricing, MOQ, and lead time, contact YIXINOU for a quotation.",
     "img": "/assets/images/NT5CC256M16ER-EKH.jpg",
-    "alt": "南亚科技(Nanya) NT5CC256M16ER-EKH product image",
-    "imageNote": "图片为当前产品素材中的处理后图片；如为Logo占位图或未验证封装图，采购前请索取实际批次照片。",
+    "alt": "Nanya NT5CC256M16ER-EKH product image",
+    "imageNote": "Processed image from the current product materials; if this is a logo placeholder or an unverified package image, request a photograph of the actual lot before purchase.",
     "specs": [
       [
         "Brand / Manufacturer",
-        "南亚科技(Nanya)"
+        "Nanya"
       ],
       [
         "Product family",
-        "集成电路(IC)"
+        "Integrated circuit (IC)"
       ],
       [
         "Product category",
-        "存储芯片"
+        "memory IC"
       ],
       [
         "Product subcategory",
@@ -11404,51 +11404,51 @@
       ],
       [
         "Function",
-        "4Gb DDR3L 内存颗粒"
+        "4Gb DDR3L memory die"
       ],
       [
         "Provided specifications",
-        "容量 4Gb (256M x 16bit)，速率 1866MHz (DDR3L-1866)，工作电压 1.35V，96引脚 TFBGA"
+        "capacity 4Gb (256M x 16-bit), data rate 1866MHz (DDR3L-1866), operating voltage 1.35V, 96pin TFBGA"
       ],
       [
         "Operating temperature",
-        "-40°C 至 +105°C"
+        "-40°C to +105°C"
       ],
       [
         "Certification / standard",
         "JEDEC, RoHS"
       ]
     ],
-    "about": "Nanya(Nanya) NT5CC256M16ER-EKH，the product category isintegrated circuits(IC)，the product class ismemory ICs，the product subclass isDDR3L SDRAM. Available function description: 4Gb DDR3L memory die. ",
+    "about": "Nanya(Nanya) NT5CC256M16ER-EKH, the product category isintegrated circuits(IC), the product class ismemory ICs, the product subclass isDDR3L SDRAM. Available function description: 4Gb DDR3L memory die.",
     "standards": [
       "JEDEC, RoHS"
     ],
     "features": [
-      "4Gb DDR3L 内存颗粒",
-      "容量 4Gb (256M x 16bit)",
-      "速率 1866MHz (DDR3L-1866)",
-      "工作电压 1.35V",
-      "96引脚 TFBGA"
+      "4Gb DDR3L memory die",
+      "capacity 4Gb (256M x 16-bit)",
+      "data rate 1866MHz (DDR3L-1866)",
+      "operating voltage 1.35V",
+      "96pin TFBGA"
     ],
     "applications": [
-      "适用于存储芯片相关采购、BOM核对和选型评估。",
-      "具体应用场景未在当前素材中提供，请以制造商资料和采购方设计要求核实。"
+      "Formemory ICrelated procurement, BOM review, and component selection.",
+      "Specific applications are not provided in the current materials; verify them against the manufacturer documentation and the buyer design requirements."
     ],
     "faq": [
       {
         "q": "How can I request NT5CC256M16ER-EKH price and availability?",
-        "a": "请提供型号 NT5CC256M16ER-EKH、需求数量、目标交期和目的地，YIXINOU 将核实库存、价格、MOQ与交期。"
+        "a": "Please provide part number NT5CC256M16ER-EKH, required quantity, target delivery date and destination, YIXINOU willverifyinventory, pricing, MOQandlead time."
       },
       {
         "q": "What information is confirmed for NT5CC256M16ER-EKH?",
-        "a": "当前已提供并保留：品牌/制造商 南亚科技(Nanya)、功能 4Gb DDR3L 内存颗粒、规格 容量 4Gb (256M x 16bit)，速率 1866MHz (DDR3L-1866)，工作电压 1.35V，96引脚 TFBGA、工作温度 -40°C 至 +105°C、认证/标准 JEDEC, RoHS。"
+        "a": "The supplied information retained is: brand/manufacturer Nanya, function 4Gb DDR3L memory die, specifications capacity 4Gb (256M x 16-bit), data rate 1866MHz (DDR3L-1866), operating voltage 1.35V, 96pin TFBGA, operating temperature -40°C to +105°C, certification / standard JEDEC, RoHS."
       },
       {
         "q": "Can you provide a replacement for NT5CC256M16ER-EKH?",
-        "a": "可按集成电路(IC) / 存储芯片 / DDR3L SDRAM进行替代选型，但必须由采购方依据数据手册、封装/引脚和系统兼容性确认；当前素材未指定替代型号。"
+        "a": "Replacement selection may be based onIntegrated circuit (IC) / memory IC / DDR3L SDRAM, but the buyer must confirm it against the datasheet, package/pin compatibility, and system compatibility;No replacement part number is specified in the current materials."
       }
     ],
-    "keywords": "NT5CC256M16ER-EKH, 南亚科技(Nanya), 集成电路(IC), 存储芯片, DDR3L SDRAM, 容量 4Gb (256M x 16bit), 速率 1866MHz (DDR3L-1866), 工作电压 1.35V, 96引脚 TFBGA"
+    "keywords": "NT5CC256M16ER-EKH, Nanya, Integrated circuit (IC), memory IC, DDR3L SDRAM, capacity 4Gb (256M x 16-bit), data rate 1866MHz (DDR3L-1866), operating voltage 1.35V, 96pin TFBGA"
   },
   "AM29F800BB-55EF": {
     "mpn": "AM29F800BB-55EF",
