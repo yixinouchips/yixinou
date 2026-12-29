@@ -1175,9 +1175,9 @@
       "keywords": "TMS320F2812PGFQ, Texas Instruments 150 MHz C2000 32-bit DSP with 256 KB Flash and EMIF in LQFP-176, Integrated Circuits (ICS) / Integrated Circuits (ICs) / Embedded Processors and Controllers / Microcontrollers, Texas Instruments datasheet TMS320F281x Digital Signal Processors (tms320f2812-q1), RoHS compliant and REACH compliant, lead-free green package, AEC-Q100 automotive qualification for the Q suffix version, CAN interface compliant with ISO 11898, ESD-sensitive device — handle under ESD-protected conditions, electronic components supplier"
     },
     "/product/TMS320F28335PGFA": {
-      "title": "TMS320F28335PGFA | Texas Instruments (TI) DSC/MCU（32位 C2000） | YIXINOU",
-      "description": "TMS320F28335PGFA from Texas Instruments (TI): C2000™ 32 位浮点数字信号控制器. Provided specifications: 32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装；工作温度 -40°C~+85°C Package: LQFP-176 (PGF). Request verified stock, price, MOQ and lead time.",
-      "keywords": "TMS320F28335PGFA, Texas Instruments (TI), Processor and controller, DSC/MCU（32位 C2000）, C2000™ 32 位浮点数字信号控制器, 32 位 C28x+FPU 内核，150MHz，512KB Flash，68KB RAM，16 通道 12 位 ADC，内核 1.9V / IO 3.3V；LQFP-176 (PGF) 封装, LQFP-176 (PGF), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 1149.1 (JTAG)、RoHS"
+      "title": "TMS320F28335PGFA | Texas Instruments (TI) DSC / MCU (32-bit C2000) | YIXINOU",
+      "description": "TMS320F28335PGFA from Texas Instruments (TI): C2000™ 32-bit floating-point digital signal controller. Provided specifications: 32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16 channel 12-bit ADC, core 1.9V / IO 3.3V; LQFP-176 (PGF) package; operating temperature -40°C~+85°C Package: LQFP-176 (PGF). Request verified stock, price, MOQ and lead time.",
+      "keywords": "TMS320F28335PGFA, Texas Instruments (TI), Processor and controller, DSC / MCU (32-bit C2000), C2000™ 32-bit floating-point digital signal controller, 32-bit C28x+FPU core, 150MHz, 512KB Flash, 68KB RAM, 16 channel 12-bit ADC, core 1.9V / IO 3.3V; LQFP-176 (PGF) package, LQFP-176 (PGF), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 1149.1 (JTAG), RoHS"
     },
     "/product/TMS320F28335ZJZA": {
       "title": "TMS320F28335ZJZA - 32-bit C2000 digital signal | YIXINOU",
@@ -1327,52 +1327,52 @@
     "/product/STM32G474VET6": {
       "title": "STM32G474VET6 | STMicroelectronics Microcontroller",
       "description": "STM32G474VET6 from STMicroelectronics: 170MHz STM32G4 MCU with 512KB Flash, 128KB RAM and LQFP-100 package. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "STM32G474VET6, STM32G474VET6 datasheet pdf, STM32G474VET6 规格书 意法半导体, STM32G474VET6 LQFP-100 pinout, STM32G474VET6 170MHz Cortex-M4, STM32G474VET6 price, STM32G474VET6 in stock, STM32G474VET6 alternative"
+      "keywords": "STM32G474VET6, STM32G474VET6 datasheet pdf, STM32G474VET6 datasheet STMicroelectronics, STM32G474VET6 LQFP-100 pinout, STM32G474VET6 170MHz Cortex-M4, STM32G474VET6 price, STM32G474VET6 in stock, STM32G474VET6 alternative"
     },
     "/product/STM32G071RBT6": {
       "title": "STM32G071RBT6 | STMicroelectronics Microcontroller",
       "description": "STM32G071RBT6 from STMicroelectronics: 64MHz STM32G0 MCU with 128KB Flash, 36KB RAM and LQFP-64 package. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "STM32G071RBT6, STM32G071RBT6 datasheet, STM32G071RBT6 数据手册 ST, STM32G071RBT6 LQFP-64 引脚图, STM32G071RBT6 Cortex-M0+ specs, STM32G071RBT6 报价, STM32G071RBT6 现货库存, STM32G071RBT6 replacement"
+      "keywords": "STM32G071RBT6, STM32G071RBT6 datasheet, STM32G071RBT6 datasheet ST, STM32G071RBT6 LQFP-64 pinout diagram, STM32G071RBT6 Cortex-M0+ specs, STM32G071RBT6 Quotation, STM32G071RBT6 physical stock, STM32G071RBT6 replacement"
     },
     "/product/TCPP02-M18": {
       "title": "TCPP02-M18 | STMicroelectronics USB Type-C port protection IC",
       "description": "TCPP02-M18 from STMicroelectronics: USB Type-C protection IC with VBUS/CC high-voltage short-circuit protection, ESD protection and overvoltage protection. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "TCPP02-M18, TCPP02-M18 datasheet ST, TCPP02-M18 规格书 pdf, TCPP02-M18 QFN-12 pinout, TCPP02-M18 Type-C 保护IC 特性, TCPP02-M18 price, TCPP02-M18 现货, TCPP02-M18 alternative"
+      "keywords": "TCPP02-M18, TCPP02-M18 datasheet ST, TCPP02-M18 datasheet pdf, TCPP02-M18 QFN-12 pinout, TCPP02-M18 Type-C protection IC features, TCPP02-M18 price, TCPP02-M18 in stock, TCPP02-M18 alternative"
     },
     "/product/LM51772RHAR": {
       "title": "LM51772RHAR | Texas Instruments Synchronous buck-boost DC-DC controller",
       "description": "LM51772RHAR from Texas Instruments: Synchronous buck-boost controller with 0V-55V input, 1V-55V output, I2C programming and VQFN-28 package. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "LM51772RHAR, LM51772RHAR datasheet TI, LM51772RHAR 数据手册 德州仪器, LM51772RHAR VQFN-28 引脚定义, LM51772 0V-55V I2C buck-boost, LM51772RHAR price, LM51772RHAR 现货库存, LM51772RHAR alternative"
+      "keywords": "LM51772RHAR, LM51772RHAR datasheet TI, LM51772RHAR datasheet Texas Instruments (TI), LM51772RHAR VQFN-28 pin definition, LM51772 0V-55V I2C buck-boost, LM51772RHAR price, LM51772RHAR physical stock, LM51772RHAR alternative"
     },
     "/product/BQ25756RRVR": {
       "title": "BQ25756RRVR | Texas Instruments Bidirectional synchronous buck-boost battery charger controller",
       "description": "BQ25756RRVR from Texas Instruments: Bidirectional synchronous buck-boost battery charger controller for up to 70V and 1-14 series lithium-ion batteries, with MPPT and I2C. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "BQ25756RRVR, BQ25756RRVR datasheet TI, BQ25756 70V 1-14S 充电芯片规格书, BQ25756RRVR WQFN-36 pinout, BQ25756 MPPT USB-PD EPR, BQ25756RRVR price, BQ25756RRVR 现货供应商, BQ25756 alternative"
+      "keywords": "BQ25756RRVR, BQ25756RRVR datasheet TI, BQ25756 70V 1-14S charger IC datasheet, BQ25756RRVR WQFN-36 pinout, BQ25756 MPPT USB-PD EPR, BQ25756RRVR price, BQ25756RRVR in-stock supplier, BQ25756 alternative"
     },
     "/product/LM74800QDRRRQ1": {
       "title": "LM74800QDRRRQ1 | Texas Instruments Automotive-grade ideal diode controller",
       "description": "LM74800QDRRRQ1 from Texas Instruments: Automotive-grade ideal diode controller with 3V-65V operating voltage, -65V withstand rating and integrated drive with overvoltage shutdown/clamp. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "LM74800QDRRRQ1, LM74800QDRRRQ1 datasheet TI, LM74800-Q1 数据手册 德州仪器, LM74800QDRRRQ1 AEC-Q100 ISO 7637-2, LM74800QDRRRQ1 65V 理想二极管, LM74800QDRRRQ1 price, LM74800QDRRRQ1 车规现货, LM74800QDRRRQ1 alternative"
+      "keywords": "LM74800QDRRRQ1, LM74800QDRRRQ1 datasheet TI, LM74800-Q1 datasheet Texas Instruments (TI), LM74800QDRRRQ1 AEC-Q100 ISO 7637-2, LM74800QDRRRQ1 65V ideal diode, LM74800QDRRRQ1 price, LM74800QDRRRQ1 automotive-grade in-stock, LM74800QDRRRQ1 alternative"
     },
     "/product/TPS259470LRPWR": {
       "title": "TPS259470LRPWR | Texas Instruments Smart eFuse and overcurrent protection IC",
       "description": "TPS259470LRPWR from Texas Instruments: Smart eFuse with 2.7V-23V operating voltage, integrated back-to-back FET, 28.3mΩ resistance and adjustable 0.5A-6A current limit. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "TPS259470LRPWR, TPS259470LRPWR datasheet TI, TPS259470L 数据手册 德州仪器, TPS259470LRPWR UL 2367 IEC 62368-1, TPS259470L VQFN-10 电子保险丝, TPS259470LRPWR price, TPS259470LRPWR 现货, TPS259470LRPWR alternative"
+      "keywords": "TPS259470LRPWR, TPS259470LRPWR datasheet TI, TPS259470L datasheet Texas Instruments (TI), TPS259470LRPWR UL 2367 IEC 62368-1, TPS259470L VQFN-10 eFuse, TPS259470LRPWR price, TPS259470LRPWR in stock, TPS259470LRPWR alternative"
     },
     "/product/BQ28Z610DRZR-R1": {
       "title": "BQ28Z610DRZR-R1 | Texas Instruments 1-2 series lithium battery fuel gauge and protection IC",
       "description": "BQ28Z610DRZR-R1 from Texas Instruments: Battery fuel gauge and protection IC for 1-2 series lithium-ion/lithium-polymer batteries with Impedance Track™ algorithm, I2C/HDQ and VSON-12. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "BQ28Z610DRZR-R1, BQ28Z610DRZR-R1 datasheet, BQ28Z610-R1 规格书 德州仪器, BQ28Z610 Impedance Track 算法, BQ28Z610DRZR-R1 VSON-12 pinout, BQ28Z610DRZR-R1 price, BQ28Z610DRZR-R1 现货, BQ28Z610 alternative"
+      "keywords": "BQ28Z610DRZR-R1, BQ28Z610DRZR-R1 datasheet, BQ28Z610-R1 datasheet Texas Instruments (TI), BQ28Z610 Impedance Track algorithm, BQ28Z610DRZR-R1 VSON-12 pinout, BQ28Z610DRZR-R1 price, BQ28Z610DRZR-R1 in stock, BQ28Z610 alternative"
     },
     "/product/INA226AIDGSR": {
       "title": "INA226AIDGSR | Texas Instruments High-side/low-side current and voltage monitor",
       "description": "INA226AIDGSR from Texas Instruments: High-side/low-side current and voltage monitor with 0V-36V bus voltage, 16-bit ADC, I2C interface and up to 10uV offset voltage. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "INA226AIDGSR, INA226AIDGSR datasheet TI, INA226 规格书 德州仪器, INA226AIDGSR VSSOP-10 pinout, INA226 0V-36V 16-bit I2C monitor, INA226AIDGSR price, INA226AIDGSR 现货库存, INA226AIDGSR alternative"
+      "keywords": "INA226AIDGSR, INA226AIDGSR datasheet TI, INA226 datasheet Texas Instruments (TI), INA226AIDGSR VSSOP-10 pinout, INA226 0V-36V 16-bit I2C monitor, INA226AIDGSR price, INA226AIDGSR physical stock, INA226AIDGSR alternative"
     },
     "/product/TPS63070RNMR": {
       "title": "TPS63070RNMR | Texas Instruments Synchronous buck-boost DC-DC converter",
       "description": "TPS63070RNMR from Texas Instruments: Synchronous buck-boost DC-DC converter with 2.0V-16V input, 2.5V-9V output, up to 2A switch current and 2.4MHz frequency. Request stock, pricing, MOQ, lead time, lot photos and traceability documents.",
-      "keywords": "TPS63070RNMR, TPS63070RNMR datasheet TI, TPS63070 数据手册 德州仪器, TPS63070RNMR VQFN-15 pinout, TPS63070 2A buck-boost 2.4MHz, TPS63070RNMR price, TPS63070RNMR 现货库存, TPS63070RNMR alternative"
+      "keywords": "TPS63070RNMR, TPS63070RNMR datasheet TI, TPS63070 datasheet Texas Instruments (TI), TPS63070RNMR VQFN-15 pinout, TPS63070 2A buck-boost 2.4MHz, TPS63070RNMR price, TPS63070RNMR physical stock, TPS63070RNMR alternative"
     },
     "/product/R9A08G045S15GBG%23BC0": {
       "title": "R9A08G045S15GBG#BC0 | Renesas RZ/G3S MPU | YIXINOU",
@@ -1380,29 +1380,29 @@
       "keywords": "R9A08G045S15GBG#BC0, Renesas RZ/G3S, RZ/G3S microprocessor, Cortex-A55 1.1GHz, Cortex-M33 250MHz, 361-LFBGA, DDR4-1600, LPDDR4-1600, datasheet, package, price, stock, RFQ"
     },
     "/product/STM32G0B1VCI6TR": {
-      "title": "STM32G0B1VCI6TR 意法半导体(STMicroelectronics) 处理器与控制器 | YIXINOU",
-      "description": "STM32G0B1VCI6TR 是 意法半导体(STMicroelectronics) 的 STM32G0 32位微控制器，归属于集成电路(IC) / 处理器与控制器 / MCU（32位 ARM Cortex-M0+）。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "STM32G0B1VCI6TR, 意法半导体(STMicroelectronics), 集成电路(IC), 处理器与控制器, MCU（32位 ARM Cortex-M0+）, 256KB Flash, 144KB RAM, 主频 64MHz, 100引脚 UFBGA (7x7 mm)"
+      "title": "STM32G0B1VCI6TR STMicroelectronics processors and controllers | YIXINOU",
+      "description": "STM32G0B1VCI6TR is STMicroelectronics of STM32G0 32-bit microcontroller, belongs to integrated circuits (IC) / processors and controllers / MCU (32-bit ARM Cortex-M0+). This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "STM32G0B1VCI6TR, STMicroelectronics, integrated circuits (IC), processors and controllers, MCU (32-bit ARM Cortex-M0+), 256KB Flash, 144KB RAM, clock frequency 64MHz, 100 pin UFBGA (7x7 mm)"
     },
     "/product/RAA2214904GNP%23HBB": {
-      "title": "RAA2214904GNP#HBB 瑞萨(Renesas) 电源管理芯片 | YIXINOU",
-      "description": "RAA2214904GNP#HBB 是 瑞萨(Renesas) 的 高效率同步整流降压稳压器IC，归属于集成电路(IC) / 电源管理芯片 / DC-DC降压转换器。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "RAA2214904GNP#HBB, 瑞萨(Renesas), 集成电路(IC), 电源管理芯片, DC-DC降压转换器, 输入电压4.5V至18V, 输出电流达4A, 开关频率500kHz, QFN封装"
+      "title": "RAA2214904GNP#HBB Renesas power management ICs | YIXINOU",
+      "description": "RAA2214904GNP#HBB is Renesas of high-efficiency synchronous rectifier step-down regulator IC, belongs to integrated circuits (IC) / power management ICs / DC-DC step-down converter. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "RAA2214904GNP#HBB, Renesas, integrated circuits (IC), power management ICs, DC-DC step-down converter, input voltage 4.5V to 18V, output current up to 4A, switching frequency 500kHz, QFN package"
     },
     "/product/FS32K148UAT0VLQR": {
-      "title": "FS32K148UAT0VLQR 恩智浦(NXP) 处理器与控制器 | YIXINOU",
-      "description": "FS32K148UAT0VLQR 是 恩智浦(NXP) 的 S32K1 车规级微控制器，归属于集成电路(IC) / 处理器与控制器 / MCU（32位 ARM Cortex-M4F）。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "FS32K148UAT0VLQR, 恩智浦(NXP), 集成电路(IC), 处理器与控制器, MCU（32位 ARM Cortex-M4F）, 2MB Flash, 主频 112MHz, 144引脚 LQFP (20x20 mm)"
+      "title": "FS32K148UAT0VLQR NXP processors and controllers | YIXINOU",
+      "description": "FS32K148UAT0VLQR is NXP of S32K1 automotive-grade microcontroller, belongs to integrated circuits (IC) / processors and controllers / MCU (32-bit ARM Cortex-M4F). This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "FS32K148UAT0VLQR, NXP, integrated circuits (IC), processors and controllers, MCU (32-bit ARM Cortex-M4F), 2MB Flash, clock frequency 112MHz, 144 pin LQFP (20x20 mm)"
     },
     "/product/LT4256-2IS8%23TRPBF": {
-      "title": "LT4256-2IS8#TRPBF 亚德诺(ADI/Linear Tech) 电源管理芯片 | YIXINOU",
-      "description": "LT4256-2IS8#TRPBF 是 亚德诺(ADI/Linear Tech) 的 高电压热插拔控制器IC，归属于集成电路(IC) / 电源管理芯片 / 热插拔控制器。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "LT4256-2IS8#TRPBF, 亚德诺(ADI/Linear Tech), 集成电路(IC), 电源管理芯片, 热插拔控制器, 工作电压10.8V至80V, 外部N-Channel MOSFET驱动, 8引脚 SOIC"
+      "title": "LT4256-2IS8#TRPBF Analog Devices (ADI) (ADI / Linear Tech) power management ICs | YIXINOU",
+      "description": "LT4256-2IS8#TRPBF is Analog Devices (ADI) (ADI / Linear Tech) of high-voltage hot-swap controller IC, belongs to integrated circuits (IC) / power management ICs / hot-swap controller. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "LT4256-2IS8#TRPBF, Analog Devices (ADI) (ADI / Linear Tech), integrated circuits (IC), power management ICs, hot-swap controller, operating voltage 10.8V to 80V, external N-channel MOSFET driver, 8 pin SOIC"
     },
     "/product/R9A07G044L13GBG%23BC0": {
-      "title": "R9A07G044L13GBG#BC0 瑞萨(Renesas) 处理器与控制器 | YIXINOU",
-      "description": "R9A07G044L13GBG#BC0 是 瑞萨(Renesas) 的 RZ/G2LC 通用微处理器，归属于集成电路(IC) / 处理器与控制器 / 微处理器 (MPU)。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "R9A07G044L13GBG#BC0, 瑞萨(Renesas), 集成电路(IC), 处理器与控制器, 微处理器 (MPU), Cortex-A55 (1.2GHz) CPU, Mali-G31 3D图形引擎, 16位 DDR3L/DDR4 接口, 456引脚 BGA"
+      "title": "R9A07G044L13GBG#BC0 Renesas processors and controllers | YIXINOU",
+      "description": "R9A07G044L13GBG#BC0 is Renesas of RZ / G2LC general-purpose microprocessor, belongs to integrated circuits (IC) / processors and controllers / microprocessor (MPU). This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "R9A07G044L13GBG#BC0, Renesas, integrated circuits (IC), processors and controllers, microprocessor (MPU), Cortex-A55 (1.2GHz) CPU, Mali-G31 3D graphics engine, 16-bit DDR3L / DDR4 interface, 456 pin BGA"
     },
     "/product/AD622ARZ-R7": {
       "title": "AD622ARZ-R7 | Analog Devices (ADI) Instrumentation Amplifier | YIXINOU",
@@ -1410,49 +1410,49 @@
       "keywords": "AD622ARZ-R7, Analog Devices (ADI), instrumentation amplifier, analog IC, 800 kHz bandwidth at G = 10, 1.2 V/µs slew rate, ±2.6 V to ±15 V dual-supply operation, 8-lead SOIC"
     },
     "/product/MX25L25645GXDI-10G": {
-      "title": "MX25L25645GXDI-10G 旺宏(Macronix) 存储芯片 | YIXINOU",
-      "description": "MX25L25645GXDI-10G 是 旺宏(Macronix) 的 串行闪存芯片，归属于集成电路(IC) / 存储芯片 / SPI NOR Flash。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "MX25L25645GXDI-10G, 旺宏(Macronix), 集成电路(IC), 存储芯片, SPI NOR Flash, 容量 256Mbit (32MB), SPI / Quad I/O 接口, 最高速率 104MHz, 24引脚 CSPBGA"
+      "title": "MX25L25645GXDI-10G Macronix memory ICs | YIXINOU",
+      "description": "MX25L25645GXDI-10G is Macronix of serial flash memory IC, belongs to integrated circuits (IC) / memory ICs / SPI NOR Flash. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "MX25L25645GXDI-10G, Macronix, integrated circuits (IC), memory ICs, SPI NOR Flash, capacity 256Mbit (32MB), SPI / Quad I / O interface, maximum data rate 104MHz, 24 pin CSPBGA"
     },
     "/product/R7F701304EAFP-C%23BA1": {
-      "title": "R7F701304EAFP-C#BA1 瑞萨(Renesas) 处理器与控制器 | YIXINOU",
-      "description": "R7F701304EAFP-C#BA1 是 瑞萨(Renesas) 的 RH850/F1K 车规级微控制器，归属于集成电路(IC) / 处理器与控制器 / MCU（32位 RH850）。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "R7F701304EAFP-C#BA1, 瑞萨(Renesas), 集成电路(IC), 处理器与控制器, MCU（32位 RH850）, 2MB Flash, 100引脚 LFQFP"
+      "title": "R7F701304EAFP-C#BA1 Renesas processors and controllers | YIXINOU",
+      "description": "R7F701304EAFP-C#BA1 is Renesas of RH850 / F1K automotive-grade microcontroller, belongs to integrated circuits (IC) / processors and controllers / MCU (32-bit RH850). This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "R7F701304EAFP-C#BA1, Renesas, integrated circuits (IC), processors and controllers, MCU (32-bit RH850), 2MB Flash, 100 pin LFQFP"
     },
     "/product/TDA88240": {
-      "title": "TDA88240 英飞凌(Infineon) 电源管理芯片 | YIXINOU",
-      "description": "TDA88240 是 英飞凌(Infineon) 的 Power Stage / Gate Driver IC，归属于集成电路(IC) / 电源管理芯片 / 栅极驱动器 / 电源级驱动。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "TDA88240, 英飞凌(Infineon), 集成电路(IC), 电源管理芯片, 栅极驱动器 / 电源级驱动, 集成DC-DC开关稳压与栅极驱动, 30引脚 QFN"
+      "title": "TDA88240 Infineon power management ICs | YIXINOU",
+      "description": "TDA88240 is Infineon of Power Stage / Gate Driver IC, belongs to integrated circuits (IC) / power management ICs / gate driver / power-stage driver. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "TDA88240, Infineon, integrated circuits (IC), power management ICs, gate driver / power-stage driver, integrated DC-DC switching regulation and gate drive, 30 pin QFN"
     },
     "/product/ACPL-C87BT-500E": {
-      "title": "ACPL-C87BT-500E 博通(Broadcom) 隔离器 | YIXINOU",
-      "description": "ACPL-C87BT-500E 是 博通(Broadcom) 的 车规级高精度直流电压隔离传感器，归属于集成电路(IC) / 隔离器 / 高精度隔离放大器 / 电压传感器。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "ACPL-C87BT-500E, 博通(Broadcom), 集成电路(IC), 隔离器, 高精度隔离放大器 / 电压传感器, 带宽 100kHz, 非线性度 0.05%, 高共模抑制比 (CMRR), 8引脚 Stretched SOIC"
+      "title": "ACPL-C87BT-500E Broadcom isolator | YIXINOU",
+      "description": "ACPL-C87BT-500E is Broadcom of automotive-grade high-accuracy DC voltage isolated sensor, belongs to integrated circuits (IC) / isolator / high-accuracy isolated amplifier / voltage sensor. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "ACPL-C87BT-500E, Broadcom, integrated circuits (IC), isolator, high-accuracy isolated amplifier / voltage sensor, bandwidth 100kHz, nonlinearity 0.05%, high common-mode rejection ratio (CMRR), 8 pin Stretched SOIC"
     },
     "/product/NX20P0407UKAZ": {
-      "title": "NX20P0407UKAZ 恩智浦(NXP) 电源管理芯片 | YIXINOU",
-      "description": "NX20P0407UKAZ 是 恩智浦(NXP) 的 高电压输入侧过压/浪涌保护开关IC，归属于集成电路(IC) / 电源管理芯片 / 过压保护芯片 (OVP)。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "NX20P0407UKAZ, 恩智浦(NXP), 集成电路(IC), 电源管理芯片, 过压保护芯片 (OVP), 耐压高达28V, 内置低导通电阻开关, 12引脚 WLCSP (1.67x1.27 mm)"
+      "title": "NX20P0407UKAZ NXP power management ICs | YIXINOU",
+      "description": "NX20P0407UKAZ is NXP of high-voltage input-side overvoltage / surge protection switch IC, belongs to integrated circuits (IC) / power management ICs / overvoltage protection ICs (OVP). This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "NX20P0407UKAZ, NXP, integrated circuits (IC), power management ICs, overvoltage protection ICs (OVP), withstand voltage up to 28V, integrated low-on-resistance switch, 12 pin WLCSP (1.67x1.27 mm)"
     },
     "/product/NT5CC256M16ER-EKH": {
-      "title": "NT5CC256M16ER-EKH 南亚科技(Nanya) 存储芯片 | YIXINOU",
-      "description": "NT5CC256M16ER-EKH 是 南亚科技(Nanya) 的 4Gb DDR3L 内存颗粒，归属于集成电路(IC) / 存储芯片 / DDR3L SDRAM。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "NT5CC256M16ER-EKH, 南亚科技(Nanya), 集成电路(IC), 存储芯片, DDR3L SDRAM, 容量 4Gb (256M x 16bit), 速率 1866MHz (DDR3L-1866), 工作电压 1.35V, 96引脚 TFBGA"
+      "title": "NT5CC256M16ER-EKH Nanya Technology (Nanya) memory ICs | YIXINOU",
+      "description": "NT5CC256M16ER-EKH is Nanya Technology (Nanya) of 4Gb DDR3L memory die, belongs to integrated circuits (IC) / memory ICs / DDR3L SDRAM. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "NT5CC256M16ER-EKH, Nanya Technology (Nanya), integrated circuits (IC), memory ICs, DDR3L SDRAM, capacity 4Gb (256M x 16bit), data rate 1866MHz (DDR3L-1866), operating voltage 1.35V, 96 pin TFBGA"
     },
     "/product/AM29F800BB-55EF": {
-      "title": "AM29F800BB-55EF 飞索半导体(Spansion/AMD) 存储芯片 | YIXINOU",
-      "description": "AM29F800BB-55EF 是 飞索半导体(Spansion/AMD) 的 5V Boot Sector 闪存芯片，归属于集成电路(IC) / 存储芯片 / 并行 NOR Flash。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "AM29F800BB-55EF, 飞索半导体(Spansion/AMD), 集成电路(IC), 存储芯片, 并行 NOR Flash, 容量 8Mbit (1M x 8-bit / 512K x 16-bit), 访问时间 55ns, 5V供电, 48引脚 TSOP"
+      "title": "AM29F800BB-55EF Spansion (Spansion / AMD) memory ICs | YIXINOU",
+      "description": "AM29F800BB-55EF is Spansion (Spansion / AMD) of 5V Boot Sector flash memory ICs, belongs to integrated circuits (IC) / memory ICs / parallel NOR Flash. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "AM29F800BB-55EF, Spansion (Spansion / AMD), integrated circuits (IC), memory ICs, parallel NOR Flash, capacity 8Mbit (1M x 8-bit / 512K x 16-bit), access time 55ns, 5V supply, 48 pin TSOP"
     },
     "/product/AM29F800BB-70EF": {
-      "title": "AM29F800BB-70EF 飞索半导体(Spansion/AMD) 存储芯片 | YIXINOU",
-      "description": "AM29F800BB-70EF 是 飞索半导体(Spansion/AMD) 的 5V Boot Sector 闪存芯片，归属于集成电路(IC) / 存储芯片 / 并行 NOR Flash。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "AM29F800BB-70EF, 飞索半导体(Spansion/AMD), 集成电路(IC), 存储芯片, 并行 NOR Flash, 容量 8Mbit (1M x 8-bit / 512K x 16-bit), 访问时间 70ns, 5V供电, 48引脚 TSOP"
+      "title": "AM29F800BB-70EF Spansion (Spansion / AMD) memory ICs | YIXINOU",
+      "description": "AM29F800BB-70EF is Spansion (Spansion / AMD) of 5V Boot Sector flash memory ICs, belongs to integrated circuits (IC) / memory ICs / parallel NOR Flash. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "AM29F800BB-70EF, Spansion (Spansion / AMD), integrated circuits (IC), memory ICs, parallel NOR Flash, capacity 8Mbit (1M x 8-bit / 512K x 16-bit), access time 70ns, 5V supply, 48 pin TSOP"
     },
     "/product/AM29F800BB-90EF": {
-      "title": "AM29F800BB-90EF 飞索半导体(Spansion/AMD) 存储芯片 | YIXINOU",
-      "description": "AM29F800BB-90EF 是 飞索半导体(Spansion/AMD) 的 5V Boot Sector 闪存芯片，归属于集成电路(IC) / 存储芯片 / 并行 NOR Flash。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "AM29F800BB-90EF, 飞索半导体(Spansion/AMD), 集成电路(IC), 存储芯片, 并行 NOR Flash, 容量 8Mbit (1M x 8-bit / 512K x 16-bit), 访问时间 90ns, 5V供电, 48引脚 TSOP"
+      "title": "AM29F800BB-90EF Spansion (Spansion / AMD) memory ICs | YIXINOU",
+      "description": "AM29F800BB-90EF is Spansion (Spansion / AMD) of 5V Boot Sector flash memory ICs, belongs to integrated circuits (IC) / memory ICs / parallel NOR Flash. This page lists only the models currently provided, Category, function, specifications, operating temperature and certification information; Stock, price, MOQ and lead time, contact YIXINOU RFQ.",
+      "keywords": "AM29F800BB-90EF, Spansion (Spansion / AMD), integrated circuits (IC), memory ICs, parallel NOR Flash, capacity 8Mbit (1M x 8-bit / 512K x 16-bit), access time 90ns, 5V supply, 48 pin TSOP"
     },
     "/product/BSS314PEH6327XTSA1": {
       "title": "BSS314PEH6327XTSA1 Infineon P-Channel Power MOSFET | YIXINOU",
