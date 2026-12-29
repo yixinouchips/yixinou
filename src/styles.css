@@ -6032,6 +6032,9 @@ a.al-page:hover {
 
 /* Keep the third-party OKKI chat widget inside the mobile viewport.
    Its iframe can otherwise expand the layout viewport beyond 375px. */
+html {
+  overflow-x: hidden;
+}
 .okki-chat-widget-holder,
 #okki_live_chat_widget {
   max-width: 100vw !important;
