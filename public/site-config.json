@@ -1455,24 +1455,24 @@
       "keywords": "AM29F800BB-90EF, 飞索半导体(Spansion/AMD), 集成电路(IC), 存储芯片, 并行 NOR Flash, 容量 8Mbit (1M x 8-bit / 512K x 16-bit), 访问时间 90ns, 5V供电, 48引脚 TSOP"
     },
     "/product/BSS314PEH6327XTSA1": {
-      "title": "BSS314PEH6327XTSA1 英飞凌(Infineon) 场效应管(MOSFET) | YIXINOU",
-      "description": "BSS314PEH6327XTSA1 是 英飞凌(Infineon) 的 P-Channel 功率场效应晶体管，归属于半导体分立器件 / 场效应管(MOSFET) / P沟道 MOSFET。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "BSS314PEH6327XTSA1, 英飞凌(Infineon), 半导体分立器件, 场效应管(MOSFET), P沟道 MOSFET, 耐压 -30V, 连续漏极电流 -1.5A, 功耗 500mW, PG-SOT23 封装"
+      "title": "BSS314PEH6327XTSA1 Infineon P-Channel Power MOSFET | YIXINOU",
+      "description": "BSS314PEH6327XTSA1 is an Infineon P-Channel power MOSFET in the Discrete Semiconductors / Field-Effect Transistors (MOSFET) / P-Channel MOSFET category. This page lists the currently provided model, category, function, specifications, operating temperature, and certification information. Contact YIXINOU for inventory, pricing, MOQ, and lead time.",
+      "keywords": "BSS314PEH6327XTSA1, Infineon, discrete semiconductors, field-effect transistor (MOSFET), P-channel MOSFET, withstand voltage -30V, continuous drain current -1.5A, power dissipation 500mW, PG-SOT23 package"
     },
     "/product/NM1482KSLAXCL-3BE": {
-      "title": "NM1482KSLAXCL-3BE 未知厂商 电源管理芯片 | YIXINOU",
-      "description": "NM1482KSLAXCL-3BE 是 未知厂商 的 同步降压稳压器IC，归属于- / 电源管理芯片 / DC-DC降压转换器。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "NM1482KSLAXCL-3BE, 未知厂商, -, 电源管理芯片, DC-DC降压转换器, 引脚及命名规则指向模拟电源芯片, 具体参数无法完全闭环核对"
+      "title": "NM1482KSLAXCL-3BE Unknown Manufacturer Synchronous Buck Regulator IC | YIXINOU",
+      "description": "NM1482KSLAXCL-3BE is a synchronous buck regulator IC from an unknown manufacturer, classified under - / Power Management ICs / DC-DC step-down converter. This page lists the currently provided model, category, function, specifications, operating temperature, and certification information. Contact YIXINOU for inventory, pricing, MOQ, and lead time.",
+      "keywords": "NM1482KSLAXCL-3BE, unknown manufacturer, -, power management ICs, DC-DC step-down converter, pinout and naming indicate an analog power IC, detailed parameters cannot be fully cross-checked"
     },
     "/product/S25FL064LABMFI013": {
-      "title": "S25FL064LABMFI013 英飞凌/赛普拉斯(Infineon/Cypress) 存储芯片 | YIXINOU",
-      "description": "S25FL064LABMFI013 是 英飞凌/赛普拉斯(Infineon/Cypress) 的 串行闪存芯片 (SPI Flash)，归属于集成电路(IC) / 存储芯片 / SPI NOR Flash。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "S25FL064LABMFI013, 英飞凌/赛普拉斯(Infineon/Cypress), 集成电路(IC), 存储芯片, SPI NOR Flash, 容量 64Mbit (8MB), 支持 Quad I/O / QPI, 最高速率 108MHz, 8引脚 SOIC"
+      "title": "S25FL064LABMFI013 Infineon/Cypress Serial Flash Memory IC (SPI Flash) | YIXINOU",
+      "description": "S25FL064LABMFI013 is an Infineon/Cypress serial flash memory IC (SPI Flash) in the Integrated Circuits (IC) / Memory ICs / SPI NOR Flash category. This page lists the currently provided model, category, function, specifications, operating temperature, and certification information. Contact YIXINOU for inventory, pricing, MOQ, and lead time.",
+      "keywords": "S25FL064LABMFI013, Infineon/Cypress, integrated circuits (IC), memory ICs, SPI NOR Flash, capacity 64Mbit (8MB), supports Quad I/O / QPI, maximum data rate 108MHz, 8 pin SOIC"
     },
     "/product/UPD720115K8-711-BAK-A": {
-      "title": "UPD720115K8-711-BAK-A 瑞萨(Renesas) 接口芯片 | YIXINOU",
-      "description": "UPD720115K8-711-BAK-A 是 瑞萨(Renesas) 的 USB 2.0 4端口集线器控制器IC，归属于集成电路(IC) / 接口芯片 / USB 集线器控制器 (USB Hub)。本页仅列出当前已提供的型号、分类、功能、规格、工作温度和认证信息；库存、价格、MOQ与交期请联系 YIXINOU 询价。",
-      "keywords": "UPD720115K8-711-BAK-A, 瑞萨(Renesas), 集成电路(IC), 接口芯片, USB 集线器控制器 (USB Hub), 支持 USB 2.0/1.1, 内置稳压器, 40引脚 QFN (6x6 mm)"
+      "title": "UPD720115K8-711-BAK-A Renesas USB 2.0 4-Port Hub Controller IC | YIXINOU",
+      "description": "UPD720115K8-711-BAK-A is a Renesas USB 2.0 4-port hub controller IC in the Integrated Circuits (IC) / Interface ICs / USB Hub Controller category. This page lists the currently provided model, category, function, specifications, operating temperature, and certification information. Contact YIXINOU for inventory, pricing, MOQ, and lead time.",
+      "keywords": "UPD720115K8-711-BAK-A, Renesas, integrated circuits (IC), interface ICs, USB hub controller (USB Hub), supports USB 2.0/1.1, built-in regulator, 40 pin QFN (6x6 mm)"
     },
     "/product/PTN5150AHXMP": {
       "title": "PTN5150AHXMP | NXP USB Type-C CC 逻辑控制器 | YIXINOU",
