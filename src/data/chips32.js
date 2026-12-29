@@ -52,7 +52,7 @@ const raw = [
     "confirmed by official datasheet"
   ],
   [
-    "LMV796QMFX / NOPB",
+    "LMV796QMFX/NOPB",
     "Texas Instruments",
     "integrated circuits (IC) (IC)",
     "analog ICs",
@@ -130,7 +130,7 @@ const raw = [
     "confirmed by official datasheet"
   ],
   [
-    "LMV796MFX / NOPB",
+    "LMV796MFX/NOPB",
     "Texas Instruments",
     "integrated circuits (IC) (IC)",
     "analog ICs",
