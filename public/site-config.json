@@ -1495,9 +1495,9 @@
       "keywords": "S29AL016J70TFI020, Infineon (Spansion), Memory IC, Parallel NOR Flash, 16Mbit parallel interface NOR flash memory, capacity 16Mbit (2Mx8 / 1Mx16), access time 70ns, supply 2.7V~3.6V; TSOP-48 package, TSOP-48, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC CFI, RoHS"
     },
     "/product/MT40A1G8SA-062E%3AR": {
-      "title": "MT40A1G8SA-062E:R | Micron (美光) DDR4 SDRAM | YIXINOU",
-      "description": "MT40A1G8SA-062E:R from Micron (美光): 8Gbit DDR4 同步动态随机存取存储器. Provided specifications: 容量 8Gbit (1Gx8)，速率 3200MT/s (CL22)，VDD=1.2V；FBGA-78 封装；工作温度 0°C~+95°C (TC) Package: FBGA-78. Request verified stock, price, MOQ and lead time.",
-      "keywords": "MT40A1G8SA-062E:R, Micron (美光), Memory IC, DDR4 SDRAM, 8Gbit DDR4 同步动态随机存取存储器, 容量 8Gbit (1Gx8)，速率 3200MT/s (CL22)，VDD=1.2V；FBGA-78 封装, FBGA-78, 0°C~+95°C (TC), datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD79-4 (DDR4)、RoHS"
+      "title": "MT40A1G8SA-062E:R | Micron DDR4 SDRAM | YIXINOU",
+      "description": "MT40A1G8SA-062E:R from Micron: 8Gbit DDR4 synchronous dynamic random-access memory (SDRAM). Provided specifications: capacity 8Gbit (1Gx8), data rate 3200MT/s (CL22), VDD=1.2V; FBGA-78 package; operating temperature 0°C~+95°C (TC) Package: FBGA-78. Request verified stock, price, MOQ and lead time.",
+      "keywords": "MT40A1G8SA-062E:R, Micron, Memory IC, DDR4 SDRAM, 8Gbit DDR4 synchronous dynamic random-access memory (SDRAM), capacity 8Gbit (1Gx8), data rate 3200MT/s (CL22), VDD=1.2V; FBGA-78 package, FBGA-78, 0°C~+95°C (TC), datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD79-4 (DDR4), RoHS"
     },
     "/product/IRFR9024NTRPBF": {
       "title": "IRFR9024NTRPBF | Infineon (IR) P-channel power MOSFET | YIXINOU",
@@ -1530,9 +1530,9 @@
       "keywords": "IS62WV51216BLL-55TLI-TR, ISSI, Memory IC, asynchronous SRAM, 8Mbit ultra-low-power CMOS SRAM, capacity 8Mbit (512Kx16), access time 55ns, supply 2.5V~3.6V; TSOP-II-44 package, TSOP-II-44, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/RMLV0816BGSB-4S2%23": {
-      "title": "RMLV0816BGSB-4S2# | Renesas (瑞萨) 低功耗异步 SRAM | YIXINOU",
-      "description": "RMLV0816BGSB-4S2# from Renesas (瑞萨): 8Mbit 先进低功耗 SRAM. Provided specifications: 容量 8Mbit (512Kx16)，访问时间 45ns，供电 2.7V~3.6V；TSOP-II-44 封装；工作温度 -40°C~+85°C Package: TSOP-II-44. Request verified stock, price, MOQ and lead time.",
-      "keywords": "RMLV0816BGSB-4S2#, Renesas (瑞萨), Memory IC, 低功耗异步 SRAM, 8Mbit 先进低功耗 SRAM, 容量 8Mbit (512Kx16)，访问时间 45ns，供电 2.7V~3.6V；TSOP-II-44 封装, TSOP-II-44, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
+      "title": "RMLV0816BGSB-4S2# | Renesas low-power asynchronous SRAM | YIXINOU",
+      "description": "RMLV0816BGSB-4S2# from Renesas: 8Mbit advanced low-power SRAM. Provided specifications: capacity 8Mbit (512Kx16), access time 45ns, supply 2.7V~3.6V; TSOP-II-44 package; operating temperature -40°C~+85°C Package: TSOP-II-44. Request verified stock, price, MOQ and lead time.",
+      "keywords": "RMLV0816BGSB-4S2#, Renesas, Memory IC, low-power asynchronous SRAM, 8Mbit advanced low-power SRAM, capacity 8Mbit (512Kx16), access time 45ns, supply 2.7V~3.6V; TSOP-II-44 package, TSOP-II-44, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/R5F211A1DSP": {
       "title": "R5F211A1DSP | Renesas MCU (16 bit R8C) | YIXINOU",
@@ -1570,9 +1570,9 @@
       "keywords": "SiWG917M111MGTBAR, Silicon Labs, Wireless connectivity SoC, Wi-Fi 6 + BLE 5.4 wireless SoC, SiWx917 ultra-low-power Wi-Fi 6 with Bluetooth LE wireless SoC, 2.4GHz Wi-Fi 6 (802.11ax) + BLE 5.4, integrated ARM Cortex-M4F, integrated Flash/SRAM, supply 1.85V~3.6V; VFQFN-84 package, VFQFN-84, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 802.11ax (Wi-Fi 6), Bluetooth 5.4, Matter, RoHS"
     },
     "/product/MAX30101EFD%2B": {
-      "title": "MAX30101EFD+ | Analog Devices (Maxim) 光学心率与血氧传感器 | YIXINOU",
-      "description": "MAX30101EFD+ from Analog Devices (Maxim): 高灵敏度脉搏血氧仪和心率传感器模块. Provided specifications: 集成红光/红外/绿光 LED、光电探测器及 18 位 ADC，I2C 接口，VDD 1.8V / VLED+ 5.0V；OESIP-14 光学模块封装；工作温度 -40°C~+85°C Package: OESIP-14 光学模块. Request verified stock, price, MOQ and lead time.",
-      "keywords": "MAX30101EFD+, Analog Devices (Maxim), Analog IC, 光学心率与血氧传感器, 高灵敏度脉搏血氧仪和心率传感器模块, 集成红光/红外/绿光 LED、光电探测器及 18 位 ADC，I2C 接口，VDD 1.8V / VLED+ 5.0V；OESIP-14 光学模块封装, OESIP-14 光学模块, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
+      "title": "MAX30101EFD+ | Analog Devices (Maxim) optical heart-rate and blood-oxygen sensor | YIXINOU",
+      "description": "MAX30101EFD+ from Analog Devices (Maxim): high-sensitivity pulse oximeter and heart-rate sensor module. Provided specifications: integrated red / infrared / green LED, photodetector and 18 bit ADC, I2C interface, VDD 1.8V / VLED+ 5.0V; OESIP-14 optical module package; operating temperature -40°C~+85°C Package: OESIP-14 optical module. Request verified stock, price, MOQ and lead time.",
+      "keywords": "MAX30101EFD+, Analog Devices (Maxim), Analog IC, optical heart-rate and blood-oxygen sensor, high-sensitivity pulse oximeter and heart-rate sensor module, integrated red / infrared / green LED, photodetector and 18 bit ADC, I2C interface, VDD 1.8V / VLED+ 5.0V; OESIP-14 optical module package, OESIP-14 optical module, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/KLMBG4GEUF-B04Q059": {
       "title": "KLMBG4GEUF-B04Q059 | Samsung automotive-grade eMMC | YIXINOU",
@@ -1580,9 +1580,9 @@
       "keywords": "KLMBG4GEUF-B04Q059, Samsung, Memory IC, automotive-grade eMMC, 32GB automotive-grade eMMC 5.1 embedded flash memory, capacity 32GB, HS400 mode, VCC 2.7V~3.6V / VCCQ 1.7V~1.95V or 2.7V~3.6V; FBGA-153 package, FBGA-153, -40°C~+105°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD84-B51 (eMMC 5.1), AEC-Q100, RoHS"
     },
     "/product/MAX32664GWEA%2B": {
-      "title": "MAX32664GWEA+ | Analog Devices (Maxim) 超低功耗生物识别传感器集线器 MCU | YIXINOU",
-      "description": "MAX32664GWEA+ from Analog Devices (Maxim): 集成心率血氧算法的 ARM Cortex-M4F 传感器 Hub. Provided specifications: ARM Cortex-M4F 96MHz，256KB Flash，96KB SRAM，I2C 接口，供电 1.8V；WLP-16 封装；工作温度 -40°C~+85°C Package: WLP-16. Request verified stock, price, MOQ and lead time.",
-      "keywords": "MAX32664GWEA+, Analog Devices (Maxim), Processor and controller, 超低功耗生物识别传感器集线器 MCU, 集成心率血氧算法的 ARM Cortex-M4F 传感器 Hub, ARM Cortex-M4F 96MHz，256KB Flash，96KB SRAM，I2C 接口，供电 1.8V；WLP-16 封装, WLP-16, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
+      "title": "MAX32664GWEA+ | Analog Devices (Maxim) ultra-low-power biometric sensor hub MCU | YIXINOU",
+      "description": "MAX32664GWEA+ from Analog Devices (Maxim): with integrated heart-rate and blood-oxygen algorithm ARM Cortex-M4F sensor Hub. Provided specifications: ARM Cortex-M4F 96MHz, 256KB Flash, 96KB SRAM, I2C interface, supply 1.8V; WLP-16 package; operating temperature -40°C~+85°C Package: WLP-16. Request verified stock, price, MOQ and lead time.",
+      "keywords": "MAX32664GWEA+, Analog Devices (Maxim), Processor and controller, ultra-low-power biometric sensor hub MCU, with integrated heart-rate and blood-oxygen algorithm ARM Cortex-M4F sensor Hub, ARM Cortex-M4F 96MHz, 256KB Flash, 96KB SRAM, I2C interface, supply 1.8V; WLP-16 package, WLP-16, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/K4FBE3D4HB-KHCL02V": {
       "title": "K4FBE3D4HB-KHCL02V | Samsung LPDDR4X SDRAM | YIXINOU",
