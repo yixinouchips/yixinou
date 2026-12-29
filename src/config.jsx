@@ -111,7 +111,7 @@ export function ConfigProvider({ children }) {
 
   useEffect(() => {
     let alive = true;
-    fetch('/site-config.json', { cache: 'no-store' })
+    fetch('/site-config.json?v=20261228b', { cache: 'no-store' })
       .then((r) => (r.ok ? r.json() : null))
       .then((cfg) => {
         if (!alive) return;
