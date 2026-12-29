@@ -1475,24 +1475,24 @@
       "keywords": "UPD720115K8-711-BAK-A, Renesas, integrated circuits (IC), interface ICs, USB hub controller (USB Hub), supports USB 2.0/1.1, built-in regulator, 40 pin QFN (6x6 mm)"
     },
     "/product/PTN5150AHXMP": {
-      "title": "PTN5150AHXMP | NXP USB Type-C CC 逻辑控制器 | YIXINOU",
-      "description": "PTN5150AHXMP from NXP: USB Type-C 配置通道(CC)逻辑芯片. Provided specifications: 供电 2.7V~5.5V，支持 DRP/DFP/UFP，I2C/GPIO 控制；X2QFN-12 封装；工作温度 -40°C~+85°C Package: X2QFN-12. Request verified stock, price, MOQ and lead time.",
-      "keywords": "PTN5150AHXMP, NXP, Interface IC, USB Type-C CC 逻辑控制器, USB Type-C 配置通道(CC)逻辑芯片, 供电 2.7V~5.5V，支持 DRP/DFP/UFP，I2C/GPIO 控制；X2QFN-12 封装, X2QFN-12, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, USB Type-C Rev 1.1、RoHS"
+      "title": "PTN5150AHXMP | NXP USB Type-C CC logic controller | YIXINOU",
+      "description": "PTN5150AHXMP from NXP: USB Type-C configuration channel (CC) logic IC. Provided specifications: supply 2.7V~5.5V, supports DRP/DFP/UFP, I2C/GPIO control; X2QFN-12 package; operating temperature -40°C~+85°C Package: X2QFN-12. Request verified stock, price, MOQ and lead time.",
+      "keywords": "PTN5150AHXMP, NXP, Interface IC, USB Type-C CC logic controller, USB Type-C configuration channel (CC) logic IC, supply 2.7V~5.5V, supports DRP/DFP/UFP, I2C/GPIO control; X2QFN-12 package, X2QFN-12, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, USB Type-C Rev 1.1, RoHS"
     },
     "/product/XC95144XL-10TQG100C": {
       "title": "XC95144XL-10TQG100C | AMD (Xilinx) CPLD | YIXINOU",
-      "description": "XC95144XL-10TQG100C from AMD (Xilinx): 高性能 3.3V 系统内可编程 CPLD. Provided specifications: 144 个宏单元，81 个 I/O，引脚到引脚延迟 10ns，内核电压 3.3V；TQFP-100 封装；工作温度 0°C~+70°C Package: TQFP-100. Request verified stock, price, MOQ and lead time.",
-      "keywords": "XC95144XL-10TQG100C, AMD (Xilinx), Programmable logic device, CPLD, 高性能 3.3V 系统内可编程 CPLD, 144 个宏单元，81 个 I/O，引脚到引脚延迟 10ns，内核电压 3.3V；TQFP-100 封装, TQFP-100, 0°C~+70°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 1149.1 (JTAG)、RoHS"
+      "description": "XC95144XL-10TQG100C from AMD (Xilinx): high-performance 3.3V in-system programmable CPLD. Provided specifications: 144 macrocells, 81 units I/O, pin-to-pin delay 10ns, core voltage 3.3V; TQFP-100 package; operating temperature 0°C~+70°C Package: TQFP-100. Request verified stock, price, MOQ and lead time.",
+      "keywords": "XC95144XL-10TQG100C, AMD (Xilinx), Programmable logic device, CPLD, high-performance 3.3V in-system programmable CPLD, 144 macrocells, 81 units I/O, pin-to-pin delay 10ns, core voltage 3.3V; TQFP-100 package, TQFP-100, 0°C~+70°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 1149.1 (JTAG), RoHS"
     },
     "/product/KXD8DRJJ3T84": {
-      "title": "KXD8DRJJ3T84 | KIOXIA (铠侠) 企业级 NVMe SSD | YIXINOU",
-      "description": "KXD8DRJJ3T84 from KIOXIA (铠侠): 数据中心级 PCIe 5.0 固态硬盘. Provided specifications: 容量 3.84TB，PCIe 5.0 x4 / NVMe 2.0，BiCS TLC 闪存，12V 供电，顺序读 12500MB/s；EDSFF E1.S (9.5mm) 模块；工作温度 0°C~+75°C Package: . Request verified stock, price, MOQ and lead time.",
-      "keywords": "KXD8DRJJ3T84, KIOXIA (铠侠), Memory IC, 企业级 NVMe SSD, 数据中心级 PCIe 5.0 固态硬盘, 容量 3.84TB，PCIe 5.0 x4 / NVMe 2.0，BiCS TLC 闪存，12V 供电，顺序读 12500MB/s；EDSFF E1.S (9.5mm) 模块, , 0°C~+75°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, PCIe 5.0、NVMe 2.0、OCP Datacenter NVMe SSD v2.5、TCG Opal、RoHS"
+      "title": "KXD8DRJJ3T84 | KIOXIA (Kioxia) enterprise-grade NVMe SSD | YIXINOU",
+      "description": "KXD8DRJJ3T84 from KIOXIA (Kioxia): data-center grade PCIe 5.0 solid-state drive. Provided specifications: capacity 3.84TB, PCIe 5.0 x4 / NVMe 2.0, BiCS TLC flash memory, 12V supply, sequential read 12500MB/s; EDSFF E1.S (9.5mm) module; operating temperature 0°C~+75°C Package:. Request verified stock, price, MOQ and lead time.",
+      "keywords": "KXD8DRJJ3T84, KIOXIA (Kioxia), Memory IC, enterprise-grade NVMe SSD, data-center grade PCIe 5.0 solid-state drive, capacity 3.84TB, PCIe 5.0 x4 / NVMe 2.0, BiCS TLC flash memory, 12V supply, sequential read 12500MB/s; EDSFF E1.S (9.5mm) module,, 0°C~+75°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, PCIe 5.0, NVMe 2.0, OCP Datacenter NVMe SSD v2.5, TCG Opal, RoHS"
     },
     "/product/S29AL016J70TFI020": {
       "title": "S29AL016J70TFI020 | Infineon (Spansion) Parallel NOR Flash | YIXINOU",
-      "description": "S29AL016J70TFI020 from Infineon (Spansion): 16Mbit 并行接口 NOR 闪存. Provided specifications: 容量 16Mbit (2Mx8 / 1Mx16)，访问时间 70ns，供电 2.7V~3.6V；TSOP-48 封装；工作温度 -40°C~+85°C Package: TSOP-48. Request verified stock, price, MOQ and lead time.",
-      "keywords": "S29AL016J70TFI020, Infineon (Spansion), Memory IC, Parallel NOR Flash, 16Mbit 并行接口 NOR 闪存, 容量 16Mbit (2Mx8 / 1Mx16)，访问时间 70ns，供电 2.7V~3.6V；TSOP-48 封装, TSOP-48, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC CFI、RoHS"
+      "description": "S29AL016J70TFI020 from Infineon (Spansion): 16Mbit parallel interface NOR flash memory. Provided specifications: capacity 16Mbit (2Mx8 / 1Mx16), access time 70ns, supply 2.7V~3.6V; TSOP-48 package; operating temperature -40°C~+85°C Package: TSOP-48. Request verified stock, price, MOQ and lead time.",
+      "keywords": "S29AL016J70TFI020, Infineon (Spansion), Memory IC, Parallel NOR Flash, 16Mbit parallel interface NOR flash memory, capacity 16Mbit (2Mx8 / 1Mx16), access time 70ns, supply 2.7V~3.6V; TSOP-48 package, TSOP-48, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC CFI, RoHS"
     },
     "/product/MT40A1G8SA-062E%3AR": {
       "title": "MT40A1G8SA-062E:R | Micron (美光) DDR4 SDRAM | YIXINOU",
@@ -1500,34 +1500,34 @@
       "keywords": "MT40A1G8SA-062E:R, Micron (美光), Memory IC, DDR4 SDRAM, 8Gbit DDR4 同步动态随机存取存储器, 容量 8Gbit (1Gx8)，速率 3200MT/s (CL22)，VDD=1.2V；FBGA-78 封装, FBGA-78, 0°C~+95°C (TC), datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD79-4 (DDR4)、RoHS"
     },
     "/product/IRFR9024NTRPBF": {
-      "title": "IRFR9024NTRPBF | Infineon (IR) P 沟道功率 MOSFET | YIXINOU",
-      "description": "IRFR9024NTRPBF from Infineon (IR): P 沟道 HEXFET 功率场效应管. Provided specifications: VDS=-55V，ID=-11A (25°C)，RDS(on) 最大 175mΩ (@VGS=-10V)；DPAK (TO-252-3) 封装；结温 -55°C~+175°C Package: DPAK (TO-252-3). Request verified stock, price, MOQ and lead time.",
-      "keywords": "IRFR9024NTRPBF, Infineon (IR), MOSFET, P 沟道功率 MOSFET, P 沟道 HEXFET 功率场效应管, VDS=-55V，ID=-11A (25°C)，RDS(on) 最大 175mΩ (@VGS=-10V)；DPAK (TO-252-3) 封装, DPAK (TO-252-3), -55°C~+175°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS、MSL-1"
+      "title": "IRFR9024NTRPBF | Infineon (IR) P-channel power MOSFET | YIXINOU",
+      "description": "IRFR9024NTRPBF from Infineon (IR): P channel HEXFET power MOSFET. Provided specifications: VDS=-55V, ID=-11A (25°C), RDS(on) maximum 175mΩ (@VGS=-10V); DPAK (TO-252-3) package; junction temperature -55°C~+175°C Package: DPAK (TO-252-3). Request verified stock, price, MOQ and lead time.",
+      "keywords": "IRFR9024NTRPBF, Infineon (IR), MOSFET, P-channel power MOSFET, P channel HEXFET power MOSFET, VDS=-55V, ID=-11A (25°C), RDS(on) maximum 175mΩ (@VGS=-10V); DPAK (TO-252-3) package, DPAK (TO-252-3), -55°C~+175°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS, MSL-1"
     },
     "/product/PCA9551D": {
-      "title": "PCA9551D | NXP I2C LED 驱动控制器 | YIXINOU",
-      "description": "PCA9551D from NXP: 8 位 I2C 总线可编程闪烁率 LED 驱动器. Provided specifications: 8 通道开漏输出 (25mA/通道)，供电 2.3V~5.5V，400kHz I2C；SO-16 (SOIC-16) 封装；工作温度 -40°C~+85°C Package: SO-16 (SOIC-16). Request verified stock, price, MOQ and lead time.",
-      "keywords": "PCA9551D, NXP, Interface IC, I2C LED 驱动控制器, 8 位 I2C 总线可编程闪烁率 LED 驱动器, 8 通道开漏输出 (25mA/通道)，供电 2.3V~5.5V，400kHz I2C；SO-16 (SOIC-16) 封装, SO-16 (SOIC-16), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, NXP I2C-bus 规范、RoHS"
+      "title": "PCA9551D | NXP I2C LED driver controller | YIXINOU",
+      "description": "PCA9551D from NXP: 8 bit I2C bus-programmable blink rate LED driver. Provided specifications: 8 channels open-drain outputs (25mA/ channel), supply 2.3V~5.5V, 400kHz I2C; SO-16 (SOIC-16) package; operating temperature -40°C~+85°C Package: SO-16 (SOIC-16). Request verified stock, price, MOQ and lead time.",
+      "keywords": "PCA9551D, NXP, Interface IC, I2C LED driver controller, 8 bit I2C bus-programmable blink rate LED driver, 8 channels open-drain outputs (25mA/ channel), supply 2.3V~5.5V, 400kHz I2C; SO-16 (SOIC-16) package, SO-16 (SOIC-16), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, NXP I2C-bus specification, RoHS"
     },
     "/product/HEF4093BP": {
-      "title": "HEF4093BP | NXP (Nexperia) CMOS 施密特触发器逻辑门 | YIXINOU",
-      "description": "HEF4093BP from NXP (Nexperia): 四路 2 输入与非门施密特触发器. Provided specifications: 4 通道 2 输入 NAND 施密特触发，供电 3V~15V；DIP-14 (SOT27-1) 封装；工作温度 -40°C~+85°C Package: DIP-14 (SOT27-1). Request verified stock, price, MOQ and lead time.",
-      "keywords": "HEF4093BP, NXP (Nexperia), Analog IC, CMOS 施密特触发器逻辑门, 四路 2 输入与非门施密特触发器, 4 通道 2 输入 NAND 施密特触发，供电 3V~15V；DIP-14 (SOT27-1) 封装, DIP-14 (SOT27-1), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD13-B (4000B CMOS)、RoHS"
+      "title": "HEF4093BP | NXP (Nexperia) CMOS Schmitt-trigger logic gates | YIXINOU",
+      "description": "HEF4093BP from NXP (Nexperia): quad 2-input NAND Schmitt trigger. Provided specifications: 4 channel 2 input NAND Schmitt-trigger, supply 3V~15V; DIP-14 (SOT27-1) package; operating temperature -40°C~+85°C Package: DIP-14 (SOT27-1). Request verified stock, price, MOQ and lead time.",
+      "keywords": "HEF4093BP, NXP (Nexperia), Analog IC, CMOS Schmitt-trigger logic gates, quad 2-input NAND Schmitt trigger, 4 channel 2 input NAND Schmitt-trigger, supply 3V~15V; DIP-14 (SOT27-1) package, DIP-14 (SOT27-1), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD13-B (4000B CMOS), RoHS"
     },
     "/product/BCM59136B0KMLG": {
-      "title": "BCM59136B0KMLG | Broadcom (博通) PoE 供电端控制器 (PSE) | YIXINOU",
-      "description": "BCM59136B0KMLG from Broadcom (博通): 8 通道以太网供电 (PoE) 控制器. Provided specifications: 支持 8 通道 IEEE 802.3af/at/bt PoE 管理，I2C 接口；QFN-56 封装；工作温度 -40°C~+85°C Package: QFN-56. Request verified stock, price, MOQ and lead time.",
-      "keywords": "BCM59136B0KMLG, Broadcom (博通), Power management IC, PoE 供电端控制器 (PSE), 8 通道以太网供电 (PoE) 控制器, 支持 8 通道 IEEE 802.3af/at/bt PoE 管理，I2C 接口；QFN-56 封装, QFN-56, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 802.3af/at/bt、RoHS"
+      "title": "BCM59136B0KMLG | Broadcom PoE power sourcing equipment controller (PSE) | YIXINOU",
+      "description": "BCM59136B0KMLG from Broadcom: 8-channel Power over Ethernet (PoE) controller. Provided specifications: supports 8 channel IEEE 802.3af/at/bt PoE management, I2C interface; QFN-56 package; operating temperature -40°C~+85°C Package: QFN-56. Request verified stock, price, MOQ and lead time.",
+      "keywords": "BCM59136B0KMLG, Broadcom, Power management IC, PoE power sourcing equipment controller (PSE), 8-channel Power over Ethernet (PoE) controller, supports 8 channel IEEE 802.3af/at/bt PoE management, I2C interface; QFN-56 package, QFN-56, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 802.3af/at/bt, RoHS"
     },
     "/product/CY62157EV30LL-45ZSXIT": {
-      "title": "CY62157EV30LL-45ZSXIT | Infineon (Cypress) 异步 SRAM | YIXINOU",
-      "description": "CY62157EV30LL-45ZSXIT from Infineon (Cypress): 8Mbit 低功耗异步静态随机存储器. Provided specifications: 容量 8Mbit (512Kx16)，访问时间 45ns，供电 2.2V~3.6V，待机电流 2µA(typ)；TSOP-II-44 封装；工作温度 -40°C~+85°C Package: TSOP-II-44. Request verified stock, price, MOQ and lead time.",
-      "keywords": "CY62157EV30LL-45ZSXIT, Infineon (Cypress), Memory IC, 异步 SRAM, 8Mbit 低功耗异步静态随机存储器, 容量 8Mbit (512Kx16)，访问时间 45ns，供电 2.2V~3.6V，待机电流 2µA(typ)；TSOP-II-44 封装, TSOP-II-44, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
+      "title": "CY62157EV30LL-45ZSXIT | Infineon (Cypress) asynchronous SRAM | YIXINOU",
+      "description": "CY62157EV30LL-45ZSXIT from Infineon (Cypress): 8Mbit low-power asynchronous SRAM. Provided specifications: capacity 8Mbit (512Kx16), access time 45ns, supply 2.2V~3.6V, standby current 2µA(typ); TSOP-II-44 package; operating temperature -40°C~+85°C Package: TSOP-II-44. Request verified stock, price, MOQ and lead time.",
+      "keywords": "CY62157EV30LL-45ZSXIT, Infineon (Cypress), Memory IC, asynchronous SRAM, 8Mbit low-power asynchronous SRAM, capacity 8Mbit (512Kx16), access time 45ns, supply 2.2V~3.6V, standby current 2µA(typ); TSOP-II-44 package, TSOP-II-44, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/IS62WV51216BLL-55TLI-TR": {
-      "title": "IS62WV51216BLL-55TLI-TR | ISSI (芯成) 异步 SRAM | YIXINOU",
-      "description": "IS62WV51216BLL-55TLI-TR from ISSI (芯成): 8Mbit 超低功耗 CMOS 静态随机存储器. Provided specifications: 容量 8Mbit (512Kx16)，访问时间 55ns，供电 2.5V~3.6V；TSOP-II-44 封装；工作温度 -40°C~+85°C Package: TSOP-II-44. Request verified stock, price, MOQ and lead time.",
-      "keywords": "IS62WV51216BLL-55TLI-TR, ISSI (芯成), Memory IC, 异步 SRAM, 8Mbit 超低功耗 CMOS 静态随机存储器, 容量 8Mbit (512Kx16)，访问时间 55ns，供电 2.5V~3.6V；TSOP-II-44 封装, TSOP-II-44, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
+      "title": "IS62WV51216BLL-55TLI-TR | ISSI asynchronous SRAM | YIXINOU",
+      "description": "IS62WV51216BLL-55TLI-TR from ISSI: 8Mbit ultra-low-power CMOS SRAM. Provided specifications: capacity 8Mbit (512Kx16), access time 55ns, supply 2.5V~3.6V; TSOP-II-44 package; operating temperature -40°C~+85°C Package: TSOP-II-44. Request verified stock, price, MOQ and lead time.",
+      "keywords": "IS62WV51216BLL-55TLI-TR, ISSI, Memory IC, asynchronous SRAM, 8Mbit ultra-low-power CMOS SRAM, capacity 8Mbit (512Kx16), access time 55ns, supply 2.5V~3.6V; TSOP-II-44 package, TSOP-II-44, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/RMLV0816BGSB-4S2%23": {
       "title": "RMLV0816BGSB-4S2# | Renesas (瑞萨) 低功耗异步 SRAM | YIXINOU",
@@ -1535,39 +1535,39 @@
       "keywords": "RMLV0816BGSB-4S2#, Renesas (瑞萨), Memory IC, 低功耗异步 SRAM, 8Mbit 先进低功耗 SRAM, 容量 8Mbit (512Kx16)，访问时间 45ns，供电 2.7V~3.6V；TSOP-II-44 封装, TSOP-II-44, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/R5F211A1DSP": {
-      "title": "R5F211A1DSP | Renesas (瑞萨) MCU（16位 R8C） | YIXINOU",
-      "description": "R5F211A1DSP from Renesas (瑞萨): R8C/1A 系列 16 位单芯片微控制器. Provided specifications: 16 位 R8C 内核，20MHz 主频，4KB Flash，384B RAM，供电 2.7V~5.5V；LSSOP-20 (20-pin) 封装；工作温度 -20°C~+85°C Package: LSSOP-20 (20-pin). Request verified stock, price, MOQ and lead time.",
-      "keywords": "R5F211A1DSP, Renesas (瑞萨), Processor and controller, MCU（16位 R8C）, R8C/1A 系列 16 位单芯片微控制器, 16 位 R8C 内核，20MHz 主频，4KB Flash，384B RAM，供电 2.7V~5.5V；LSSOP-20 (20-pin) 封装, LSSOP-20 (20-pin), -20°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
+      "title": "R5F211A1DSP | Renesas MCU (16 bit R8C) | YIXINOU",
+      "description": "R5F211A1DSP from Renesas: R8C/1A series 16 -bit single-chip microcontroller. Provided specifications: 16 bit R8C core, 20MHz clock frequency, 4KB Flash, 384B RAM, supply 2.7V~5.5V; LSSOP-20 (20-pin) package; operating temperature -20°C~+85°C Package: LSSOP-20 (20-pin). Request verified stock, price, MOQ and lead time.",
+      "keywords": "R5F211A1DSP, Renesas, Processor and controller, MCU (16 bit R8C), R8C/1A series 16 -bit single-chip microcontroller, 16 bit R8C core, 20MHz clock frequency, 4KB Flash, 384B RAM, supply 2.7V~5.5V; LSSOP-20 (20-pin) package, LSSOP-20 (20-pin), -20°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/LM311D": {
-      "title": "LM311D | Texas Instruments (TI) 电压比较器 | YIXINOU",
-      "description": "LM311D from Texas Instruments (TI): 带选通端的差分电压比较器. Provided specifications: 单通道，响应时间 165ns，供电 ±15V 或单电源 5V~30V，输出集电极开路；SOIC-8 (D) 封装；工作温度 0°C~+70°C Package: SOIC-8 (D). Request verified stock, price, MOQ and lead time.",
-      "keywords": "LM311D, Texas Instruments (TI), Analog IC, 电压比较器, 带选通端的差分电压比较器, 单通道，响应时间 165ns，供电 ±15V 或单电源 5V~30V，输出集电极开路；SOIC-8 (D) 封装, SOIC-8 (D), 0°C~+70°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
+      "title": "LM311D | Texas Instruments (TI) voltage comparator | YIXINOU",
+      "description": "LM311D from Texas Instruments (TI): differential voltage comparator with strobe. Provided specifications: single-channel, response time 165ns, supply ±15V or single supply 5V~30V, open-collector output; SOIC-8 (D) package; operating temperature 0°C~+70°C Package: SOIC-8 (D). Request verified stock, price, MOQ and lead time.",
+      "keywords": "LM311D, Texas Instruments (TI), Analog IC, voltage comparator, differential voltage comparator with strobe, single-channel, response time 165ns, supply ±15V or single supply 5V~30V, open-collector output; SOIC-8 (D) package, SOIC-8 (D), 0°C~+70°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/MTFC32GAZAQHD-IT": {
-      "title": "MTFC32GAZAQHD-IT | Micron (美光) eMMC | YIXINOU",
-      "description": "MTFC32GAZAQHD-IT from Micron (美光): 32GB 工业级 eMMC 5.1 嵌入式闪存. Provided specifications: 容量 32GB (256Gbit)，HS400 模式，总线 8 位，VCC 2.7V~3.6V / VCCQ 1.7V~1.95V 或 2.7V~3.6V；VFBGA-153 封装；工作温度 -40°C~+85°C Package: VFBGA-153. Request verified stock, price, MOQ and lead time.",
-      "keywords": "MTFC32GAZAQHD-IT, Micron (美光), Memory IC, eMMC, 32GB 工业级 eMMC 5.1 嵌入式闪存, 容量 32GB (256Gbit)，HS400 模式，总线 8 位，VCC 2.7V~3.6V / VCCQ 1.7V~1.95V 或 2.7V~3.6V；VFBGA-153 封装, VFBGA-153, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD84-B51 (eMMC 5.1)、RoHS"
+      "title": "MTFC32GAZAQHD-IT | Micron eMMC | YIXINOU",
+      "description": "MTFC32GAZAQHD-IT from Micron: 32GB industrial-grade eMMC 5.1 embedded flash memory. Provided specifications: capacity 32GB (256Gbit), HS400 mode, bus 8 bit, VCC 2.7V~3.6V / VCCQ 1.7V~1.95V or 2.7V~3.6V; VFBGA-153 package; operating temperature -40°C~+85°C Package: VFBGA-153. Request verified stock, price, MOQ and lead time.",
+      "keywords": "MTFC32GAZAQHD-IT, Micron, Memory IC, eMMC, 32GB industrial-grade eMMC 5.1 embedded flash memory, capacity 32GB (256Gbit), HS400 mode, bus 8 bit, VCC 2.7V~3.6V / VCCQ 1.7V~1.95V or 2.7V~3.6V; VFBGA-153 package, VFBGA-153, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD84-B51 (eMMC 5.1), RoHS"
     },
     "/product/ISL32496EIBZ-T": {
-      "title": "ISL32496EIBZ-T | Renesas (Intersil) RS-485/RS-422 收发器 | YIXINOU",
-      "description": "ISL32496EIBZ-T from Renesas (Intersil): ±60V 故障保护型 5V RS-485/422 收发器. Provided specifications: 全双工，速率 10Mbps，±60V 总线过压保护，±25V 共模范围，供电 4.5V~5.5V；SOIC-14 封装；工作温度 -40°C~+85°C Package: SOIC-14. Request verified stock, price, MOQ and lead time.",
-      "keywords": "ISL32496EIBZ-T, Renesas (Intersil), Interface IC, RS-485/RS-422 收发器, ±60V 故障保护型 5V RS-485/422 收发器, 全双工，速率 10Mbps，±60V 总线过压保护，±25V 共模范围，供电 4.5V~5.5V；SOIC-14 封装, SOIC-14, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, TIA/EIA-485-A、TIA/EIA-422-B、IEC 61000-4-2 ESD、RoHS"
+      "title": "ISL32496EIBZ-T | Renesas (Intersil) RS-485/RS-422 transceiver | YIXINOU",
+      "description": "ISL32496EIBZ-T from Renesas (Intersil): ±60V fault-protected 5V RS-485/422 transceiver. Provided specifications: full-duplex, data rate 10Mbps, ±60V bus overvoltage protection, ±25V common-mode range, supply 4.5V~5.5V; SOIC-14 package; operating temperature -40°C~+85°C Package: SOIC-14. Request verified stock, price, MOQ and lead time.",
+      "keywords": "ISL32496EIBZ-T, Renesas (Intersil), Interface IC, RS-485/RS-422 transceiver, ±60V fault-protected 5V RS-485/422 transceiver, full-duplex, data rate 10Mbps, ±60V bus overvoltage protection, ±25V common-mode range, supply 4.5V~5.5V; SOIC-14 package, SOIC-14, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, TIA/EIA-485-A, TIA/EIA-422-B, IEC 61000-4-2 ESD, RoHS"
     },
     "/product/SC18IS602BIPW%2FS8HP": {
-      "title": "SC18IS602BIPW/S8HP | NXP I2C 转 SPI 桥接器 | YIXINOU",
-      "description": "SC18IS602BIPW/S8HP from NXP: I2C 总线至 SPI 主机接口桥接芯片. Provided specifications: I2C 从机(400kHz)转 SPI 主机(最高 1.8MHz)，4 路片选，供电 2.4V~3.6V；TSSOP-16 封装；工作温度 -40°C~+85°C Package: TSSOP-16. Request verified stock, price, MOQ and lead time.",
-      "keywords": "SC18IS602BIPW/S8HP, NXP, Interface IC, I2C 转 SPI 桥接器, I2C 总线至 SPI 主机接口桥接芯片, I2C 从机(400kHz)转 SPI 主机(最高 1.8MHz)，4 路片选，供电 2.4V~3.6V；TSSOP-16 封装, TSSOP-16, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, NXP I2C-bus 规范、RoHS"
+      "title": "SC18IS602BIPW/S8HP | NXP I2C to SPI bridge | YIXINOU",
+      "description": "SC18IS602BIPW/S8HP from NXP: I2C bus to SPI host-interface bridge IC. Provided specifications: I2C slave (400kHz) to SPI host (maximum 1.8MHz), 4 chip-select lines, supply 2.4V~3.6V; TSSOP-16 package; operating temperature -40°C~+85°C Package: TSSOP-16. Request verified stock, price, MOQ and lead time.",
+      "keywords": "SC18IS602BIPW/S8HP, NXP, Interface IC, I2C to SPI bridge, I2C bus to SPI host-interface bridge IC, I2C slave (400kHz) to SPI host (maximum 1.8MHz), 4 chip-select lines, supply 2.4V~3.6V; TSSOP-16 package, TSSOP-16, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, NXP I2C-bus specification, RoHS"
     },
     "/product/M321R8GA0EB2-CCP": {
-      "title": "M321R8GA0EB2-CCP | Samsung (三星) DDR5 RDIMM 内存模组 | YIXINOU",
-      "description": "M321R8GA0EB2-CCP from Samsung (三星): 64GB DDR5-6400 服务器带寄存器内存条. Provided specifications: 容量 64GB (2Rx4)，速率 6400MT/s，CL52，供电 1.1V，支持 ECC；DIMM-288 引脚模组；工作温度 0°C~+85°C Package: . Request verified stock, price, MOQ and lead time.",
-      "keywords": "M321R8GA0EB2-CCP, Samsung (三星), Memory IC, DDR5 RDIMM 内存模组, 64GB DDR5-6400 服务器带寄存器内存条, 容量 64GB (2Rx4)，速率 6400MT/s，CL52，供电 1.1V，支持 ECC；DIMM-288 引脚模组, , 0°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD79-5 (DDR5)、RoHS"
+      "title": "M321R8GA0EB2-CCP | Samsung DDR5 RDIMM memory module | YIXINOU",
+      "description": "M321R8GA0EB2-CCP from Samsung: 64GB DDR5-6400 server registered DIMM. Provided specifications: capacity 64GB (2Rx4), data rate 6400MT/s, CL52, supply 1.1V, supports ECC; DIMM-288 -pin module; operating temperature 0°C~+85°C Package:. Request verified stock, price, MOQ and lead time.",
+      "keywords": "M321R8GA0EB2-CCP, Samsung, Memory IC, DDR5 RDIMM memory module, 64GB DDR5-6400 server registered DIMM, capacity 64GB (2Rx4), data rate 6400MT/s, CL52, supply 1.1V, supports ECC; DIMM-288 -pin module,, 0°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD79-5 (DDR5), RoHS"
     },
     "/product/SiWG917M111MGTBAR": {
-      "title": "SiWG917M111MGTBAR | Silicon Labs (芯科) Wi-Fi 6 + BLE 5.4 无线 SoC | YIXINOU",
-      "description": "SiWG917M111MGTBAR from Silicon Labs (芯科): SiWx917 超低功耗 Wi-Fi 6 与蓝牙 LE 无线 SoC. Provided specifications: 2.4GHz Wi-Fi 6 (802.11ax) + BLE 5.4，集成 ARM Cortex-M4F，内置 Flash/SRAM，供电 1.85V~3.6V；VFQFN-84 封装；工作温度 -40°C~+85°C Package: VFQFN-84. Request verified stock, price, MOQ and lead time.",
-      "keywords": "SiWG917M111MGTBAR, Silicon Labs (芯科), Wireless connectivity SoC, Wi-Fi 6 + BLE 5.4 无线 SoC, SiWx917 超低功耗 Wi-Fi 6 与蓝牙 LE 无线 SoC, 2.4GHz Wi-Fi 6 (802.11ax) + BLE 5.4，集成 ARM Cortex-M4F，内置 Flash/SRAM，供电 1.85V~3.6V；VFQFN-84 封装, VFQFN-84, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 802.11ax (Wi-Fi 6)、Bluetooth 5.4、Matter、RoHS"
+      "title": "SiWG917M111MGTBAR | Silicon Labs Wi-Fi 6 + BLE 5.4 wireless SoC | YIXINOU",
+      "description": "SiWG917M111MGTBAR from Silicon Labs: SiWx917 ultra-low-power Wi-Fi 6 with Bluetooth LE wireless SoC. Provided specifications: 2.4GHz Wi-Fi 6 (802.11ax) + BLE 5.4, integrated ARM Cortex-M4F, integrated Flash/SRAM, supply 1.85V~3.6V; VFQFN-84 package; operating temperature -40°C~+85°C Package: VFQFN-84. Request verified stock, price, MOQ and lead time.",
+      "keywords": "SiWG917M111MGTBAR, Silicon Labs, Wireless connectivity SoC, Wi-Fi 6 + BLE 5.4 wireless SoC, SiWx917 ultra-low-power Wi-Fi 6 with Bluetooth LE wireless SoC, 2.4GHz Wi-Fi 6 (802.11ax) + BLE 5.4, integrated ARM Cortex-M4F, integrated Flash/SRAM, supply 1.85V~3.6V; VFQFN-84 package, VFQFN-84, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, IEEE 802.11ax (Wi-Fi 6), Bluetooth 5.4, Matter, RoHS"
     },
     "/product/MAX30101EFD%2B": {
       "title": "MAX30101EFD+ | Analog Devices (Maxim) 光学心率与血氧传感器 | YIXINOU",
@@ -1575,9 +1575,9 @@
       "keywords": "MAX30101EFD+, Analog Devices (Maxim), Analog IC, 光学心率与血氧传感器, 高灵敏度脉搏血氧仪和心率传感器模块, 集成红光/红外/绿光 LED、光电探测器及 18 位 ADC，I2C 接口，VDD 1.8V / VLED+ 5.0V；OESIP-14 光学模块封装, OESIP-14 光学模块, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/KLMBG4GEUF-B04Q059": {
-      "title": "KLMBG4GEUF-B04Q059 | Samsung (三星) 车规级 eMMC | YIXINOU",
-      "description": "KLMBG4GEUF-B04Q059 from Samsung (三星): 32GB 车规级 eMMC 5.1 嵌入式闪存. Provided specifications: 容量 32GB，HS400 模式，VCC 2.7V~3.6V / VCCQ 1.7V~1.95V 或 2.7V~3.6V；FBGA-153 封装；工作温度 -40°C~+105°C Package: FBGA-153. Request verified stock, price, MOQ and lead time.",
-      "keywords": "KLMBG4GEUF-B04Q059, Samsung (三星), Memory IC, 车规级 eMMC, 32GB 车规级 eMMC 5.1 嵌入式闪存, 容量 32GB，HS400 模式，VCC 2.7V~3.6V / VCCQ 1.7V~1.95V 或 2.7V~3.6V；FBGA-153 封装, FBGA-153, -40°C~+105°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD84-B51 (eMMC 5.1)、AEC-Q100、RoHS"
+      "title": "KLMBG4GEUF-B04Q059 | Samsung automotive-grade eMMC | YIXINOU",
+      "description": "KLMBG4GEUF-B04Q059 from Samsung: 32GB automotive-grade eMMC 5.1 embedded flash memory. Provided specifications: capacity 32GB, HS400 mode, VCC 2.7V~3.6V / VCCQ 1.7V~1.95V or 2.7V~3.6V; FBGA-153 package; operating temperature -40°C~+105°C Package: FBGA-153. Request verified stock, price, MOQ and lead time.",
+      "keywords": "KLMBG4GEUF-B04Q059, Samsung, Memory IC, automotive-grade eMMC, 32GB automotive-grade eMMC 5.1 embedded flash memory, capacity 32GB, HS400 mode, VCC 2.7V~3.6V / VCCQ 1.7V~1.95V or 2.7V~3.6V; FBGA-153 package, FBGA-153, -40°C~+105°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD84-B51 (eMMC 5.1), AEC-Q100, RoHS"
     },
     "/product/MAX32664GWEA%2B": {
       "title": "MAX32664GWEA+ | Analog Devices (Maxim) 超低功耗生物识别传感器集线器 MCU | YIXINOU",
@@ -1585,14 +1585,14 @@
       "keywords": "MAX32664GWEA+, Analog Devices (Maxim), Processor and controller, 超低功耗生物识别传感器集线器 MCU, 集成心率血氧算法的 ARM Cortex-M4F 传感器 Hub, ARM Cortex-M4F 96MHz，256KB Flash，96KB SRAM，I2C 接口，供电 1.8V；WLP-16 封装, WLP-16, -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/K4FBE3D4HB-KHCL02V": {
-      "title": "K4FBE3D4HB-KHCL02V | Samsung (三星) LPDDR4X SDRAM | YIXINOU",
-      "description": "K4FBE3D4HB-KHCL02V from Samsung (三星): 32Gbit 低功耗双倍数据速率 SDRAM. Provided specifications: 容量 32Gbit (x32 位宽)，速率 4266Mbps，VDDQ 0.6V / VDD2 1.1V / VDD1 1.8V；FBGA-200 封装；工作温度 -25°C~+85°C Package: FBGA-200. Request verified stock, price, MOQ and lead time.",
-      "keywords": "K4FBE3D4HB-KHCL02V, Samsung (三星), Memory IC, LPDDR4X SDRAM, 32Gbit 低功耗双倍数据速率 SDRAM, 容量 32Gbit (x32 位宽)，速率 4266Mbps，VDDQ 0.6V / VDD2 1.1V / VDD1 1.8V；FBGA-200 封装, FBGA-200, -25°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD209-4B (LPDDR4X)、RoHS"
+      "title": "K4FBE3D4HB-KHCL02V | Samsung LPDDR4X SDRAM | YIXINOU",
+      "description": "K4FBE3D4HB-KHCL02V from Samsung: 32Gbit low-power double data rate SDRAM. Provided specifications: capacity 32Gbit (x32 bit width), data rate 4266Mbps, VDDQ 0.6V / VDD2 1.1V / VDD1 1.8V; FBGA-200 package; operating temperature -25°C~+85°C Package: FBGA-200. Request verified stock, price, MOQ and lead time.",
+      "keywords": "K4FBE3D4HB-KHCL02V, Samsung, Memory IC, LPDDR4X SDRAM, 32Gbit low-power double data rate SDRAM, capacity 32Gbit (x32 bit width), data rate 4266Mbps, VDDQ 0.6V / VDD2 1.1V / VDD1 1.8V; FBGA-200 package, FBGA-200, -25°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, JEDEC JESD209-4B (LPDDR4X), RoHS"
     },
     "/product/AD7682BCPZRL7": {
-      "title": "AD7682BCPZRL7 | Analog Devices (ADI) 16位 SAR ADC | YIXINOU",
-      "description": "AD7682BCPZRL7 from Analog Devices (ADI): 4 通道 16 位 250kSPS PulSAR 模数转换器. Provided specifications: 分辨率 16 位，采样率 250kSPS，4 通道单端/伪差分输入，SPI 接口，供电 2.3V~5.5V；LFCSP-20 (4x4mm) 封装；工作温度 -40°C~+85°C Package: LFCSP-20 (4x4mm). Request verified stock, price, MOQ and lead time.",
-      "keywords": "AD7682BCPZRL7, Analog Devices (ADI), Data converter, 16位 SAR ADC, 4 通道 16 位 250kSPS PulSAR 模数转换器, 分辨率 16 位，采样率 250kSPS，4 通道单端/伪差分输入，SPI 接口，供电 2.3V~5.5V；LFCSP-20 (4x4mm) 封装, LFCSP-20 (4x4mm), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
+      "title": "AD7682BCPZRL7 | Analog Devices (ADI) 16 bit SAR ADC | YIXINOU",
+      "description": "AD7682BCPZRL7 from Analog Devices (ADI): 4 channel 16 bit 250kSPS PulSAR analog-to-digital converter. Provided specifications: resolution 16 bit, sampling rate 250kSPS, 4 channels single-ended / pseudo-differential input, SPI interface, supply 2.3V~5.5V; LFCSP-20 (4x4mm) package; operating temperature -40°C~+85°C Package: LFCSP-20 (4x4mm). Request verified stock, price, MOQ and lead time.",
+      "keywords": "AD7682BCPZRL7, Analog Devices (ADI), Data converter, 16 bit SAR ADC, 4 channel 16 bit 250kSPS PulSAR analog-to-digital converter, resolution 16 bit, sampling rate 250kSPS, 4 channels single-ended / pseudo-differential input, SPI interface, supply 2.3V~5.5V; LFCSP-20 (4x4mm) package, LFCSP-20 (4x4mm), -40°C~+85°C, datasheet, price, quote, in stock, MOQ, lead time, authorized distributor, replacement, original genuine, RoHS"
     },
     "/product/ADL5385ACPZ-R7": {
       "title": "ADL5385ACPZ-R7 | Analog Devices (ADI) 正交调制器 | YIXINOU",
