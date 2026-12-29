@@ -109,7 +109,7 @@ export default function ProductDetail() {
         </div>
       </div>
 
-      <section className="pd">
+      <section className="pd" data-chunk-rev="batch-04-cache-refresh">
         <div className="container">
           <div className="pd-grid">
             <article className="pd-main" ref={mainRef}>
