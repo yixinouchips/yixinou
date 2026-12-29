@@ -25840,9 +25840,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for INA300AIDGSR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI电流检测比较器产品线参数确认",
-      "imageEvidence": "TI 官方 INA300AIDGSR 的 10-pin DGS package image；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI current-sense comparator product-line parameters confirmed",
+      "imageEvidence": "TI official INA300AIDGSR of 10-pin DGS package image; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -25935,9 +25935,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for LM4040A25IDBZR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI LM4040电压基准系列规格确认",
-      "imageEvidence": "元器件供应页单颗 SOT-23 器件图；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI LM4040 voltage reference series specifications confirmed",
+      "imageEvidence": "single-device component supply page SOT-23 device image; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26030,9 +26030,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for LM4040A50IDBZR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI LM4040电压基准系列规格确认",
-      "imageEvidence": "供应商页面单颗 SOT-23 器件图；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI LM4040 voltage reference series specifications confirmed",
+      "imageEvidence": "single-device supplier page SOT-23 device image; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26125,9 +26125,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for LM66100DCKR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI LM66100理想二极管控制器与开关规格确认",
-      "imageEvidence": "Octopart 单颗器件产品图；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI LM66100 ideal diode controller and switch specifications confirmed",
+      "imageEvidence": "Octopart single-device product image; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26220,9 +26220,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for LMR36510ADDAR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI LMR36510宽输入降压转换器规格确认",
-      "imageEvidence": "TI 官方 LMR36510 DDA package image；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI LMR36510 wide-input step-down converter specifications confirmed",
+      "imageEvidence": "TI official LMR36510 DDA package image; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26315,9 +26315,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for REF3312AIDBZR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI REF3312微功耗电压基准规格确认",
-      "imageEvidence": "单颗黑色 SOT-23 器件实拍；未取得可核验的官方PDF封装证据。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI REF3312 micropower voltage reference specifications confirmed",
+      "imageEvidence": "single black SOT-23 actual device photo; no verifiable official source was obtained PDF package evidence."
     },
     "faq": [
       {
@@ -26410,9 +26410,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for SN74HCS21PWR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI SN74HCS21高速CMOS逻辑门规格确认",
-      "imageEvidence": "Datasheet marking 页面图，型号精确匹配；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI SN74HCS21 high-speed CMOS logic gate specifications confirmed",
+      "imageEvidence": "Datasheet marking page image, exact model match; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26505,9 +26505,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for SN74LV08APWR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI SN74LV08A低压CMOS逻辑门规格确认",
-      "imageEvidence": "TI 官方 14-pin PW package image，型号后缀 PWR 与 PW 封装匹配。；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI SN74LV08A low-voltage CMOS logic gate specifications confirmed",
+      "imageEvidence": "TI official 14-pin PW package image, model suffix PWR and PW package matches.; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26600,9 +26600,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for SN74LV14APWR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI SN74LV14A低压CMOS反相器规格确认",
-      "imageEvidence": "单颗 TSSOP-14 器件实拍，图中可见 LV14A 标识；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI SN74LV14A low-voltage CMOS inverter specifications confirmed",
+      "imageEvidence": "single-device TSSOP-14 actual device photo, visible in the image LV14A marking; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26695,9 +26695,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for SN74LVC1G17DBVR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI SN74LVC1G17单路逻辑缓冲器规格确认",
-      "imageEvidence": "单颗 SOT-23-5 产品图，来源页面标题精确包含 SN74LVC1G17DBVR。；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI SN74LVC1G17 single-channel logic buffer specifications confirmed",
+      "imageEvidence": "single-device SOT-23-5 product image, source page title exactly contains SN74LVC1G17DBVR.; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26790,9 +26790,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for SN74LVC1G74DCUR",
-      "dataConfidence": "高",
-      "dataSource": "检索TI SN74LVC1G74数据手册及封装信息确认",
-      "imageEvidence": "TI 数据手册页面预览，型号系列与 DCU/VSSOP-8 封装证据匹配；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "search TI SN74LVC1G74 datasheet and package information confirmed",
+      "imageEvidence": "TI datasheet page preview, model series and DCU/VSSOP-8 package evidence matches; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26885,9 +26885,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for SN74LVC2G06DBVR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI SN74LVC2G06双路逻辑门产品规格确认",
-      "imageEvidence": "TI 官方 6-pin DBV package image，DBVR 后缀匹配。；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI SN74LVC2G06 dual logic gate product specifications confirmed",
+      "imageEvidence": "TI official 6-pin DBV package image, DBVR suffix matches.; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -26980,9 +26980,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for SN74LVC2G08DCUR",
-      "dataConfidence": "高",
-      "dataSource": "检索TI SN74LVC2G08及封装信息确认",
-      "imageEvidence": "供应页单颗 VSSOP-8 器件图；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "search TI SN74LVC2G08 and package information confirmed",
+      "imageEvidence": "supply page single-device VSSOP-8 device image; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -27075,9 +27075,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for SN74LVC2G32DCUR",
-      "dataConfidence": "高",
-      "dataSource": "检索TI SN74LVC2G32及封装信息确认",
-      "imageEvidence": "来源页面精确列出 SN74LVC2G32DCUR，单颗 VSSOP-8 产品图；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "search TI SN74LVC2G32 and package information confirmed",
+      "imageEvidence": "source page exactly lists SN74LVC2G32DCUR, single-device VSSOP-8 product image; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
@@ -27170,9 +27170,9 @@
     "sourcing": {
       "stockNote": "Stock quantity, price, MOQ, lead time, date code, lot code, packaging, and delivery commitment are not published as fixed facts on this page. Contact YIXINOU with the required quantity, target delivery date, destination, and manufacturer preference for a current quote and lot-specific check.",
       "quoteCta": "Request current stock and pricing for TLV3011BIDBVR",
-      "dataConfidence": "高",
-      "dataSource": "基于TI TLV3011B比较器产品规格确认",
-      "imageEvidence": "TI 官方 TLV3011BIDBVR 产品/封装图，DBVR 后缀匹配；官方PDF已下载，但当前运行环境无法可靠渲染/核验页面截图，按要求不生成未经核验的图片。"
+      "dataConfidence": "high",
+      "dataSource": "based on TI TLV3011B comparator product specifications confirmed",
+      "imageEvidence": "TI official TLV3011BIDBVR product / package image, DBVR suffix matches; official PDF downloaded, but the current runtime environment cannot render it reliably / verify the page screenshot, per requirements, no unverified image is generated."
     },
     "faq": [
       {
